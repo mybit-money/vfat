@@ -137,7 +137,7 @@ class AssetExposureOutputContractTests(unittest.TestCase):
             write_report_json(replace(report), second)
             self.assertEqual(first.read_bytes(), second.read_bytes())
             output = json.loads(first.read_text(encoding="utf-8"))
-            self.assertEqual(output["asset_exposure_days"][0]["assets"][0]["raw_amount"], 105)
+            self.assertEqual(output["assetExposureDays"][0]["assets"][0]["raw_amount"], 105)
 
 
 if __name__ == "__main__":

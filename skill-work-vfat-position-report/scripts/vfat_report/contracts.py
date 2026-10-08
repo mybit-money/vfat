@@ -625,9 +625,12 @@ def _json_value(value: Any) -> Any:
 
 def report_to_dict(report: Report) -> dict[str, Any]:
     value = _json_value(report)
+    asset_exposure_days = value.pop("asset_exposure_days", [])
     value["schemaVersion"] = value.pop("schema_version")
     value["generatedAt"] = value.pop("generated_at")
     value["inputSummary"] = value.pop("input_summary")
+    if asset_exposure_days:
+        value["assetExposureDays"] = asset_exposure_days
     return value
 
 
