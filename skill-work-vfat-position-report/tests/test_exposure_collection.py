@@ -115,7 +115,8 @@ class CollectionTests(unittest.TestCase):
             )
         self.assertEqual(len(points), 1)
         self.assertEqual(points[0].status, "partial")
-        self.assertEqual(points[0].reasons, ("position_snapshot_unavailable",))
+        self.assertIn("position_snapshot_unavailable", points[0].reasons)
+        self.assertIn("current_day_partial", points[0].reasons)
 
     def test_unsupported_adapter_collects_no_points(self) -> None:
         state = FakeHistoricalState()

@@ -9,7 +9,11 @@ from typing import Iterable
 from .adapters.base import AdapterResolutionError, unavailable_transaction
 from .adapters.registry import get_report_adapter, resolve_adapter_key
 from .aggregate import CLAIM_ACTIONS, build_report
-from .asset_exposure import build_asset_exposure_days, collect_asset_price_requests
+from .asset_exposure import (
+    build_asset_exposure_days,
+    collect_asset_price_requests,
+    reconcile_asset_exposure,
+)
 from .cache import ReportCache
 from .capital import aggregate_daily_capital
 from .contracts import (
@@ -139,6 +143,9 @@ def run(arguments: Namespace) -> int:
         report_input.capital_points,
         report_input.start,
         report_input.end,
+    )
+    warnings.extend(
+        reconcile_asset_exposure(asset_exposure_days, report_input.capital_points)
     )
     diagnostics = Diagnostics(
         warnings=tuple(warnings + (cache.diagnostics if cache else [])),

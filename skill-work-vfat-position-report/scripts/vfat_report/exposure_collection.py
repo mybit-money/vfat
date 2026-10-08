@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+from dataclasses import replace
 from datetime import datetime, time, timedelta, timezone
 
 from .adapters.hyperevm_nest_exposure import (
@@ -95,6 +96,12 @@ def collect_exposure_points(
                     position.position_id, position.chain_id, block.timestamp,
                     block.number, block.block_hash, "partial", (),
                     ("position_snapshot_unavailable",),
+                )
+            if partial_day:
+                point = replace(
+                    point,
+                    status="partial",
+                    reasons=tuple(dict.fromkeys((*point.reasons, "current_day_partial"))),
                 )
             points.append(point)
     return tuple(sorted(points, key=lambda point: (point.timestamp, point.position_id.lower())))

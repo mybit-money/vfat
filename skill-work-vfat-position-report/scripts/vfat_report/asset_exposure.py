@@ -2,13 +2,14 @@ from __future__ import annotations
 
 from collections import defaultdict
 from collections.abc import Callable, Iterable, Mapping
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from decimal import Decimal
 
 from .contracts import (
     AssetExposureAsset,
     AssetExposureDay,
     AssetExposurePoint,
+    CapitalPoint,
 )
 from .prices import PriceQuote
 
@@ -152,3 +153,59 @@ def build_asset_exposure_days(
             )
         )
     return tuple(sorted(days, key=lambda item: item.day, reverse=True))
+
+
+def reconcile_asset_exposure(
+    days: Iterable[AssetExposureDay],
+    capital_points: Iterable[CapitalPoint],
+) -> tuple[str, ...]:
+    by_position: dict[str, list[CapitalPoint]] = defaultdict(list)
+    for point in capital_points:
+        by_position[point.position_id.lower()].append(point)
+    for points in by_position.values():
+        points.sort(key=lambda point: point.timestamp)
+
+    warnings: list[str] = []
+    for day in days:
+        if (
+            day.status != "complete"
+            or day.total_usd is None
+            or day.total_usd_qualifier != "exact"
+        ):
+            continue
+        position_ids = {
+            position_id.lower()
+            for asset in day.assets
+            for position_id in asset.source_position_ids
+        }
+        if not position_ids:
+            continue
+        selected: list[CapitalPoint] = []
+        for position_id in sorted(position_ids):
+            candidates = [
+                point
+                for point in by_position.get(position_id, ())
+                if point.timestamp <= day.snapshot_timestamp
+            ]
+            if not candidates:
+                selected = []
+                break
+            latest = candidates[-1]
+            age = day.snapshot_timestamp - latest.timestamp
+            if age.total_seconds() < 0 or age > timedelta(minutes=65):
+                selected = []
+                break
+            selected.append(latest)
+        if len(selected) != len(position_ids):
+            continue
+        capital_total = sum(
+            (point.current_balance_usd for point in selected), Decimal(0)
+        )
+        difference = abs(day.total_usd - capital_total)
+        relative_threshold = abs(capital_total) * Decimal("0.01")
+        if difference > Decimal(1) and difference > relative_threshold:
+            shown = format(difference.normalize(), "f")
+            warnings.append(
+                f"asset_exposure_value_mismatch:{day.day.isoformat()}:{shown}"
+            )
+    return tuple(warnings)
