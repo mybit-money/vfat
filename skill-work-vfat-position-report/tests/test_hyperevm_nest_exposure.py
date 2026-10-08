@@ -165,6 +165,20 @@ class LineageTests(unittest.TestCase):
             self._position(), activities, datetime(2026, 10, 7, 15, tzinfo=timezone.utc)
         ))
 
+    def test_non_rebalance_self_recipient_does_not_create_lineage_cycle(self) -> None:
+        activity = ActivityInput(
+            999, "0x" + "aa" * 32,
+            datetime(2026, 10, 7, 10, tzinfo=timezone.utc), "compounded",
+            (f"{MANAGER}:1",), f"{MANAGER}:1",
+        )
+        self.assertEqual(
+            resolve_token_id_at(
+                self._position(), (activity,),
+                datetime(2026, 10, 7, 15, tzinfo=timezone.utc),
+            ),
+            "1",
+        )
+
 
 class SnapshotTests(unittest.TestCase):
     def _position(self, fixture: dict) -> PositionInput:

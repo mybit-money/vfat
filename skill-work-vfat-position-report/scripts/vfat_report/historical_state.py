@@ -27,6 +27,7 @@ class HistoricalStateClient:
     def __init__(self, rpc: JsonRpcClient, cache: ReportCache) -> None:
         self.rpc = rpc
         self.cache = cache
+        self._genesis: BlockRef | None = None
 
     def resolve_block_at_or_before(
         self, target: datetime, *, refresh: bool = False
@@ -45,11 +46,11 @@ class HistoricalStateClient:
 
         latest_raw = self.rpc.call("eth_blockNumber", [])
         latest_number = self._hex_integer(latest_raw, "eth_blockNumber")
-        genesis = self._get_block(0)
+        genesis = self._get_genesis()
         if target < genesis.timestamp:
             raise ValueError("target timestamp is before genesis")
 
-        low = 0
+        low = genesis.number
         high = latest_number
         best = genesis
         while low <= high:
@@ -70,6 +71,15 @@ class HistoricalStateClient:
             },
         )
         return best
+
+    def _get_genesis(self) -> BlockRef:
+        if self._genesis is not None:
+            return self._genesis
+        try:
+            self._genesis = self._get_block(0)
+        except RuntimeError:
+            self._genesis = self._get_block(1)
+        return self._genesis
 
     def eth_call(self, to: str, data: str, block: BlockRef) -> str:
         if not isinstance(to, str) or not ADDRESS.fullmatch(to):

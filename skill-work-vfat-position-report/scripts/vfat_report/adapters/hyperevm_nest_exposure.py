@@ -269,6 +269,9 @@ def resolve_token_id_at(
     for activity in sorted(activities, key=lambda item: item.timestamp):
         if activity.chain_id != position.chain_id or activity.timestamp > timestamp:
             continue
+        action = activity.action_type.strip().lower().replace("-", "_")
+        if action not in {"rebalance", "rebalanced"}:
+            continue
         recipient = canonical(activity.recipient_position_id or "")
         if recipient is None:
             continue

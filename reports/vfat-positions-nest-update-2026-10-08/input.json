@@ -1,0 +1,3883 @@
+{
+  "activities": [
+    {
+      "actionType": "compounded",
+      "automationPaymentMethod": "fee",
+      "chainId": 999,
+      "isAutomation": true,
+      "recipientPositionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "sourcePositionIds": [
+        "0xeaf58788a405f3253814b4559391a22be8616250:91811"
+      ],
+      "timestamp": "2026-10-07T03:27:00.000Z",
+      "transactionHash": "0x32da58731fa821cbd9a6a4bc7991dfb27a720fe63efaa7311b4f8fcd09b891d3"
+    },
+    {
+      "actionType": "compounded",
+      "automationPaymentMethod": "fee",
+      "chainId": 999,
+      "isAutomation": true,
+      "recipientPositionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "sourcePositionIds": [
+        "0xeaf58788a405f3253814b4559391a22be8616250:91811"
+      ],
+      "timestamp": "2026-10-07T15:08:00.000Z",
+      "transactionHash": "0x2779178840cf5e6d9825a90bf2da838808ec9bf51a08b5f32dacec6dbc686004"
+    },
+    {
+      "actionType": "compounded",
+      "automationPaymentMethod": null,
+      "chainId": 999,
+      "isAutomation": false,
+      "recipientPositionId": "0xeaf58788a405f3253814b4559391a22be8616250:93271",
+      "sourcePositionIds": [
+        "0xeaf58788a405f3253814b4559391a22be8616250:93271"
+      ],
+      "timestamp": "2026-10-07T20:12:39.000Z",
+      "transactionHash": "0x62badb39cff3462a54a8d890a58d7f0bb6b7c1c3251433578c15b9f332900bd3"
+    },
+    {
+      "actionType": "compounded",
+      "automationPaymentMethod": "fee",
+      "chainId": 999,
+      "isAutomation": true,
+      "recipientPositionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "sourcePositionIds": [
+        "0xeaf58788a405f3253814b4559391a22be8616250:91811"
+      ],
+      "timestamp": "2026-10-08T00:23:00.000Z",
+      "transactionHash": "0xd89ba228f9f28a2b7dcf7c9bde61ebf2e82b9ae7d823a0084bc4e10a0b740021"
+    },
+    {
+      "actionType": "compounded",
+      "automationPaymentMethod": "gas-account",
+      "chainId": 999,
+      "isAutomation": true,
+      "recipientPositionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "sourcePositionIds": [
+        "0xeaf58788a405f3253814b4559391a22be8616250:91811"
+      ],
+      "timestamp": "2026-10-08T00:24:00.000Z",
+      "transactionHash": "0x99c1ce53943726b9fa0c3ff572946a94a60d26c87daff93ea4b65e1aaafc0a8e"
+    }
+  ],
+  "assetExposurePoints": [
+    {
+      "blockHash": "0xe1554d9ccce55b7ae8164dfd440ab7e291064daafca1d060a5b3eca708c0967e",
+      "blockNumber": 46366055,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "42376642343789085287",
+          "rawAmount": "42376642343789085287",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "18494254703916675561329",
+          "rawAmount": "18494254703916675561329",
+          "reasons": [],
+          "symbol": "DRV",
+          "tokenAddress": "0x9628bba16db41ea7fe1fd84f9ce53bc27c63f59b"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-09-19T23:59:59Z"
+    },
+    {
+      "blockHash": "0x7998c75214f4c33c77d2fc3d751006517d89f629465626f0b7cbab782e173648",
+      "blockNumber": 46453895,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "42376642343789085287",
+          "rawAmount": "42376642343789085287",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "18494254703916675561329",
+          "rawAmount": "18494254703916675561329",
+          "reasons": [],
+          "symbol": "DRV",
+          "tokenAddress": "0x9628bba16db41ea7fe1fd84f9ce53bc27c63f59b"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-09-20T23:59:59Z"
+    },
+    {
+      "blockHash": "0x612b2412a3682deea47d0a141e4a1fc40c0264ca43323b2d74f327e64231c262",
+      "blockNumber": 46541735,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "42376642343789085287",
+          "rawAmount": "42376642343789085287",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "18494254703916675561329",
+          "rawAmount": "18494254703916675561329",
+          "reasons": [],
+          "symbol": "DRV",
+          "tokenAddress": "0x9628bba16db41ea7fe1fd84f9ce53bc27c63f59b"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-09-21T23:59:59Z"
+    },
+    {
+      "blockHash": "0xfd0b2a69c3d7ceb906a041b57f1d6841bae7bcfd471fbfa144d592ae8f074f4c",
+      "blockNumber": 46629575,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "42376642343789085287",
+          "rawAmount": "42376642343789085287",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "18494254703916675561329",
+          "rawAmount": "18494254703916675561329",
+          "reasons": [],
+          "symbol": "DRV",
+          "tokenAddress": "0x9628bba16db41ea7fe1fd84f9ce53bc27c63f59b"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-09-22T23:59:59Z"
+    },
+    {
+      "blockHash": "0xfd0b2a69c3d7ceb906a041b57f1d6841bae7bcfd471fbfa144d592ae8f074f4c",
+      "blockNumber": 46629575,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "8352308234324200843",
+          "rawAmount": "8352308234324200843",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "5321100149565741411756",
+          "rawAmount": "5321100149565741411756",
+          "reasons": [],
+          "symbol": "DRV",
+          "tokenAddress": "0x9628bba16db41ea7fe1fd84f9ce53bc27c63f59b"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-09-22T23:59:59Z"
+    },
+    {
+      "blockHash": "0x3d7b264502b90eaa82581eac5576d17aa53a9b10f41dbcf9cb730c46e6e7574a",
+      "blockNumber": 46717415,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "42376642343789085287",
+          "rawAmount": "42376642343789085287",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "18494254703916675561329",
+          "rawAmount": "18494254703916675561329",
+          "reasons": [],
+          "symbol": "DRV",
+          "tokenAddress": "0x9628bba16db41ea7fe1fd84f9ce53bc27c63f59b"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-09-23T23:59:59Z"
+    },
+    {
+      "blockHash": "0x3d7b264502b90eaa82581eac5576d17aa53a9b10f41dbcf9cb730c46e6e7574a",
+      "blockNumber": 46717415,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "8352308234324200843",
+          "rawAmount": "8352308234324200843",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "5321100149565741411756",
+          "rawAmount": "5321100149565741411756",
+          "reasons": [],
+          "symbol": "DRV",
+          "tokenAddress": "0x9628bba16db41ea7fe1fd84f9ce53bc27c63f59b"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-09-23T23:59:59Z"
+    },
+    {
+      "blockHash": "0x3d7b264502b90eaa82581eac5576d17aa53a9b10f41dbcf9cb730c46e6e7574a",
+      "blockNumber": 46717415,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "46689301442738933101",
+          "rawAmount": "46689301442738933101",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "0",
+          "principalRawAmount": "774784212",
+          "rawAmount": "774784212",
+          "reasons": [],
+          "symbol": "USDC",
+          "tokenAddress": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-09-23T23:59:59Z"
+    },
+    {
+      "blockHash": "0x78f3a63d47d66aa2caca85de57c6c961f8273b9aa04a4b2db6823917b4126689",
+      "blockNumber": 46805255,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "42376642343789085287",
+          "rawAmount": "42376642343789085287",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "18494254703916675561329",
+          "rawAmount": "18494254703916675561329",
+          "reasons": [],
+          "symbol": "DRV",
+          "tokenAddress": "0x9628bba16db41ea7fe1fd84f9ce53bc27c63f59b"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-09-24T23:59:59Z"
+    },
+    {
+      "blockHash": "0x78f3a63d47d66aa2caca85de57c6c961f8273b9aa04a4b2db6823917b4126689",
+      "blockNumber": 46805255,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "8352308234324200843",
+          "rawAmount": "8352308234324200843",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "5321100149565741411756",
+          "rawAmount": "5321100149565741411756",
+          "reasons": [],
+          "symbol": "DRV",
+          "tokenAddress": "0x9628bba16db41ea7fe1fd84f9ce53bc27c63f59b"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-09-24T23:59:59Z"
+    },
+    {
+      "blockHash": "0x78f3a63d47d66aa2caca85de57c6c961f8273b9aa04a4b2db6823917b4126689",
+      "blockNumber": 46805255,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "46689301442738933101",
+          "rawAmount": "46689301442738933101",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "0",
+          "principalRawAmount": "774784212",
+          "rawAmount": "774784212",
+          "reasons": [],
+          "symbol": "USDC",
+          "tokenAddress": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-09-24T23:59:59Z"
+    },
+    {
+      "blockHash": "0x78f3a63d47d66aa2caca85de57c6c961f8273b9aa04a4b2db6823917b4126689",
+      "blockNumber": 46805255,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "0",
+          "principalRawAmount": "10174030",
+          "rawAmount": "10174030",
+          "reasons": [],
+          "symbol": "USDC",
+          "tokenAddress": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "2",
+          "principalRawAmount": "19607451",
+          "rawAmount": "19607453",
+          "reasons": [],
+          "symbol": "USD₮0",
+          "tokenAddress": "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-09-24T23:59:59Z"
+    },
+    {
+      "blockHash": "0x4ebfec8fb44dffb227e6f1c25e8ca39ad233edaf79cbb5c182657b4c5893a466",
+      "blockNumber": 46893095,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "42376642343789085287",
+          "rawAmount": "42376642343789085287",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "18494254703916675561329",
+          "rawAmount": "18494254703916675561329",
+          "reasons": [],
+          "symbol": "DRV",
+          "tokenAddress": "0x9628bba16db41ea7fe1fd84f9ce53bc27c63f59b"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-09-25T23:59:59Z"
+    },
+    {
+      "blockHash": "0x4ebfec8fb44dffb227e6f1c25e8ca39ad233edaf79cbb5c182657b4c5893a466",
+      "blockNumber": 46893095,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "8352308234324200843",
+          "rawAmount": "8352308234324200843",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "5321100149565741411756",
+          "rawAmount": "5321100149565741411756",
+          "reasons": [],
+          "symbol": "DRV",
+          "tokenAddress": "0x9628bba16db41ea7fe1fd84f9ce53bc27c63f59b"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-09-25T23:59:59Z"
+    },
+    {
+      "blockHash": "0x4ebfec8fb44dffb227e6f1c25e8ca39ad233edaf79cbb5c182657b4c5893a466",
+      "blockNumber": 46893095,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "46689301442738933101",
+          "rawAmount": "46689301442738933101",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "0",
+          "principalRawAmount": "774784212",
+          "rawAmount": "774784212",
+          "reasons": [],
+          "symbol": "USDC",
+          "tokenAddress": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-09-25T23:59:59Z"
+    },
+    {
+      "blockHash": "0x4ebfec8fb44dffb227e6f1c25e8ca39ad233edaf79cbb5c182657b4c5893a466",
+      "blockNumber": 46893095,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "0",
+          "principalRawAmount": "10320615",
+          "rawAmount": "10320615",
+          "reasons": [],
+          "symbol": "USDC",
+          "tokenAddress": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "2",
+          "principalRawAmount": "19460773",
+          "rawAmount": "19460775",
+          "reasons": [],
+          "symbol": "USD₮0",
+          "tokenAddress": "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-09-25T23:59:59Z"
+    },
+    {
+      "blockHash": "0x6dce55bdfcddee56f1bef21b515b3d1555e07b88d05b159c361fa02baed25c25",
+      "blockNumber": 46980854,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "42444287735744603264",
+          "rawAmount": "42444287735744603264",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "18478189821007578600289",
+          "rawAmount": "18478189821007578600289",
+          "reasons": [],
+          "symbol": "DRV",
+          "tokenAddress": "0x9628bba16db41ea7fe1fd84f9ce53bc27c63f59b"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-09-26T23:59:59Z"
+    },
+    {
+      "blockHash": "0x6dce55bdfcddee56f1bef21b515b3d1555e07b88d05b159c361fa02baed25c25",
+      "blockNumber": 46980854,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "8393214419420405879",
+          "rawAmount": "8393214419420405879",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "5311385473446183858590",
+          "rawAmount": "5311385473446183858590",
+          "reasons": [],
+          "symbol": "DRV",
+          "tokenAddress": "0x9628bba16db41ea7fe1fd84f9ce53bc27c63f59b"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-09-26T23:59:59Z"
+    },
+    {
+      "blockHash": "0x6dce55bdfcddee56f1bef21b515b3d1555e07b88d05b159c361fa02baed25c25",
+      "blockNumber": 46980854,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "46689301442738933101",
+          "rawAmount": "46689301442738933101",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "0",
+          "principalRawAmount": "774784212",
+          "rawAmount": "774784212",
+          "reasons": [],
+          "symbol": "USDC",
+          "tokenAddress": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-09-26T23:59:59Z"
+    },
+    {
+      "blockHash": "0x6dce55bdfcddee56f1bef21b515b3d1555e07b88d05b159c361fa02baed25c25",
+      "blockNumber": 46980854,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "0",
+          "principalRawAmount": "10374478",
+          "rawAmount": "10374478",
+          "reasons": [],
+          "symbol": "USDC",
+          "tokenAddress": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "2",
+          "principalRawAmount": "19406875",
+          "rawAmount": "19406877",
+          "reasons": [],
+          "symbol": "USD₮0",
+          "tokenAddress": "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-09-26T23:59:59Z"
+    },
+    {
+      "blockHash": "0x6dce55bdfcddee56f1bef21b515b3d1555e07b88d05b159c361fa02baed25c25",
+      "blockNumber": 46980854,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "3843472944972658389277",
+          "rawAmount": "3843472944972658389277",
+          "reasons": [],
+          "symbol": "NEST",
+          "tokenAddress": "0x07c57e32a3c29d5659bda1d3efc2e7bf004e3035"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "0",
+          "principalRawAmount": "22013796",
+          "rawAmount": "22013796",
+          "reasons": [],
+          "symbol": "USDC",
+          "tokenAddress": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:93271",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-09-26T23:59:59Z"
+    },
+    {
+      "blockHash": "0x91a92f1a5fc6d396745d87a6b60ccaf44d895d77441751cdde73b3ddec5e8a5b",
+      "blockNumber": 47068694,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "42567689092284374972",
+          "rawAmount": "42567689092284374972",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "18448899409456481228672",
+          "rawAmount": "18448899409456481228672",
+          "reasons": [],
+          "symbol": "DRV",
+          "tokenAddress": "0x9628bba16db41ea7fe1fd84f9ce53bc27c63f59b"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-09-27T23:59:59Z"
+    },
+    {
+      "blockHash": "0x91a92f1a5fc6d396745d87a6b60ccaf44d895d77441751cdde73b3ddec5e8a5b",
+      "blockNumber": 47068694,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "8467837074206086770",
+          "rawAmount": "8467837074206086770",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "5293673121402439439543",
+          "rawAmount": "5293673121402439439543",
+          "reasons": [],
+          "symbol": "DRV",
+          "tokenAddress": "0x9628bba16db41ea7fe1fd84f9ce53bc27c63f59b"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-09-27T23:59:59Z"
+    },
+    {
+      "blockHash": "0x91a92f1a5fc6d396745d87a6b60ccaf44d895d77441751cdde73b3ddec5e8a5b",
+      "blockNumber": 47068694,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "46655704907131417006",
+          "rawAmount": "46655704907131417006",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "0",
+          "principalRawAmount": "777704952",
+          "rawAmount": "777704952",
+          "reasons": [],
+          "symbol": "USDC",
+          "tokenAddress": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-09-27T23:59:59Z"
+    },
+    {
+      "blockHash": "0x91a92f1a5fc6d396745d87a6b60ccaf44d895d77441751cdde73b3ddec5e8a5b",
+      "blockNumber": 47068694,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "0",
+          "principalRawAmount": "10374478",
+          "rawAmount": "10374478",
+          "reasons": [],
+          "symbol": "USDC",
+          "tokenAddress": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "2",
+          "principalRawAmount": "19406875",
+          "rawAmount": "19406877",
+          "reasons": [],
+          "symbol": "USD₮0",
+          "tokenAddress": "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-09-27T23:59:59Z"
+    },
+    {
+      "blockHash": "0x91a92f1a5fc6d396745d87a6b60ccaf44d895d77441751cdde73b3ddec5e8a5b",
+      "blockNumber": 47068694,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "3843472944972658389277",
+          "rawAmount": "3843472944972658389277",
+          "reasons": [],
+          "symbol": "NEST",
+          "tokenAddress": "0x07c57e32a3c29d5659bda1d3efc2e7bf004e3035"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "0",
+          "principalRawAmount": "22013796",
+          "rawAmount": "22013796",
+          "reasons": [],
+          "symbol": "USDC",
+          "tokenAddress": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:93271",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-09-27T23:59:59Z"
+    },
+    {
+      "blockHash": "0x18d362c8af718dd6c06fd6172f612a4ac9678297a8bfcf479ce96af01061f194",
+      "blockNumber": 47156534,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "42592540296830017295",
+          "rawAmount": "42592540296830017295",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "18443003218055611660618",
+          "rawAmount": "18443003218055611660618",
+          "reasons": [],
+          "symbol": "DRV",
+          "tokenAddress": "0x9628bba16db41ea7fe1fd84f9ce53bc27c63f59b"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-09-28T23:59:59Z"
+    },
+    {
+      "blockHash": "0x18d362c8af718dd6c06fd6172f612a4ac9678297a8bfcf479ce96af01061f194",
+      "blockNumber": 47156534,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "8482864971060852104",
+          "rawAmount": "8482864971060852104",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "5290107605853867788719",
+          "rawAmount": "5290107605853867788719",
+          "reasons": [],
+          "symbol": "DRV",
+          "tokenAddress": "0x9628bba16db41ea7fe1fd84f9ce53bc27c63f59b"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-09-28T23:59:59Z"
+    },
+    {
+      "blockHash": "0x18d362c8af718dd6c06fd6172f612a4ac9678297a8bfcf479ce96af01061f194",
+      "blockNumber": 47156534,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "46652616889919559850",
+          "rawAmount": "46652616889919559850",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "0",
+          "principalRawAmount": "777973465",
+          "rawAmount": "777973465",
+          "reasons": [],
+          "symbol": "USDC",
+          "tokenAddress": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-09-28T23:59:59Z"
+    },
+    {
+      "blockHash": "0x18d362c8af718dd6c06fd6172f612a4ac9678297a8bfcf479ce96af01061f194",
+      "blockNumber": 47156534,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "0",
+          "principalRawAmount": "10374478",
+          "rawAmount": "10374478",
+          "reasons": [],
+          "symbol": "USDC",
+          "tokenAddress": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "2",
+          "principalRawAmount": "19406875",
+          "rawAmount": "19406877",
+          "reasons": [],
+          "symbol": "USD₮0",
+          "tokenAddress": "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-09-28T23:59:59Z"
+    },
+    {
+      "blockHash": "0x18d362c8af718dd6c06fd6172f612a4ac9678297a8bfcf479ce96af01061f194",
+      "blockNumber": 47156534,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "3843472944972658389277",
+          "rawAmount": "3843472944972658389277",
+          "reasons": [],
+          "symbol": "NEST",
+          "tokenAddress": "0x07c57e32a3c29d5659bda1d3efc2e7bf004e3035"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "0",
+          "principalRawAmount": "22013796",
+          "rawAmount": "22013796",
+          "reasons": [],
+          "symbol": "USDC",
+          "tokenAddress": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:93271",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-09-28T23:59:59Z"
+    },
+    {
+      "blockHash": "0x91b111db4f855bdb3a0ba5c1c194c45b085fd47961d69a0b01a90f8b5e7affa9",
+      "blockNumber": 47244374,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "42592540296830017295",
+          "rawAmount": "42592540296830017295",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "18443003218055611660618",
+          "rawAmount": "18443003218055611660618",
+          "reasons": [],
+          "symbol": "DRV",
+          "tokenAddress": "0x9628bba16db41ea7fe1fd84f9ce53bc27c63f59b"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-09-29T23:59:59Z"
+    },
+    {
+      "blockHash": "0x91b111db4f855bdb3a0ba5c1c194c45b085fd47961d69a0b01a90f8b5e7affa9",
+      "blockNumber": 47244374,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "8482864971060852104",
+          "rawAmount": "8482864971060852104",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "5290107605853867788719",
+          "rawAmount": "5290107605853867788719",
+          "reasons": [],
+          "symbol": "DRV",
+          "tokenAddress": "0x9628bba16db41ea7fe1fd84f9ce53bc27c63f59b"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-09-29T23:59:59Z"
+    },
+    {
+      "blockHash": "0x91b111db4f855bdb3a0ba5c1c194c45b085fd47961d69a0b01a90f8b5e7affa9",
+      "blockNumber": 47244374,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "46650635309591062977",
+          "rawAmount": "46650635309591062977",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "0",
+          "principalRawAmount": "778145775",
+          "rawAmount": "778145775",
+          "reasons": [],
+          "symbol": "USDC",
+          "tokenAddress": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-09-29T23:59:59Z"
+    },
+    {
+      "blockHash": "0x91b111db4f855bdb3a0ba5c1c194c45b085fd47961d69a0b01a90f8b5e7affa9",
+      "blockNumber": 47244374,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "0",
+          "principalRawAmount": "10374478",
+          "rawAmount": "10374478",
+          "reasons": [],
+          "symbol": "USDC",
+          "tokenAddress": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "2",
+          "principalRawAmount": "19406875",
+          "rawAmount": "19406877",
+          "reasons": [],
+          "symbol": "USD₮0",
+          "tokenAddress": "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-09-29T23:59:59Z"
+    },
+    {
+      "blockHash": "0x91b111db4f855bdb3a0ba5c1c194c45b085fd47961d69a0b01a90f8b5e7affa9",
+      "blockNumber": 47244374,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "3843472944972658389277",
+          "rawAmount": "3843472944972658389277",
+          "reasons": [],
+          "symbol": "NEST",
+          "tokenAddress": "0x07c57e32a3c29d5659bda1d3efc2e7bf004e3035"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "0",
+          "principalRawAmount": "22013796",
+          "rawAmount": "22013796",
+          "reasons": [],
+          "symbol": "USDC",
+          "tokenAddress": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:93271",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-09-29T23:59:59Z"
+    },
+    {
+      "blockHash": "0x7f007d6c7be27b00e3ecb5d29454de39ba7292067008dfe61f7e5d8cb501e077",
+      "blockNumber": 47332214,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "42592540296830017295",
+          "rawAmount": "42592540296830017295",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "18443003218055611660618",
+          "rawAmount": "18443003218055611660618",
+          "reasons": [],
+          "symbol": "DRV",
+          "tokenAddress": "0x9628bba16db41ea7fe1fd84f9ce53bc27c63f59b"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-09-30T23:59:59Z"
+    },
+    {
+      "blockHash": "0x7f007d6c7be27b00e3ecb5d29454de39ba7292067008dfe61f7e5d8cb501e077",
+      "blockNumber": 47332214,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "8482864971060852104",
+          "rawAmount": "8482864971060852104",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "5290107605853867788719",
+          "rawAmount": "5290107605853867788719",
+          "reasons": [],
+          "symbol": "DRV",
+          "tokenAddress": "0x9628bba16db41ea7fe1fd84f9ce53bc27c63f59b"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-09-30T23:59:59Z"
+    },
+    {
+      "blockHash": "0x7f007d6c7be27b00e3ecb5d29454de39ba7292067008dfe61f7e5d8cb501e077",
+      "blockNumber": 47332214,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "46650635309591062977",
+          "rawAmount": "46650635309591062977",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "0",
+          "principalRawAmount": "778145775",
+          "rawAmount": "778145775",
+          "reasons": [],
+          "symbol": "USDC",
+          "tokenAddress": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-09-30T23:59:59Z"
+    },
+    {
+      "blockHash": "0x7f007d6c7be27b00e3ecb5d29454de39ba7292067008dfe61f7e5d8cb501e077",
+      "blockNumber": 47332214,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "0",
+          "principalRawAmount": "10374478",
+          "rawAmount": "10374478",
+          "reasons": [],
+          "symbol": "USDC",
+          "tokenAddress": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "2",
+          "principalRawAmount": "19406875",
+          "rawAmount": "19406877",
+          "reasons": [],
+          "symbol": "USD₮0",
+          "tokenAddress": "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-09-30T23:59:59Z"
+    },
+    {
+      "blockHash": "0x7f007d6c7be27b00e3ecb5d29454de39ba7292067008dfe61f7e5d8cb501e077",
+      "blockNumber": 47332214,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "3843472944972658389277",
+          "rawAmount": "3843472944972658389277",
+          "reasons": [],
+          "symbol": "NEST",
+          "tokenAddress": "0x07c57e32a3c29d5659bda1d3efc2e7bf004e3035"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "0",
+          "principalRawAmount": "22013796",
+          "rawAmount": "22013796",
+          "reasons": [],
+          "symbol": "USDC",
+          "tokenAddress": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:93271",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-09-30T23:59:59Z"
+    },
+    {
+      "blockHash": "0x414cb9a8edeb7fa245fcd084fcf90f480049dbee96a7463cb6cca5062ace29fb",
+      "blockNumber": 47420054,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "42640663060715131267",
+          "rawAmount": "42640663060715131267",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "18431587968299818251297",
+          "rawAmount": "18431587968299818251297",
+          "reasons": [],
+          "symbol": "DRV",
+          "tokenAddress": "0x9628bba16db41ea7fe1fd84f9ce53bc27c63f59b"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-10-01T23:59:59Z"
+    },
+    {
+      "blockHash": "0x414cb9a8edeb7fa245fcd084fcf90f480049dbee96a7463cb6cca5062ace29fb",
+      "blockNumber": 47420054,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "8511965529575168864",
+          "rawAmount": "8511965529575168864",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "5283204632777195356395",
+          "rawAmount": "5283204632777195356395",
+          "reasons": [],
+          "symbol": "DRV",
+          "tokenAddress": "0x9628bba16db41ea7fe1fd84f9ce53bc27c63f59b"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-10-01T23:59:59Z"
+    },
+    {
+      "blockHash": "0x414cb9a8edeb7fa245fcd084fcf90f480049dbee96a7463cb6cca5062ace29fb",
+      "blockNumber": 47420054,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "46650635309591062977",
+          "rawAmount": "46650635309591062977",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "0",
+          "principalRawAmount": "778145775",
+          "rawAmount": "778145775",
+          "reasons": [],
+          "symbol": "USDC",
+          "tokenAddress": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-10-01T23:59:59Z"
+    },
+    {
+      "blockHash": "0x414cb9a8edeb7fa245fcd084fcf90f480049dbee96a7463cb6cca5062ace29fb",
+      "blockNumber": 47420054,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "0",
+          "principalRawAmount": "10374478",
+          "rawAmount": "10374478",
+          "reasons": [],
+          "symbol": "USDC",
+          "tokenAddress": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "2",
+          "principalRawAmount": "19406875",
+          "rawAmount": "19406877",
+          "reasons": [],
+          "symbol": "USD₮0",
+          "tokenAddress": "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-10-01T23:59:59Z"
+    },
+    {
+      "blockHash": "0x414cb9a8edeb7fa245fcd084fcf90f480049dbee96a7463cb6cca5062ace29fb",
+      "blockNumber": 47420054,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "3843472944972658389277",
+          "rawAmount": "3843472944972658389277",
+          "reasons": [],
+          "symbol": "NEST",
+          "tokenAddress": "0x07c57e32a3c29d5659bda1d3efc2e7bf004e3035"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "0",
+          "principalRawAmount": "22013796",
+          "rawAmount": "22013796",
+          "reasons": [],
+          "symbol": "USDC",
+          "tokenAddress": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:93271",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-10-01T23:59:59Z"
+    },
+    {
+      "blockHash": "0x65106914daebd37f12ffed26f0a689c5d49b50f1aa569c754b837426280d9e09",
+      "blockNumber": 47507894,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "42640663060715131267",
+          "rawAmount": "42640663060715131267",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "18431587968299818251297",
+          "rawAmount": "18431587968299818251297",
+          "reasons": [],
+          "symbol": "DRV",
+          "tokenAddress": "0x9628bba16db41ea7fe1fd84f9ce53bc27c63f59b"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-10-02T23:59:59Z"
+    },
+    {
+      "blockHash": "0x65106914daebd37f12ffed26f0a689c5d49b50f1aa569c754b837426280d9e09",
+      "blockNumber": 47507894,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "8511965529575168864",
+          "rawAmount": "8511965529575168864",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "5283204632777195356395",
+          "rawAmount": "5283204632777195356395",
+          "reasons": [],
+          "symbol": "DRV",
+          "tokenAddress": "0x9628bba16db41ea7fe1fd84f9ce53bc27c63f59b"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-10-02T23:59:59Z"
+    },
+    {
+      "blockHash": "0x65106914daebd37f12ffed26f0a689c5d49b50f1aa569c754b837426280d9e09",
+      "blockNumber": 47507894,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "46650635309591062977",
+          "rawAmount": "46650635309591062977",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "0",
+          "principalRawAmount": "778145775",
+          "rawAmount": "778145775",
+          "reasons": [],
+          "symbol": "USDC",
+          "tokenAddress": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-10-02T23:59:59Z"
+    },
+    {
+      "blockHash": "0x65106914daebd37f12ffed26f0a689c5d49b50f1aa569c754b837426280d9e09",
+      "blockNumber": 47507894,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "0",
+          "principalRawAmount": "10374478",
+          "rawAmount": "10374478",
+          "reasons": [],
+          "symbol": "USDC",
+          "tokenAddress": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "2",
+          "principalRawAmount": "19406875",
+          "rawAmount": "19406877",
+          "reasons": [],
+          "symbol": "USD₮0",
+          "tokenAddress": "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-10-02T23:59:59Z"
+    },
+    {
+      "blockHash": "0x65106914daebd37f12ffed26f0a689c5d49b50f1aa569c754b837426280d9e09",
+      "blockNumber": 47507894,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "3843472944972658389277",
+          "rawAmount": "3843472944972658389277",
+          "reasons": [],
+          "symbol": "NEST",
+          "tokenAddress": "0x07c57e32a3c29d5659bda1d3efc2e7bf004e3035"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "0",
+          "principalRawAmount": "22013796",
+          "rawAmount": "22013796",
+          "reasons": [],
+          "symbol": "USDC",
+          "tokenAddress": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:93271",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-10-02T23:59:59Z"
+    },
+    {
+      "blockHash": "0xdcd87901ff7fc45a753483db7e4de90c3d9f9be1bfb344bdf9433ef2ace3a95f",
+      "blockNumber": 47595650,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "42640663060715131267",
+          "rawAmount": "42640663060715131267",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "18431587968299818251297",
+          "rawAmount": "18431587968299818251297",
+          "reasons": [],
+          "symbol": "DRV",
+          "tokenAddress": "0x9628bba16db41ea7fe1fd84f9ce53bc27c63f59b"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-10-03T23:59:59Z"
+    },
+    {
+      "blockHash": "0xdcd87901ff7fc45a753483db7e4de90c3d9f9be1bfb344bdf9433ef2ace3a95f",
+      "blockNumber": 47595650,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "8511965529575168864",
+          "rawAmount": "8511965529575168864",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "5283204632777195356395",
+          "rawAmount": "5283204632777195356395",
+          "reasons": [],
+          "symbol": "DRV",
+          "tokenAddress": "0x9628bba16db41ea7fe1fd84f9ce53bc27c63f59b"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-10-03T23:59:59Z"
+    },
+    {
+      "blockHash": "0xdcd87901ff7fc45a753483db7e4de90c3d9f9be1bfb344bdf9433ef2ace3a95f",
+      "blockNumber": 47595650,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "46650635309591062977",
+          "rawAmount": "46650635309591062977",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "0",
+          "principalRawAmount": "778145775",
+          "rawAmount": "778145775",
+          "reasons": [],
+          "symbol": "USDC",
+          "tokenAddress": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-10-03T23:59:59Z"
+    },
+    {
+      "blockHash": "0xdcd87901ff7fc45a753483db7e4de90c3d9f9be1bfb344bdf9433ef2ace3a95f",
+      "blockNumber": 47595650,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "0",
+          "principalRawAmount": "10480353",
+          "rawAmount": "10480353",
+          "reasons": [],
+          "symbol": "USDC",
+          "tokenAddress": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "2",
+          "principalRawAmount": "19300934",
+          "rawAmount": "19300936",
+          "reasons": [],
+          "symbol": "USD₮0",
+          "tokenAddress": "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-10-03T23:59:59Z"
+    },
+    {
+      "blockHash": "0xdcd87901ff7fc45a753483db7e4de90c3d9f9be1bfb344bdf9433ef2ace3a95f",
+      "blockNumber": 47595650,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "3843472944972658389277",
+          "rawAmount": "3843472944972658389277",
+          "reasons": [],
+          "symbol": "NEST",
+          "tokenAddress": "0x07c57e32a3c29d5659bda1d3efc2e7bf004e3035"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "0",
+          "principalRawAmount": "22013796",
+          "rawAmount": "22013796",
+          "reasons": [],
+          "symbol": "USDC",
+          "tokenAddress": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:93271",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-10-03T23:59:59Z"
+    },
+    {
+      "blockHash": "0xf05049e4bb5777ceedc75ddc215b413cc05d20b87038ce1122b4d6af90364548",
+      "blockNumber": 47683490,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "42640663060715131267",
+          "rawAmount": "42640663060715131267",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "18431587968299818251297",
+          "rawAmount": "18431587968299818251297",
+          "reasons": [],
+          "symbol": "DRV",
+          "tokenAddress": "0x9628bba16db41ea7fe1fd84f9ce53bc27c63f59b"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-10-04T23:59:59Z"
+    },
+    {
+      "blockHash": "0xf05049e4bb5777ceedc75ddc215b413cc05d20b87038ce1122b4d6af90364548",
+      "blockNumber": 47683490,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "8511965529575168864",
+          "rawAmount": "8511965529575168864",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "5283204632777195356395",
+          "rawAmount": "5283204632777195356395",
+          "reasons": [],
+          "symbol": "DRV",
+          "tokenAddress": "0x9628bba16db41ea7fe1fd84f9ce53bc27c63f59b"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-10-04T23:59:59Z"
+    },
+    {
+      "blockHash": "0xf05049e4bb5777ceedc75ddc215b413cc05d20b87038ce1122b4d6af90364548",
+      "blockNumber": 47683490,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "46650635309591062977",
+          "rawAmount": "46650635309591062977",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "0",
+          "principalRawAmount": "778145775",
+          "rawAmount": "778145775",
+          "reasons": [],
+          "symbol": "USDC",
+          "tokenAddress": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-10-04T23:59:59Z"
+    },
+    {
+      "blockHash": "0xf05049e4bb5777ceedc75ddc215b413cc05d20b87038ce1122b4d6af90364548",
+      "blockNumber": 47683490,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "0",
+          "principalRawAmount": "10480353",
+          "rawAmount": "10480353",
+          "reasons": [],
+          "symbol": "USDC",
+          "tokenAddress": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "2",
+          "principalRawAmount": "19300934",
+          "rawAmount": "19300936",
+          "reasons": [],
+          "symbol": "USD₮0",
+          "tokenAddress": "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-10-04T23:59:59Z"
+    },
+    {
+      "blockHash": "0xf05049e4bb5777ceedc75ddc215b413cc05d20b87038ce1122b4d6af90364548",
+      "blockNumber": 47683490,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "3843472944972658389277",
+          "rawAmount": "3843472944972658389277",
+          "reasons": [],
+          "symbol": "NEST",
+          "tokenAddress": "0x07c57e32a3c29d5659bda1d3efc2e7bf004e3035"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "0",
+          "principalRawAmount": "22013796",
+          "rawAmount": "22013796",
+          "reasons": [],
+          "symbol": "USDC",
+          "tokenAddress": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:93271",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-10-04T23:59:59Z"
+    },
+    {
+      "blockHash": "0x9b4fba7134cef8df7d472215c17527b1e18bb08a5b13ddbc298f2742f4bc3587",
+      "blockNumber": 47771330,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "42640663060715131267",
+          "rawAmount": "42640663060715131267",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "18431587968299818251297",
+          "rawAmount": "18431587968299818251297",
+          "reasons": [],
+          "symbol": "DRV",
+          "tokenAddress": "0x9628bba16db41ea7fe1fd84f9ce53bc27c63f59b"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-10-05T23:59:59Z"
+    },
+    {
+      "blockHash": "0x9b4fba7134cef8df7d472215c17527b1e18bb08a5b13ddbc298f2742f4bc3587",
+      "blockNumber": 47771330,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "8511965529575168864",
+          "rawAmount": "8511965529575168864",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "5283204632777195356395",
+          "rawAmount": "5283204632777195356395",
+          "reasons": [],
+          "symbol": "DRV",
+          "tokenAddress": "0x9628bba16db41ea7fe1fd84f9ce53bc27c63f59b"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-10-05T23:59:59Z"
+    },
+    {
+      "blockHash": "0x9b4fba7134cef8df7d472215c17527b1e18bb08a5b13ddbc298f2742f4bc3587",
+      "blockNumber": 47771330,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "46650635309591062977",
+          "rawAmount": "46650635309591062977",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "0",
+          "principalRawAmount": "778145775",
+          "rawAmount": "778145775",
+          "reasons": [],
+          "symbol": "USDC",
+          "tokenAddress": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-10-05T23:59:59Z"
+    },
+    {
+      "blockHash": "0x9b4fba7134cef8df7d472215c17527b1e18bb08a5b13ddbc298f2742f4bc3587",
+      "blockNumber": 47771330,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "0",
+          "principalRawAmount": "10480353",
+          "rawAmount": "10480353",
+          "reasons": [],
+          "symbol": "USDC",
+          "tokenAddress": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "2",
+          "principalRawAmount": "19300934",
+          "rawAmount": "19300936",
+          "reasons": [],
+          "symbol": "USD₮0",
+          "tokenAddress": "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-10-05T23:59:59Z"
+    },
+    {
+      "blockHash": "0x9b4fba7134cef8df7d472215c17527b1e18bb08a5b13ddbc298f2742f4bc3587",
+      "blockNumber": 47771330,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "3843472944972658389277",
+          "rawAmount": "3843472944972658389277",
+          "reasons": [],
+          "symbol": "NEST",
+          "tokenAddress": "0x07c57e32a3c29d5659bda1d3efc2e7bf004e3035"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "0",
+          "principalRawAmount": "22013796",
+          "rawAmount": "22013796",
+          "reasons": [],
+          "symbol": "USDC",
+          "tokenAddress": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:93271",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-10-05T23:59:59Z"
+    },
+    {
+      "blockHash": "0x83a48b82886b4d7142bac50610c65249ddbc9e6ff9dc50d8cc929d4c57c50d7d",
+      "blockNumber": 47859170,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "42640663060715131267",
+          "rawAmount": "42640663060715131267",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "18431587968299818251297",
+          "rawAmount": "18431587968299818251297",
+          "reasons": [],
+          "symbol": "DRV",
+          "tokenAddress": "0x9628bba16db41ea7fe1fd84f9ce53bc27c63f59b"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-10-06T23:59:59Z"
+    },
+    {
+      "blockHash": "0x83a48b82886b4d7142bac50610c65249ddbc9e6ff9dc50d8cc929d4c57c50d7d",
+      "blockNumber": 47859170,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "8511965529575168864",
+          "rawAmount": "8511965529575168864",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "5283204632777195356395",
+          "rawAmount": "5283204632777195356395",
+          "reasons": [],
+          "symbol": "DRV",
+          "tokenAddress": "0x9628bba16db41ea7fe1fd84f9ce53bc27c63f59b"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-10-06T23:59:59Z"
+    },
+    {
+      "blockHash": "0x83a48b82886b4d7142bac50610c65249ddbc9e6ff9dc50d8cc929d4c57c50d7d",
+      "blockNumber": 47859170,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "46650635309591062977",
+          "rawAmount": "46650635309591062977",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "0",
+          "principalRawAmount": "778145775",
+          "rawAmount": "778145775",
+          "reasons": [],
+          "symbol": "USDC",
+          "tokenAddress": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-10-06T23:59:59Z"
+    },
+    {
+      "blockHash": "0x83a48b82886b4d7142bac50610c65249ddbc9e6ff9dc50d8cc929d4c57c50d7d",
+      "blockNumber": 47859170,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "0",
+          "principalRawAmount": "10566919",
+          "rawAmount": "10566919",
+          "reasons": [],
+          "symbol": "USDC",
+          "tokenAddress": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "2",
+          "principalRawAmount": "19214313",
+          "rawAmount": "19214315",
+          "reasons": [],
+          "symbol": "USD₮0",
+          "tokenAddress": "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-10-06T23:59:59Z"
+    },
+    {
+      "blockHash": "0x83a48b82886b4d7142bac50610c65249ddbc9e6ff9dc50d8cc929d4c57c50d7d",
+      "blockNumber": 47859170,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "3843472944972658389277",
+          "rawAmount": "3843472944972658389277",
+          "reasons": [],
+          "symbol": "NEST",
+          "tokenAddress": "0x07c57e32a3c29d5659bda1d3efc2e7bf004e3035"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "0",
+          "principalRawAmount": "22013796",
+          "rawAmount": "22013796",
+          "reasons": [],
+          "symbol": "USDC",
+          "tokenAddress": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:93271",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-10-06T23:59:59Z"
+    },
+    {
+      "blockHash": "0x5873bbdd37cd99d247631e8187caae609f44a7323fedcc4188199f81e9c74c2d",
+      "blockNumber": 47947010,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "42640663060715131267",
+          "rawAmount": "42640663060715131267",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "18431587968299818251297",
+          "rawAmount": "18431587968299818251297",
+          "reasons": [],
+          "symbol": "DRV",
+          "tokenAddress": "0x9628bba16db41ea7fe1fd84f9ce53bc27c63f59b"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-10-07T23:59:59Z"
+    },
+    {
+      "blockHash": "0x5873bbdd37cd99d247631e8187caae609f44a7323fedcc4188199f81e9c74c2d",
+      "blockNumber": 47947010,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "8511965529575168864",
+          "rawAmount": "8511965529575168864",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "5283204632777195356395",
+          "rawAmount": "5283204632777195356395",
+          "reasons": [],
+          "symbol": "DRV",
+          "tokenAddress": "0x9628bba16db41ea7fe1fd84f9ce53bc27c63f59b"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-10-07T23:59:59Z"
+    },
+    {
+      "blockHash": "0x5873bbdd37cd99d247631e8187caae609f44a7323fedcc4188199f81e9c74c2d",
+      "blockNumber": 47947010,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "46650635309591062977",
+          "rawAmount": "46650635309591062977",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "0",
+          "principalRawAmount": "778145775",
+          "rawAmount": "778145775",
+          "reasons": [],
+          "symbol": "USDC",
+          "tokenAddress": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-10-07T23:59:59Z"
+    },
+    {
+      "blockHash": "0x5873bbdd37cd99d247631e8187caae609f44a7323fedcc4188199f81e9c74c2d",
+      "blockNumber": 47947010,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "0",
+          "principalRawAmount": "10566919",
+          "rawAmount": "10566919",
+          "reasons": [],
+          "symbol": "USDC",
+          "tokenAddress": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "2",
+          "principalRawAmount": "19214313",
+          "rawAmount": "19214315",
+          "reasons": [],
+          "symbol": "USD₮0",
+          "tokenAddress": "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-10-07T23:59:59Z"
+    },
+    {
+      "blockHash": "0x5873bbdd37cd99d247631e8187caae609f44a7323fedcc4188199f81e9c74c2d",
+      "blockNumber": 47947010,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "3843472944972658389277",
+          "rawAmount": "3843472944972658389277",
+          "reasons": [],
+          "symbol": "NEST",
+          "tokenAddress": "0x07c57e32a3c29d5659bda1d3efc2e7bf004e3035"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "0",
+          "principalRawAmount": "22013796",
+          "rawAmount": "22013796",
+          "reasons": [],
+          "symbol": "USDC",
+          "tokenAddress": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:93271",
+      "reasons": [],
+      "status": "complete",
+      "timestamp": "2026-10-07T23:59:59Z"
+    },
+    {
+      "blockHash": "0x83d31bd7f314e204a7f2ee93aa0291fd928812935ae27460253d937cd4a74634",
+      "blockNumber": 47968581,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "42640663060715131267",
+          "rawAmount": "42640663060715131267",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "18431587968299818251297",
+          "rawAmount": "18431587968299818251297",
+          "reasons": [],
+          "symbol": "DRV",
+          "tokenAddress": "0x9628bba16db41ea7fe1fd84f9ce53bc27c63f59b"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "reasons": [
+        "current_day_partial"
+      ],
+      "status": "partial",
+      "timestamp": "2026-10-08T05:53:36Z"
+    },
+    {
+      "blockHash": "0x83d31bd7f314e204a7f2ee93aa0291fd928812935ae27460253d937cd4a74634",
+      "blockNumber": 47968581,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "8511965529575168864",
+          "rawAmount": "8511965529575168864",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "5283204632777195356395",
+          "rawAmount": "5283204632777195356395",
+          "reasons": [],
+          "symbol": "DRV",
+          "tokenAddress": "0x9628bba16db41ea7fe1fd84f9ce53bc27c63f59b"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "reasons": [
+        "current_day_partial"
+      ],
+      "status": "partial",
+      "timestamp": "2026-10-08T05:53:36Z"
+    },
+    {
+      "blockHash": "0x83d31bd7f314e204a7f2ee93aa0291fd928812935ae27460253d937cd4a74634",
+      "blockNumber": 47968581,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "46650635309591062977",
+          "rawAmount": "46650635309591062977",
+          "reasons": [],
+          "symbol": "WHYPE",
+          "tokenAddress": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "0",
+          "principalRawAmount": "778145775",
+          "rawAmount": "778145775",
+          "reasons": [],
+          "symbol": "USDC",
+          "tokenAddress": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "reasons": [
+        "current_day_partial"
+      ],
+      "status": "partial",
+      "timestamp": "2026-10-08T05:53:36Z"
+    },
+    {
+      "blockHash": "0x83d31bd7f314e204a7f2ee93aa0291fd928812935ae27460253d937cd4a74634",
+      "blockNumber": 47968581,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "0",
+          "principalRawAmount": "10566919",
+          "rawAmount": "10566919",
+          "reasons": [],
+          "symbol": "USDC",
+          "tokenAddress": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "2",
+          "principalRawAmount": "19214313",
+          "rawAmount": "19214315",
+          "reasons": [],
+          "symbol": "USD₮0",
+          "tokenAddress": "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+      "reasons": [
+        "current_day_partial"
+      ],
+      "status": "partial",
+      "timestamp": "2026-10-08T05:53:36Z"
+    },
+    {
+      "blockHash": "0x83d31bd7f314e204a7f2ee93aa0291fd928812935ae27460253d937cd4a74634",
+      "blockNumber": 47968581,
+      "chainId": 999,
+      "components": [
+        {
+          "amountQualifier": "exact",
+          "decimals": 18,
+          "feeRawAmount": "0",
+          "principalRawAmount": "3843472944972658389277",
+          "rawAmount": "3843472944972658389277",
+          "reasons": [],
+          "symbol": "NEST",
+          "tokenAddress": "0x07c57e32a3c29d5659bda1d3efc2e7bf004e3035"
+        },
+        {
+          "amountQualifier": "exact",
+          "decimals": 6,
+          "feeRawAmount": "0",
+          "principalRawAmount": "22013796",
+          "rawAmount": "22013796",
+          "reasons": [],
+          "symbol": "USDC",
+          "tokenAddress": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+        }
+      ],
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:93271",
+      "reasons": [
+        "current_day_partial"
+      ],
+      "status": "partial",
+      "timestamp": "2026-10-08T05:53:36Z"
+    }
+  ],
+  "capitalPoints": [
+    {
+      "currentBalanceUsd": "11318.040285787361",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "timestamp": "2026-10-06T23:00:00Z",
+      "totalPnlUsd": "939.2156688839477"
+    },
+    {
+      "currentBalanceUsd": "11347.399299283516",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "timestamp": "2026-10-07T00:00:00Z",
+      "totalPnlUsd": "968.5746823801019"
+    },
+    {
+      "currentBalanceUsd": "11353.493049213568",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "timestamp": "2026-10-07T01:00:00Z",
+      "totalPnlUsd": "974.6684323101545"
+    },
+    {
+      "currentBalanceUsd": "11148.636062026762",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "timestamp": "2026-10-07T02:00:00Z",
+      "totalPnlUsd": "769.8114451233487"
+    },
+    {
+      "currentBalanceUsd": "11097.292118914107",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "timestamp": "2026-10-07T03:00:00Z",
+      "totalPnlUsd": "718.4675020106934"
+    },
+    {
+      "currentBalanceUsd": "11136.63146446064",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "timestamp": "2026-10-07T04:00:00Z",
+      "totalPnlUsd": "757.8068475572254"
+    },
+    {
+      "currentBalanceUsd": "11121.034271357103",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "timestamp": "2026-10-07T05:00:00Z",
+      "totalPnlUsd": "742.2096544536889"
+    },
+    {
+      "currentBalanceUsd": "11177.501481495325",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "timestamp": "2026-10-07T06:00:00Z",
+      "totalPnlUsd": "798.676864591911"
+    },
+    {
+      "currentBalanceUsd": "11200.530579888089",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "timestamp": "2026-10-07T07:00:00Z",
+      "totalPnlUsd": "821.7059629846754"
+    },
+    {
+      "currentBalanceUsd": "11188.492755944482",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "timestamp": "2026-10-07T08:00:00Z",
+      "totalPnlUsd": "809.6681390410686"
+    },
+    {
+      "currentBalanceUsd": "11119.559628954157",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "timestamp": "2026-10-07T09:00:00Z",
+      "totalPnlUsd": "740.7350120507435"
+    },
+    {
+      "currentBalanceUsd": "10999.967664095244",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "timestamp": "2026-10-07T10:00:00Z",
+      "totalPnlUsd": "621.1430471918302"
+    },
+    {
+      "currentBalanceUsd": "10755.628559251487",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "timestamp": "2026-10-07T11:00:00Z",
+      "totalPnlUsd": "376.8039423480732"
+    },
+    {
+      "currentBalanceUsd": "10568.926820655903",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "timestamp": "2026-10-07T12:00:00Z",
+      "totalPnlUsd": "190.102203752489"
+    },
+    {
+      "currentBalanceUsd": "10451.435085441182",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "timestamp": "2026-10-07T13:00:00Z",
+      "totalPnlUsd": "72.61046853776861"
+    },
+    {
+      "currentBalanceUsd": "10092.748450857056",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "timestamp": "2026-10-07T14:00:00Z",
+      "totalPnlUsd": "-286.0761660463577"
+    },
+    {
+      "currentBalanceUsd": "10187.906600938728",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "timestamp": "2026-10-07T15:00:00Z",
+      "totalPnlUsd": "-190.91801596468576"
+    },
+    {
+      "currentBalanceUsd": "10684.560352244105",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "timestamp": "2026-10-07T16:00:00Z",
+      "totalPnlUsd": "305.73573534069146"
+    },
+    {
+      "currentBalanceUsd": "10669.69852202171",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "timestamp": "2026-10-07T17:00:00Z",
+      "totalPnlUsd": "290.87390511829653"
+    },
+    {
+      "currentBalanceUsd": "10484.635350086402",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "timestamp": "2026-10-07T18:00:00Z",
+      "totalPnlUsd": "105.81073318298877"
+    },
+    {
+      "currentBalanceUsd": "10443.62127303474",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "timestamp": "2026-10-07T19:00:00Z",
+      "totalPnlUsd": "64.79665613132602"
+    },
+    {
+      "currentBalanceUsd": "10517.892251355239",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "timestamp": "2026-10-07T20:00:00Z",
+      "totalPnlUsd": "139.06763445182514"
+    },
+    {
+      "currentBalanceUsd": "10570.085572864498",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "timestamp": "2026-10-07T21:00:00Z",
+      "totalPnlUsd": "191.26095596108462"
+    },
+    {
+      "currentBalanceUsd": "10553.001173108481",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "timestamp": "2026-10-07T22:00:00Z",
+      "totalPnlUsd": "174.17655620506775"
+    },
+    {
+      "currentBalanceUsd": "10516.152001276287",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "timestamp": "2026-10-07T23:00:00Z",
+      "totalPnlUsd": "137.32738437287298"
+    },
+    {
+      "currentBalanceUsd": "10680.680935850227",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "timestamp": "2026-10-08T00:00:00Z",
+      "totalPnlUsd": "301.8563189468132"
+    },
+    {
+      "currentBalanceUsd": "10682.545950213504",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "timestamp": "2026-10-08T01:00:00Z",
+      "totalPnlUsd": "303.7213333100899"
+    },
+    {
+      "currentBalanceUsd": "10700.10885483456",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "timestamp": "2026-10-08T02:00:00Z",
+      "totalPnlUsd": "321.284237931146"
+    },
+    {
+      "currentBalanceUsd": "10693.032938403661",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "timestamp": "2026-10-08T03:00:00Z",
+      "totalPnlUsd": "314.2083215002476"
+    },
+    {
+      "currentBalanceUsd": "10467.40905270428",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "timestamp": "2026-10-08T04:00:00Z",
+      "totalPnlUsd": "88.58443580086714"
+    },
+    {
+      "currentBalanceUsd": "10390.812018454808",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "timestamp": "2026-10-08T05:00:00Z",
+      "totalPnlUsd": "11.987401551394214"
+    },
+    {
+      "currentBalanceUsd": "2823.581792411241",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "timestamp": "2026-10-06T23:00:00Z",
+      "totalPnlUsd": "1072.9825903488834"
+    },
+    {
+      "currentBalanceUsd": "2830.827585028349",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "timestamp": "2026-10-07T00:00:00Z",
+      "totalPnlUsd": "1080.2283829659912"
+    },
+    {
+      "currentBalanceUsd": "2832.4154741236543",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "timestamp": "2026-10-07T01:00:00Z",
+      "totalPnlUsd": "1081.8162720612966"
+    },
+    {
+      "currentBalanceUsd": "2780.972873725322",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "timestamp": "2026-10-07T02:00:00Z",
+      "totalPnlUsd": "1030.3736716629644"
+    },
+    {
+      "currentBalanceUsd": "2768.0921318220517",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "timestamp": "2026-10-07T03:00:00Z",
+      "totalPnlUsd": "1017.4929297596939"
+    },
+    {
+      "currentBalanceUsd": "2789.8090900384823",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "timestamp": "2026-10-07T04:00:00Z",
+      "totalPnlUsd": "1039.30240722576"
+    },
+    {
+      "currentBalanceUsd": "2785.928832906274",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "timestamp": "2026-10-07T05:00:00Z",
+      "totalPnlUsd": "1035.4221500935514"
+    },
+    {
+      "currentBalanceUsd": "2800.073469474166",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "timestamp": "2026-10-07T06:00:00Z",
+      "totalPnlUsd": "1049.5667866614435"
+    },
+    {
+      "currentBalanceUsd": "2805.8230466114005",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "timestamp": "2026-10-07T07:00:00Z",
+      "totalPnlUsd": "1055.3163637986781"
+    },
+    {
+      "currentBalanceUsd": "2802.8046199050386",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "timestamp": "2026-10-07T08:00:00Z",
+      "totalPnlUsd": "1052.2979370923163"
+    },
+    {
+      "currentBalanceUsd": "2785.2096484873477",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "timestamp": "2026-10-07T09:00:00Z",
+      "totalPnlUsd": "1034.7029656746254"
+    },
+    {
+      "currentBalanceUsd": "2755.277680384257",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "timestamp": "2026-10-07T10:00:00Z",
+      "totalPnlUsd": "1004.7709975715347"
+    },
+    {
+      "currentBalanceUsd": "2689.978253417236",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "timestamp": "2026-10-07T11:00:00Z",
+      "totalPnlUsd": "939.4715706045135"
+    },
+    {
+      "currentBalanceUsd": "2637.5765631221275",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "timestamp": "2026-10-07T12:00:00Z",
+      "totalPnlUsd": "887.0698803094051"
+    },
+    {
+      "currentBalanceUsd": "2603.3473205235973",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "timestamp": "2026-10-07T13:00:00Z",
+      "totalPnlUsd": "852.840637710875"
+    },
+    {
+      "currentBalanceUsd": "2491.1931467371915",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "timestamp": "2026-10-07T14:00:00Z",
+      "totalPnlUsd": "740.6864639244691"
+    },
+    {
+      "currentBalanceUsd": "2524.684248981215",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "timestamp": "2026-10-07T15:00:00Z",
+      "totalPnlUsd": "774.1775661684928"
+    },
+    {
+      "currentBalanceUsd": "2706.5294105651747",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "timestamp": "2026-10-07T16:00:00Z",
+      "totalPnlUsd": "958.2476225371738"
+    },
+    {
+      "currentBalanceUsd": "2703.612467372485",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "timestamp": "2026-10-07T17:00:00Z",
+      "totalPnlUsd": "955.330679344484"
+    },
+    {
+      "currentBalanceUsd": "2653.7561143558014",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "timestamp": "2026-10-07T18:00:00Z",
+      "totalPnlUsd": "905.4743263278006"
+    },
+    {
+      "currentBalanceUsd": "2640.026985653736",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "timestamp": "2026-10-07T19:00:00Z",
+      "totalPnlUsd": "891.7451976257353"
+    },
+    {
+      "currentBalanceUsd": "2663.5914744842516",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "timestamp": "2026-10-07T20:00:00Z",
+      "totalPnlUsd": "915.3096864562508"
+    },
+    {
+      "currentBalanceUsd": "2676.0744917080237",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "timestamp": "2026-10-07T21:00:00Z",
+      "totalPnlUsd": "927.7927036800229"
+    },
+    {
+      "currentBalanceUsd": "2672.8118807212168",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "timestamp": "2026-10-07T22:00:00Z",
+      "totalPnlUsd": "924.5300926932159"
+    },
+    {
+      "currentBalanceUsd": "2661.419128067026",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "timestamp": "2026-10-07T23:00:00Z",
+      "totalPnlUsd": "913.1373400390253"
+    },
+    {
+      "currentBalanceUsd": "2706.3471698944986",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "timestamp": "2026-10-08T00:00:00Z",
+      "totalPnlUsd": "958.0653818664978"
+    },
+    {
+      "currentBalanceUsd": "2716.4695422385107",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "timestamp": "2026-10-08T01:00:00Z",
+      "totalPnlUsd": "968.2253674097128"
+    },
+    {
+      "currentBalanceUsd": "2721.4399034822354",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "timestamp": "2026-10-08T02:00:00Z",
+      "totalPnlUsd": "973.1957286534375"
+    },
+    {
+      "currentBalanceUsd": "2719.6883615123725",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "timestamp": "2026-10-08T03:00:00Z",
+      "totalPnlUsd": "971.4441866835746"
+    },
+    {
+      "currentBalanceUsd": "2657.1547355310418",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "timestamp": "2026-10-08T04:00:00Z",
+      "totalPnlUsd": "908.9105607022439"
+    },
+    {
+      "currentBalanceUsd": "2637.7593199259627",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "timestamp": "2026-10-08T05:00:00Z",
+      "totalPnlUsd": "889.5151450971648"
+    },
+    {
+      "currentBalanceUsd": "5045.669744488261",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "timestamp": "2026-10-06T23:00:00Z",
+      "totalPnlUsd": "55.49179762365202"
+    },
+    {
+      "currentBalanceUsd": "5046.383761205048",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "timestamp": "2026-10-07T00:00:00Z",
+      "totalPnlUsd": "56.20581434043925"
+    },
+    {
+      "currentBalanceUsd": "5055.285867945929",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "timestamp": "2026-10-07T01:00:00Z",
+      "totalPnlUsd": "65.10792108131955"
+    },
+    {
+      "currentBalanceUsd": "4963.93942256496",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "timestamp": "2026-10-07T02:00:00Z",
+      "totalPnlUsd": "-26.238524299648816"
+    },
+    {
+      "currentBalanceUsd": "5001.931816306259",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "timestamp": "2026-10-07T03:00:00Z",
+      "totalPnlUsd": "11.75386944164984"
+    },
+    {
+      "currentBalanceUsd": "4995.975404035056",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "timestamp": "2026-10-07T04:00:00Z",
+      "totalPnlUsd": "5.79745717044716"
+    },
+    {
+      "currentBalanceUsd": "4985.548382246876",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "timestamp": "2026-10-07T05:00:00Z",
+      "totalPnlUsd": "-4.629564617733195"
+    },
+    {
+      "currentBalanceUsd": "5005.865138131229",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "timestamp": "2026-10-07T06:00:00Z",
+      "totalPnlUsd": "15.687191266620175"
+    },
+    {
+      "currentBalanceUsd": "5016.495443542007",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "timestamp": "2026-10-07T07:00:00Z",
+      "totalPnlUsd": "26.317496677397685"
+    },
+    {
+      "currentBalanceUsd": "5012.727732865163",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "timestamp": "2026-10-07T08:00:00Z",
+      "totalPnlUsd": "22.549786000553468"
+    },
+    {
+      "currentBalanceUsd": "5007.397498780504",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "timestamp": "2026-10-07T09:00:00Z",
+      "totalPnlUsd": "17.219551915894954"
+    },
+    {
+      "currentBalanceUsd": "4964.820728107488",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "timestamp": "2026-10-07T10:00:00Z",
+      "totalPnlUsd": "-25.35721875712079"
+    },
+    {
+      "currentBalanceUsd": "4948.81530981338",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "timestamp": "2026-10-07T11:00:00Z",
+      "totalPnlUsd": "-41.362637051229285"
+    },
+    {
+      "currentBalanceUsd": "4934.731811911338",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "timestamp": "2026-10-07T12:00:00Z",
+      "totalPnlUsd": "-55.44613495327121"
+    },
+    {
+      "currentBalanceUsd": "4926.780012902926",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "timestamp": "2026-10-07T13:00:00Z",
+      "totalPnlUsd": "-63.39793396168352"
+    },
+    {
+      "currentBalanceUsd": "4917.0585673264195",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "timestamp": "2026-10-07T14:00:00Z",
+      "totalPnlUsd": "-73.1193795381896"
+    },
+    {
+      "currentBalanceUsd": "4904.539758078261",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "timestamp": "2026-10-07T15:00:00Z",
+      "totalPnlUsd": "-85.63818878634811"
+    },
+    {
+      "currentBalanceUsd": "4905.944119050422",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "timestamp": "2026-10-07T16:00:00Z",
+      "totalPnlUsd": "-84.23382781418695"
+    },
+    {
+      "currentBalanceUsd": "4887.816956639516",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "timestamp": "2026-10-07T17:00:00Z",
+      "totalPnlUsd": "-102.36099022509279"
+    },
+    {
+      "currentBalanceUsd": "4856.608862286658",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "timestamp": "2026-10-07T18:00:00Z",
+      "totalPnlUsd": "-133.5690845779509"
+    },
+    {
+      "currentBalanceUsd": "4874.308969365562",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "timestamp": "2026-10-07T19:00:00Z",
+      "totalPnlUsd": "-115.8689774990471"
+    },
+    {
+      "currentBalanceUsd": "4852.568109722903",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "timestamp": "2026-10-07T20:00:00Z",
+      "totalPnlUsd": "-137.60983714170652"
+    },
+    {
+      "currentBalanceUsd": "4881.478877856918",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "timestamp": "2026-10-07T21:00:00Z",
+      "totalPnlUsd": "-108.69906900769092"
+    },
+    {
+      "currentBalanceUsd": "4861.742979626913",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "timestamp": "2026-10-07T22:00:00Z",
+      "totalPnlUsd": "-128.43496723769567"
+    },
+    {
+      "currentBalanceUsd": "4872.169587990809",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "timestamp": "2026-10-07T23:00:00Z",
+      "totalPnlUsd": "-118.0083588737998"
+    },
+    {
+      "currentBalanceUsd": "4892.76144419853",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "timestamp": "2026-10-08T00:00:00Z",
+      "totalPnlUsd": "-97.4165026660794"
+    },
+    {
+      "currentBalanceUsd": "4900.461310265196",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "timestamp": "2026-10-08T01:00:00Z",
+      "totalPnlUsd": "-89.7166365994135"
+    },
+    {
+      "currentBalanceUsd": "4899.454142715034",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "timestamp": "2026-10-08T02:00:00Z",
+      "totalPnlUsd": "-90.72380414957479"
+    },
+    {
+      "currentBalanceUsd": "4895.966013366637",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "timestamp": "2026-10-08T03:00:00Z",
+      "totalPnlUsd": "-94.2119334979725"
+    },
+    {
+      "currentBalanceUsd": "4875.365547851509",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "timestamp": "2026-10-08T04:00:00Z",
+      "totalPnlUsd": "-114.81239901309982"
+    },
+    {
+      "currentBalanceUsd": "4841.849817051772",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "timestamp": "2026-10-08T05:00:00Z",
+      "totalPnlUsd": "-148.32812981283678"
+    },
+    {
+      "currentBalanceUsd": "29.771356574484624",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+      "timestamp": "2026-10-06T23:00:00Z",
+      "totalPnlUsd": "6.3034195148651335"
+    },
+    {
+      "currentBalanceUsd": "29.77133163927977",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+      "timestamp": "2026-10-07T00:00:00Z",
+      "totalPnlUsd": "6.303394579660278"
+    },
+    {
+      "currentBalanceUsd": "29.77168992080385",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+      "timestamp": "2026-10-07T01:00:00Z",
+      "totalPnlUsd": "6.3037528611843605"
+    },
+    {
+      "currentBalanceUsd": "29.772273481191053",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+      "timestamp": "2026-10-07T02:00:00Z",
+      "totalPnlUsd": "6.304336421571563"
+    },
+    {
+      "currentBalanceUsd": "29.77432820402031",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+      "timestamp": "2026-10-07T03:00:00Z",
+      "totalPnlUsd": "6.30639114440082"
+    },
+    {
+      "currentBalanceUsd": "29.77422184664612",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+      "timestamp": "2026-10-07T04:00:00Z",
+      "totalPnlUsd": "6.30628478702663"
+    },
+    {
+      "currentBalanceUsd": "29.77476965254552",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+      "timestamp": "2026-10-07T05:00:00Z",
+      "totalPnlUsd": "6.306832592926028"
+    },
+    {
+      "currentBalanceUsd": "29.774555108946185",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+      "timestamp": "2026-10-07T06:00:00Z",
+      "totalPnlUsd": "6.306618049326694"
+    },
+    {
+      "currentBalanceUsd": "29.77470694188492",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+      "timestamp": "2026-10-07T07:00:00Z",
+      "totalPnlUsd": "6.306769882265428"
+    },
+    {
+      "currentBalanceUsd": "29.775032823034966",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+      "timestamp": "2026-10-07T08:00:00Z",
+      "totalPnlUsd": "6.307095763415475"
+    },
+    {
+      "currentBalanceUsd": "29.775527531415445",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+      "timestamp": "2026-10-07T09:00:00Z",
+      "totalPnlUsd": "6.307590471795955"
+    },
+    {
+      "currentBalanceUsd": "29.783471718043728",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+      "timestamp": "2026-10-07T10:00:00Z",
+      "totalPnlUsd": "6.315534658424237"
+    },
+    {
+      "currentBalanceUsd": "29.77508012165349",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+      "timestamp": "2026-10-07T11:00:00Z",
+      "totalPnlUsd": "6.307143062034001"
+    },
+    {
+      "currentBalanceUsd": "29.77536210488247",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+      "timestamp": "2026-10-07T12:00:00Z",
+      "totalPnlUsd": "6.307425045262978"
+    },
+    {
+      "currentBalanceUsd": "29.77545997628978",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+      "timestamp": "2026-10-07T13:00:00Z",
+      "totalPnlUsd": "6.30752291667029"
+    },
+    {
+      "currentBalanceUsd": "29.77492613027807",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+      "timestamp": "2026-10-07T14:00:00Z",
+      "totalPnlUsd": "6.306989070658581"
+    },
+    {
+      "currentBalanceUsd": "29.769311374659143",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+      "timestamp": "2026-10-07T15:00:00Z",
+      "totalPnlUsd": "6.301374315039652"
+    },
+    {
+      "currentBalanceUsd": "29.76981155607301",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+      "timestamp": "2026-10-07T16:00:00Z",
+      "totalPnlUsd": "6.301874496453518"
+    },
+    {
+      "currentBalanceUsd": "29.769820330779012",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+      "timestamp": "2026-10-07T17:00:00Z",
+      "totalPnlUsd": "6.301883271159522"
+    },
+    {
+      "currentBalanceUsd": "29.770184727770122",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+      "timestamp": "2026-10-07T18:00:00Z",
+      "totalPnlUsd": "6.302247668150631"
+    },
+    {
+      "currentBalanceUsd": "29.776193861395324",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+      "timestamp": "2026-10-07T19:00:00Z",
+      "totalPnlUsd": "6.308256801775833"
+    },
+    {
+      "currentBalanceUsd": "29.77072590756027",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+      "timestamp": "2026-10-07T20:00:00Z",
+      "totalPnlUsd": "6.3027888479407785"
+    },
+    {
+      "currentBalanceUsd": "29.7714030228231",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+      "timestamp": "2026-10-07T21:00:00Z",
+      "totalPnlUsd": "6.30346596320361"
+    },
+    {
+      "currentBalanceUsd": "29.77171400917968",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+      "timestamp": "2026-10-07T22:00:00Z",
+      "totalPnlUsd": "6.303776949560188"
+    },
+    {
+      "currentBalanceUsd": "29.770692059138728",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+      "timestamp": "2026-10-07T23:00:00Z",
+      "totalPnlUsd": "6.302754999519237"
+    },
+    {
+      "currentBalanceUsd": "29.770989069857954",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+      "timestamp": "2026-10-08T00:00:00Z",
+      "totalPnlUsd": "6.3030520102384635"
+    },
+    {
+      "currentBalanceUsd": "29.77091726949656",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+      "timestamp": "2026-10-08T01:00:00Z",
+      "totalPnlUsd": "6.30298020987707"
+    },
+    {
+      "currentBalanceUsd": "29.772026775326335",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+      "timestamp": "2026-10-08T02:00:00Z",
+      "totalPnlUsd": "6.304089715706844"
+    },
+    {
+      "currentBalanceUsd": "29.77152128131998",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+      "timestamp": "2026-10-08T03:00:00Z",
+      "totalPnlUsd": "6.30358422170049"
+    },
+    {
+      "currentBalanceUsd": "29.772699969870814",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+      "timestamp": "2026-10-08T04:00:00Z",
+      "totalPnlUsd": "6.304762910251323"
+    },
+    {
+      "currentBalanceUsd": "29.772860912930163",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+      "timestamp": "2026-10-08T05:00:00Z",
+      "totalPnlUsd": "6.304923853310672"
+    },
+    {
+      "currentBalanceUsd": "68.69866354270266",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:93271",
+      "timestamp": "2026-10-06T23:00:00Z",
+      "totalPnlUsd": "41.404630297615725"
+    },
+    {
+      "currentBalanceUsd": "68.1820743738784",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:93271",
+      "timestamp": "2026-10-07T00:00:00Z",
+      "totalPnlUsd": "40.88804112879146"
+    },
+    {
+      "currentBalanceUsd": "68.18816767060963",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:93271",
+      "timestamp": "2026-10-07T01:00:00Z",
+      "totalPnlUsd": "40.894134425522694"
+    },
+    {
+      "currentBalanceUsd": "66.83352623812712",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:93271",
+      "timestamp": "2026-10-07T02:00:00Z",
+      "totalPnlUsd": "39.539492993040184"
+    },
+    {
+      "currentBalanceUsd": "66.87635518853033",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:93271",
+      "timestamp": "2026-10-07T03:00:00Z",
+      "totalPnlUsd": "39.58232194344339"
+    },
+    {
+      "currentBalanceUsd": "66.68723975839917",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:93271",
+      "timestamp": "2026-10-07T04:00:00Z",
+      "totalPnlUsd": "39.393206513312236"
+    },
+    {
+      "currentBalanceUsd": "66.76702894118039",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:93271",
+      "timestamp": "2026-10-07T05:00:00Z",
+      "totalPnlUsd": "39.47299569609345"
+    },
+    {
+      "currentBalanceUsd": "66.84616004269297",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:93271",
+      "timestamp": "2026-10-07T06:00:00Z",
+      "totalPnlUsd": "39.552126797606036"
+    },
+    {
+      "currentBalanceUsd": "66.8281545806445",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:93271",
+      "timestamp": "2026-10-07T07:00:00Z",
+      "totalPnlUsd": "39.53412133555756"
+    },
+    {
+      "currentBalanceUsd": "66.87788944787225",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:93271",
+      "timestamp": "2026-10-07T08:00:00Z",
+      "totalPnlUsd": "39.58385620278531"
+    },
+    {
+      "currentBalanceUsd": "66.82857186863504",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:93271",
+      "timestamp": "2026-10-07T09:00:00Z",
+      "totalPnlUsd": "39.5345386235481"
+    },
+    {
+      "currentBalanceUsd": "66.67970705627073",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:93271",
+      "timestamp": "2026-10-07T10:00:00Z",
+      "totalPnlUsd": "39.38567381118379"
+    },
+    {
+      "currentBalanceUsd": "66.24842670038058",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:93271",
+      "timestamp": "2026-10-07T11:00:00Z",
+      "totalPnlUsd": "38.95439345529364"
+    },
+    {
+      "currentBalanceUsd": "66.22472336068166",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:93271",
+      "timestamp": "2026-10-07T12:00:00Z",
+      "totalPnlUsd": "38.93069011559473"
+    },
+    {
+      "currentBalanceUsd": "65.99451196166359",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:93271",
+      "timestamp": "2026-10-07T13:00:00Z",
+      "totalPnlUsd": "38.700478716576654"
+    },
+    {
+      "currentBalanceUsd": "65.96710651697525",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:93271",
+      "timestamp": "2026-10-07T14:00:00Z",
+      "totalPnlUsd": "38.67307327188831"
+    },
+    {
+      "currentBalanceUsd": "65.88206256365301",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:93271",
+      "timestamp": "2026-10-07T15:00:00Z",
+      "totalPnlUsd": "38.58802931856607"
+    },
+    {
+      "currentBalanceUsd": "66.00898278604691",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:93271",
+      "timestamp": "2026-10-07T16:00:00Z",
+      "totalPnlUsd": "38.71494954095998"
+    },
+    {
+      "currentBalanceUsd": "65.92625511670687",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:93271",
+      "timestamp": "2026-10-07T17:00:00Z",
+      "totalPnlUsd": "38.63222187161993"
+    },
+    {
+      "currentBalanceUsd": "65.34600330153602",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:93271",
+      "timestamp": "2026-10-07T18:00:00Z",
+      "totalPnlUsd": "38.05197005644908"
+    },
+    {
+      "currentBalanceUsd": "65.32018712828638",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:93271",
+      "timestamp": "2026-10-07T19:00:00Z",
+      "totalPnlUsd": "38.02615388319944"
+    },
+    {
+      "currentBalanceUsd": "65.07202251878559",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:93271",
+      "timestamp": "2026-10-07T20:00:00Z",
+      "totalPnlUsd": "37.77798927369865"
+    },
+    {
+      "currentBalanceUsd": "80.58701320993161",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:93271",
+      "timestamp": "2026-10-07T21:00:00Z",
+      "totalPnlUsd": "53.29326391357463"
+    },
+    {
+      "currentBalanceUsd": "80.58444976950582",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:93271",
+      "timestamp": "2026-10-07T22:00:00Z",
+      "totalPnlUsd": "53.29070047314884"
+    },
+    {
+      "currentBalanceUsd": "80.46478028884535",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:93271",
+      "timestamp": "2026-10-07T23:00:00Z",
+      "totalPnlUsd": "53.17103099248836"
+    },
+    {
+      "currentBalanceUsd": "80.57621184698998",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:93271",
+      "timestamp": "2026-10-08T00:00:00Z",
+      "totalPnlUsd": "53.28246255063299"
+    },
+    {
+      "currentBalanceUsd": "80.57600449288564",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:93271",
+      "timestamp": "2026-10-08T01:00:00Z",
+      "totalPnlUsd": "53.28225519652866"
+    },
+    {
+      "currentBalanceUsd": "80.06112405857597",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:93271",
+      "timestamp": "2026-10-08T02:00:00Z",
+      "totalPnlUsd": "52.767374762218985"
+    },
+    {
+      "currentBalanceUsd": "79.78316417489752",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:93271",
+      "timestamp": "2026-10-08T03:00:00Z",
+      "totalPnlUsd": "52.489414878540536"
+    },
+    {
+      "currentBalanceUsd": "79.61932950521782",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:93271",
+      "timestamp": "2026-10-08T04:00:00Z",
+      "totalPnlUsd": "52.325580208860835"
+    },
+    {
+      "currentBalanceUsd": "79.48750684193413",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:93271",
+      "timestamp": "2026-10-08T05:00:00Z",
+      "totalPnlUsd": "52.19375754557715"
+    }
+  ],
+  "filters": {
+    "chainIds": [
+      999
+    ],
+    "protocols": [
+      "nest"
+    ],
+    "rewardTokens": []
+  },
+  "period": {
+    "from": "2026-10-07T00:00:00Z",
+    "to": "2026-10-08T05:53:36Z"
+  },
+  "positions": [
+    {
+      "activeFrom": "2026-09-19T15:23:00Z",
+      "activeTo": null,
+      "chainId": 999,
+      "metadata": {
+        "poolAddress": "0x34a4539f9527d20985e3d14e81d8b473015acf9c",
+        "protocolType": "nest",
+        "underlying": [
+          {
+            "address": "0x5555555555555555555555555555555555555555",
+            "decimals": 18,
+            "symbol": "WHYPE"
+          },
+          {
+            "address": "0x9628bba16db41ea7fe1fd84f9ce53bc27c63f59b",
+            "decimals": 18,
+            "symbol": "DRV"
+          }
+        ]
+      },
+      "nftManagerAddress": "0xeaf58788a405f3253814b4559391a22be8616250",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+      "positionRootTokenId": "eaf58788a405f3253814b4559391a22be8616250:90822",
+      "positionType": "nft",
+      "protocol": "nest",
+      "sickleAddress": "0x05a34ca31a38c136b8489d4147112cfc4a92a155",
+      "tokenId": "90822"
+    },
+    {
+      "activeFrom": "2026-09-22T10:18:00Z",
+      "activeTo": null,
+      "chainId": 999,
+      "metadata": {
+        "poolAddress": "0x34a4539f9527d20985e3d14e81d8b473015acf9c",
+        "protocolType": "nest",
+        "underlying": [
+          {
+            "address": "0x5555555555555555555555555555555555555555",
+            "decimals": 18,
+            "symbol": "WHYPE"
+          },
+          {
+            "address": "0x9628bba16db41ea7fe1fd84f9ce53bc27c63f59b",
+            "decimals": 18,
+            "symbol": "DRV"
+          }
+        ]
+      },
+      "nftManagerAddress": "0xeaf58788a405f3253814b4559391a22be8616250",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+      "positionRootTokenId": "eaf58788a405f3253814b4559391a22be8616250:91811",
+      "positionType": "nft",
+      "protocol": "nest",
+      "sickleAddress": "0x05a34ca31a38c136b8489d4147112cfc4a92a155",
+      "tokenId": "91811"
+    },
+    {
+      "activeFrom": "2026-09-23T09:18:00Z",
+      "activeTo": null,
+      "chainId": 999,
+      "metadata": {
+        "poolAddress": "0xbe512f5881b85c48d9c17bc5bb2be047d156d696",
+        "protocolType": "nest",
+        "underlying": [
+          {
+            "address": "0x5555555555555555555555555555555555555555",
+            "decimals": 18,
+            "symbol": "WHYPE"
+          },
+          {
+            "address": "0xb88339cb7199b77e23db6e890353e22632ba630f",
+            "decimals": 6,
+            "symbol": "USDC"
+          }
+        ]
+      },
+      "nftManagerAddress": "0xeaf58788a405f3253814b4559391a22be8616250",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+      "positionRootTokenId": "eaf58788a405f3253814b4559391a22be8616250:92156",
+      "positionType": "nft",
+      "protocol": "nest",
+      "sickleAddress": "0x05a34ca31a38c136b8489d4147112cfc4a92a155",
+      "tokenId": "92156"
+    },
+    {
+      "activeFrom": "2026-09-24T20:06:00Z",
+      "activeTo": null,
+      "chainId": 999,
+      "metadata": {
+        "poolAddress": "0x613bc619741354a6171692b04228c9640373e54b",
+        "protocolType": "nest",
+        "underlying": [
+          {
+            "address": "0xb88339cb7199b77e23db6e890353e22632ba630f",
+            "decimals": 6,
+            "symbol": "USDC"
+          },
+          {
+            "address": "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb",
+            "decimals": 6,
+            "symbol": "USD₮0"
+          }
+        ]
+      },
+      "nftManagerAddress": "0xeaf58788a405f3253814b4559391a22be8616250",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+      "positionRootTokenId": "eaf58788a405f3253814b4559391a22be8616250:92676",
+      "positionType": "nft",
+      "protocol": "nest",
+      "sickleAddress": "0x05a34ca31a38c136b8489d4147112cfc4a92a155",
+      "tokenId": "92676"
+    },
+    {
+      "activeFrom": "2026-09-26T21:01:00Z",
+      "activeTo": null,
+      "chainId": 999,
+      "metadata": {
+        "poolAddress": "0xdb544d63d32d9f3e52ff3a8bfe2a374df0463f8d",
+        "protocolType": "nest",
+        "underlying": [
+          {
+            "address": "0x07c57e32a3c29d5659bda1d3efc2e7bf004e3035",
+            "decimals": 18,
+            "symbol": "NEST"
+          },
+          {
+            "address": "0xb88339cb7199b77e23db6e890353e22632ba630f",
+            "decimals": 6,
+            "symbol": "USDC"
+          }
+        ]
+      },
+      "nftManagerAddress": "0xeaf58788a405f3253814b4559391a22be8616250",
+      "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:93271",
+      "positionRootTokenId": "eaf58788a405f3253814b4559391a22be8616250:93271",
+      "positionType": "nft",
+      "protocol": "nest",
+      "sickleAddress": "0x05a34ca31a38c136b8489d4147112cfc4a92a155",
+      "tokenId": "93271"
+    }
+  ],
+  "schemaVersion": "1.0",
+  "source": {
+    "activityAudit": {
+      "expectedTransactionKeys": [
+        "999:0x32da58731fa821cbd9a6a4bc7991dfb27a720fe63efaa7311b4f8fcd09b891d3",
+        "999:0x2779178840cf5e6d9825a90bf2da838808ec9bf51a08b5f32dacec6dbc686004",
+        "999:0x62badb39cff3462a54a8d890a58d7f0bb6b7c1c3251433578c15b9f332900bd3",
+        "999:0xd89ba228f9f28a2b7dcf7c9bde61ebf2e82b9ae7d823a0084bc4e10a0b740021",
+        "999:0x99c1ce53943726b9fa0c3ff572946a94a60d26c87daff93ea4b65e1aaafc0a8e"
+      ],
+      "positionFetches": [
+        {
+          "asOf": "2026-10-08T05:54:34.08Z",
+          "inWindowCount": 0,
+          "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+          "rawCount": 108
+        },
+        {
+          "asOf": "2026-10-08T05:54:34.08Z",
+          "inWindowCount": 4,
+          "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+          "rawCount": 206
+        },
+        {
+          "asOf": "2026-10-08T05:54:34.08Z",
+          "inWindowCount": 0,
+          "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+          "rawCount": 20
+        },
+        {
+          "asOf": "2026-10-08T05:54:34.08Z",
+          "inWindowCount": 0,
+          "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+          "rawCount": 2
+        },
+        {
+          "asOf": "2026-10-08T05:54:34.08Z",
+          "inWindowCount": 1,
+          "positionId": "0xeaf58788a405f3253814b4559391a22be8616250:93271",
+          "rawCount": 5
+        }
+      ]
+    },
+    "activityHistory": "maximum returned by VFAT MCP",
+    "assetExposureAudit": {
+      "collectedAt": "2026-10-08T05:53:36Z",
+      "dataThrough": "2026-10-08T05:53:36Z",
+      "pointCount": 81,
+      "requestedBoundaries": [
+        "2026-09-17T23:59:59.999999Z",
+        "2026-09-18T23:59:59.999999Z",
+        "2026-09-19T23:59:59.999999Z",
+        "2026-09-20T23:59:59.999999Z",
+        "2026-09-21T23:59:59.999999Z",
+        "2026-09-22T23:59:59.999999Z",
+        "2026-09-23T23:59:59.999999Z",
+        "2026-09-24T23:59:59.999999Z",
+        "2026-09-25T23:59:59.999999Z",
+        "2026-09-26T23:59:59.999999Z",
+        "2026-09-27T23:59:59.999999Z",
+        "2026-09-28T23:59:59.999999Z",
+        "2026-09-29T23:59:59.999999Z",
+        "2026-09-30T23:59:59.999999Z",
+        "2026-10-01T23:59:59.999999Z",
+        "2026-10-02T23:59:59.999999Z",
+        "2026-10-03T23:59:59.999999Z",
+        "2026-10-04T23:59:59.999999Z",
+        "2026-10-05T23:59:59.999999Z",
+        "2026-10-06T23:59:59.999999Z",
+        "2026-10-07T23:59:59.999999Z",
+        "2026-10-08T05:53:36Z"
+      ],
+      "resolvedBlocks": [
+        {
+          "hash": "0xe1554d9ccce55b7ae8164dfd440ab7e291064daafca1d060a5b3eca708c0967e",
+          "number": 46366055,
+          "timestamp": "2026-09-19T23:59:59Z"
+        },
+        {
+          "hash": "0x7998c75214f4c33c77d2fc3d751006517d89f629465626f0b7cbab782e173648",
+          "number": 46453895,
+          "timestamp": "2026-09-20T23:59:59Z"
+        },
+        {
+          "hash": "0x612b2412a3682deea47d0a141e4a1fc40c0264ca43323b2d74f327e64231c262",
+          "number": 46541735,
+          "timestamp": "2026-09-21T23:59:59Z"
+        },
+        {
+          "hash": "0xfd0b2a69c3d7ceb906a041b57f1d6841bae7bcfd471fbfa144d592ae8f074f4c",
+          "number": 46629575,
+          "timestamp": "2026-09-22T23:59:59Z"
+        },
+        {
+          "hash": "0x3d7b264502b90eaa82581eac5576d17aa53a9b10f41dbcf9cb730c46e6e7574a",
+          "number": 46717415,
+          "timestamp": "2026-09-23T23:59:59Z"
+        },
+        {
+          "hash": "0x78f3a63d47d66aa2caca85de57c6c961f8273b9aa04a4b2db6823917b4126689",
+          "number": 46805255,
+          "timestamp": "2026-09-24T23:59:59Z"
+        },
+        {
+          "hash": "0x4ebfec8fb44dffb227e6f1c25e8ca39ad233edaf79cbb5c182657b4c5893a466",
+          "number": 46893095,
+          "timestamp": "2026-09-25T23:59:59Z"
+        },
+        {
+          "hash": "0x6dce55bdfcddee56f1bef21b515b3d1555e07b88d05b159c361fa02baed25c25",
+          "number": 46980854,
+          "timestamp": "2026-09-26T23:59:59Z"
+        },
+        {
+          "hash": "0x91a92f1a5fc6d396745d87a6b60ccaf44d895d77441751cdde73b3ddec5e8a5b",
+          "number": 47068694,
+          "timestamp": "2026-09-27T23:59:59Z"
+        },
+        {
+          "hash": "0x18d362c8af718dd6c06fd6172f612a4ac9678297a8bfcf479ce96af01061f194",
+          "number": 47156534,
+          "timestamp": "2026-09-28T23:59:59Z"
+        },
+        {
+          "hash": "0x91b111db4f855bdb3a0ba5c1c194c45b085fd47961d69a0b01a90f8b5e7affa9",
+          "number": 47244374,
+          "timestamp": "2026-09-29T23:59:59Z"
+        },
+        {
+          "hash": "0x7f007d6c7be27b00e3ecb5d29454de39ba7292067008dfe61f7e5d8cb501e077",
+          "number": 47332214,
+          "timestamp": "2026-09-30T23:59:59Z"
+        },
+        {
+          "hash": "0x414cb9a8edeb7fa245fcd084fcf90f480049dbee96a7463cb6cca5062ace29fb",
+          "number": 47420054,
+          "timestamp": "2026-10-01T23:59:59Z"
+        },
+        {
+          "hash": "0x65106914daebd37f12ffed26f0a689c5d49b50f1aa569c754b837426280d9e09",
+          "number": 47507894,
+          "timestamp": "2026-10-02T23:59:59Z"
+        },
+        {
+          "hash": "0xdcd87901ff7fc45a753483db7e4de90c3d9f9be1bfb344bdf9433ef2ace3a95f",
+          "number": 47595650,
+          "timestamp": "2026-10-03T23:59:59Z"
+        },
+        {
+          "hash": "0xf05049e4bb5777ceedc75ddc215b413cc05d20b87038ce1122b4d6af90364548",
+          "number": 47683490,
+          "timestamp": "2026-10-04T23:59:59Z"
+        },
+        {
+          "hash": "0x9b4fba7134cef8df7d472215c17527b1e18bb08a5b13ddbc298f2742f4bc3587",
+          "number": 47771330,
+          "timestamp": "2026-10-05T23:59:59Z"
+        },
+        {
+          "hash": "0x83a48b82886b4d7142bac50610c65249ddbc9e6ff9dc50d8cc929d4c57c50d7d",
+          "number": 47859170,
+          "timestamp": "2026-10-06T23:59:59Z"
+        },
+        {
+          "hash": "0x5873bbdd37cd99d247631e8187caae609f44a7323fedcc4188199f81e9c74c2d",
+          "number": 47947010,
+          "timestamp": "2026-10-07T23:59:59Z"
+        },
+        {
+          "hash": "0x83d31bd7f314e204a7f2ee93aa0291fd928812935ae27460253d937cd4a74634",
+          "number": 47968581,
+          "timestamp": "2026-10-08T05:53:36Z"
+        }
+      ],
+      "rpcEndpoints": [
+        "https://rpc.hyperliquid.xyz/evm",
+        "https://rpc.hypurrscan.io"
+      ],
+      "successfulPositionIds": [
+        "0xeaf58788a405f3253814b4559391a22be8616250:90822",
+        "0xeaf58788a405f3253814b4559391a22be8616250:91811",
+        "0xeaf58788a405f3253814b4559391a22be8616250:92156",
+        "0xeaf58788a405f3253814b4559391a22be8616250:92676",
+        "0xeaf58788a405f3253814b4559391a22be8616250:93271"
+      ],
+      "unavailableReasons": {
+        "0xeaf58788a405f3253814b4559391a22be8616250:90822": [
+          "current_day_partial"
+        ],
+        "0xeaf58788a405f3253814b4559391a22be8616250:91811": [
+          "current_day_partial"
+        ],
+        "0xeaf58788a405f3253814b4559391a22be8616250:92156": [
+          "current_day_partial"
+        ],
+        "0xeaf58788a405f3253814b4559391a22be8616250:92676": [
+          "current_day_partial"
+        ],
+        "0xeaf58788a405f3253814b4559391a22be8616250:93271": [
+          "current_day_partial"
+        ]
+      }
+    },
+    "collectedAt": "2026-10-08T05:54:34.08Z",
+    "dataThrough": "2026-10-08T05:53:36Z",
+    "poolResolution": "mcp__vfat__search_yield_opportunities",
+    "provider": "vfat-mcp"
+  },
+  "wallet": "0x330d2a845d2df4e329034d72719c7c53f9c1f87a"
+}

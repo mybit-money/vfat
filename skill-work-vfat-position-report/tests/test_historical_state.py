@@ -70,6 +70,19 @@ class HistoricalStateTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "timezone"):
                 client.resolve_block_at_or_before(datetime(2026, 1, 1))
 
+    def test_chain_whose_first_valid_block_is_one(self) -> None:
+        class BlockOneGenesisRpc(FakeRpc):
+            def call(self, method: str, params: list[Any]) -> Any:
+                if method == "eth_getBlockByNumber" and params[0] == "0x0":
+                    self.calls.append((method, params))
+                    raise RuntimeError("invalid block height: 0")
+                return super().call(method, params)
+
+        with tempfile.TemporaryDirectory() as temporary:
+            rpc = BlockOneGenesisRpc()
+            block = self._client(Path(temporary), rpc).resolve_block_at_or_before(_utc(150))
+            self.assertEqual(block.number, 1)
+
     def test_resolution_cache_hit_avoids_second_search(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             rpc = FakeRpc()
