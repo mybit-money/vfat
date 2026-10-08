@@ -163,7 +163,7 @@ Rows are grouped by day, days are newest first, and assets within a day are orde
 
 ## Reconciliation
 
-At matching timestamps, compare reconstructed total base-asset USD with VFAT `currentBalanceUsd` as a diagnostic only. Do not modify reconstructed amounts to force equality. Differences may legitimately arise from excluded rewards, Sickle dust, quote timing, or incomplete fee evidence.
+For each position, compare reconstructed base-asset USD with the latest VFAT `currentBalanceUsd` observation at or before the snapshot and no more than 65 minutes old. If any active position lacks such an observation, skip the portfolio-level comparison for that day. The comparison is diagnostic only: do not modify reconstructed amounts to force equality. Differences may legitimately arise from excluded rewards, Sickle dust, quote timing, or incomplete fee evidence.
 
 Emit `asset_exposure_value_mismatch` when the absolute difference exceeds both `$1` and `1%` of VFAT position value. Store both totals and the difference in diagnostics.
 
