@@ -1,0 +1,5 @@
+import {existsSync} from 'node:fs';import {toHex,toEventSelector} from 'viem';import {logs,initial,abi,M,dec,json,save,ROOT} from './collect.ts';
+const leaf=json('cache/leaf.json'),pending=json('cache/pending.json');const managers=[...new Set([...leaf.filter(e=>/Claim/.test(e.eventName)).map(e=>e.args._votingRewardsManager).filter(Boolean),...pending.flatMap(p=>p.rows.map(r=>r.manager))])].filter(m=>!existsSync(new URL('cache/payouts-'+m.toLowerCase()+'.json',ROOT)));
+const ids=initial.positions.map(p=>toHex(BigInt(p.id),{size:32})),topic=(name:string)=>toEventSelector(abi(M).find(e=>e.type==='event'&&e.name===name));let cursor=0;
+async function worker(){while(cursor<managers.length){const manager=managers[cursor++];const rows=(await logs(manager,[[topic('ClaimFees'),topic('ClaimIncentives')],ids])).map(l=>dec(abi(M),l));save('cache/payouts-'+manager.toLowerCase()+'.json',rows);console.log('Supplementary manager verified',manager,rows.length);}}
+const results=await Promise.allSettled(Array.from({length:3},worker));for(const result of results)if(result.status==='rejected')throw result.reason;console.log('Supplementary scans finished',managers.length);

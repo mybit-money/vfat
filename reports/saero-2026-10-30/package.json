@@ -1,0 +1,1 @@
+{"name":"saero-realized-analysis","private":true,"type":"module","scripts":{"test":"node --test math.test.ts","analyze":"node analyze.ts","verify":"node verify.ts","collect":"node run.ts"},"dependencies":{"viem":"2.38.5"}}

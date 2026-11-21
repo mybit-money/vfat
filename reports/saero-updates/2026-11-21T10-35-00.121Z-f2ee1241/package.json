@@ -1,0 +1,14 @@
+{
+  "name": "saero-realized-analysis",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test math.test.ts ownership-model.test.ts chain-zero.test.ts apr-bases.test.ts income-ledger.test.ts",
+    "analyze": "node analyze.ts",
+    "verify": "node verify.ts",
+    "collect": "node run.ts"
+  },
+  "dependencies": {
+    "viem": "2.38.5"
+  }
+}

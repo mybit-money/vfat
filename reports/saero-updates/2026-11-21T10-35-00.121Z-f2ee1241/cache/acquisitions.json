@@ -1,0 +1,122 @@
+[
+  {
+    "tokenId": "25558",
+    "wallet": "0x330d2a845d2df4e329034d72719c7c53f9c1f87a",
+    "tx": "0x44839493839f603bdce49e5678aa611d9b39a2d920d0386c59ee4425b15d4fff",
+    "blockNumber": "57062644",
+    "transactionIndex": "8",
+    "logIndex": 28,
+    "paymentToken": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
+    "rawPayment": "2578602655168308500000",
+    "paymentTransfers": [
+      {
+        "to": "0x0485012B20Fd84102F75379755d4d6cf7642a6c6",
+        "rawAmount": "2552816628616625415000",
+        "logIndex": 26
+      },
+      {
+        "to": "0xaB027d4851daB7eE70b4ca2618647bcf4e61EE09",
+        "rawAmount": "25786026551683085000",
+        "logIndex": 27
+      }
+    ],
+    "refundTransfers": [],
+    "sellerOrEscrow": "0x0485012B20Fd84102F75379755d4d6cf7642a6c6",
+    "timestamp": 1794602904,
+    "acquiredAt": "2026-11-13T20:48:24.000Z",
+    "nftCreatedAt": "2026-11-13T14:04:41.000Z",
+    "acquiredPrincipalRaw": "2897306354121694742590",
+    "paymentAero": "2578.6026551683085",
+    "paymentPrice": {
+      "usd": 0.47892488382487075,
+      "source": "Base pool 0xD0Acf293547457Fb4fE9eE32CA93e89497626816 slot0 at block 57062644; USDC: https://coins.llama.fi/prices/historical/1794602904/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+      "quoteTimestamp": 1794602904,
+      "offsetSeconds": 0,
+      "confidence": null,
+      "quoteUsd": 0.9998743837499999
+    },
+    "costUsd": 1234.9569770569854,
+    "includesMarketplaceFee": true,
+    "verification": "Successful wallet-initiated transaction: exactly one NFT received; all outgoing payment-token transfers including marketplace fee, less refunds; no native or other-token payment."
+  },
+  {
+    "tokenId": "8540",
+    "wallet": "0x330d2a845d2df4e329034d72719c7c53f9c1f87a",
+    "tx": "0x2a27948a751e25e2f10c4d9c186c5ceb062f017acb44af63f47967550472bf0f",
+    "blockNumber": "60012155",
+    "transactionIndex": "30",
+    "logIndex": 157,
+    "paymentToken": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
+    "rawPayment": "3045829210212167000000",
+    "paymentTransfers": [
+      {
+        "to": "0x0485012B20Fd84102F75379755d4d6cf7642a6c6",
+        "rawAmount": "3015370918110045330000",
+        "logIndex": 155
+      },
+      {
+        "to": "0xaB027d4851daB7eE70b4ca2618647bcf4e61EE09",
+        "rawAmount": "30458292102121670000",
+        "logIndex": 156
+      }
+    ],
+    "refundTransfers": [],
+    "sellerOrEscrow": "0x0485012B20Fd84102F75379755d4d6cf7642a6c6",
+    "timestamp": 1795192806,
+    "acquiredAt": "2026-11-20T16:40:06.000Z",
+    "nftCreatedAt": "2026-10-22T14:35:07.000Z",
+    "acquiredPrincipalRaw": "3140677676028219242042",
+    "paymentAero": "3045.829210212167",
+    "paymentPrice": {
+      "usd": 0.3920190147385822,
+      "source": "Base pool 0xD0Acf293547457Fb4fE9eE32CA93e89497626816 slot0 at block 60012155; USDC: https://coins.llama.fi/prices/historical/1795192806/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+      "quoteTimestamp": 1795192806,
+      "offsetSeconds": 0,
+      "confidence": null,
+      "quoteUsd": 0.9996874796823148
+    },
+    "costUsd": 1194.0229660493676,
+    "includesMarketplaceFee": true,
+    "verification": "Successful wallet-initiated transaction: exactly one NFT received; all outgoing payment-token transfers including marketplace fee, less refunds; no native or other-token payment."
+  },
+  {
+    "tokenId": "16496",
+    "wallet": "0x330d2a845d2df4e329034d72719c7c53f9c1f87a",
+    "tx": "0x38b1d4777c96c8262b4ee183bf36b28dd9b8f8f4917ef1ba869252b62332fb6d",
+    "blockNumber": "60114605",
+    "transactionIndex": "21",
+    "logIndex": 56,
+    "paymentToken": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
+    "rawPayment": "5606469670867189000000",
+    "paymentTransfers": [
+      {
+        "to": "0x9A510ab3E61A98b88211F3Ad6Fc77f4C02E61Ec6",
+        "rawAmount": "5550404974158517110000",
+        "logIndex": 54
+      },
+      {
+        "to": "0xaB027d4851daB7eE70b4ca2618647bcf4e61EE09",
+        "rawAmount": "56064696708671890000",
+        "logIndex": 55
+      }
+    ],
+    "refundTransfers": [],
+    "sellerOrEscrow": "0x9A510ab3E61A98b88211F3Ad6Fc77f4C02E61Ec6",
+    "timestamp": 1795213296,
+    "acquiredAt": "2026-11-20T22:21:36.000Z",
+    "nftCreatedAt": "2026-10-24T15:48:55.000Z",
+    "acquiredPrincipalRaw": "5809813130432320966546",
+    "paymentAero": "5606.469670867189",
+    "paymentPrice": {
+      "usd": 0.39041816647594935,
+      "source": "Base pool 0xD0Acf293547457Fb4fE9eE32CA93e89497626816 slot0 at block 60114605; USDC: https://coins.llama.fi/prices/historical/1795213296/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+      "quoteTimestamp": 1795213296,
+      "offsetSeconds": 0,
+      "confidence": null,
+      "quoteUsd": 0.99999639
+    },
+    "costUsd": 2188.867609302987,
+    "includesMarketplaceFee": true,
+    "verification": "Successful wallet-initiated transaction: exactly one NFT received; all outgoing payment-token transfers including marketplace fee, less refunds; no native or other-token payment."
+  }
+]

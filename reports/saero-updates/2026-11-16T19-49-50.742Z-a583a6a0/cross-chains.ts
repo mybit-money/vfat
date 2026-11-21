@@ -1,0 +1,45 @@
+import {existsSync,readFileSync,writeFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {resolve} from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {toHex,encodeFunctionData,decodeFunctionResult,toEventSelector,parseAbi} from 'viem';
+import {ROOT,abi,initial,L,M,save,dec,json,rpc,read} from './collect.ts';
+import {arcRpc,arcRead} from './arc.ts';
+import {makeGaugeResolver} from './gauge-resolution.ts';
+export const extraChains=[{id:42161,name:'arbitrum',url:process.env.ARBITRUM_RPC_URL||'https://arb1.arbitrum.io/rpc'},{id:4663,name:'robinhood',url:process.env.ROBINHOOD_RPC_URL||'https://rpc.mainnet.chain.robinhood.com'}];
+export async function crossRpc(chain:number,method:string,params:any[]){
+ const config=extraChains.find(c=>c.id===chain);if(!config)throw Error('Unsupported chain '+chain);
+ const path=new URL(`cache/rpc/chain-${chain}-`+createHash('sha256').update(JSON.stringify({method,params})).digest('hex')+'.json',ROOT);
+ const cacheable=!params.includes('latest');if(cacheable&&existsSync(path)){const old=JSON.parse(readFileSync(path,'utf8'));if(old.error)throw Error(JSON.stringify(old.error));return old.result;}
+ for(let i=0;i<5;i++){try{const response=await fetch(config.url,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({jsonrpc:'2.0',id:1,method,params}),signal:AbortSignal.timeout(30000)});if(!response.ok)throw Error('HTTP '+response.status);const j=await response.json();if(j.error)throw Error(JSON.stringify(j.error));if(j.result===undefined)throw Error('Missing RPC result');if(j.result===null&&method==='eth_getTransactionReceipt')throw Error('Confirmed receipt temporarily unavailable');if(cacheable)writeFileSync(path,JSON.stringify({method,params,result:j.result}));return j.result;}catch(e){if(i===4||/execution reverted|range|too large|historical state|missing trie/i.test(String(e)))throw e;await new Promise(r=>setTimeout(r,1000*(i+1)));}}
+}
+export async function crossRead(chain:number,address:string,a:any[],functionName:string,args:any[]=[],block=BigInt(json(`cache/chain-${chain}-pin.json`).number)){
+ const data=encodeFunctionData({abi:a,functionName,args});let result;
+ try{result=await crossRpc(chain,'eth_call',[{to:address,data},toHex(block)]);}catch(e){
+  if(!/historical state|missing trie|state.*not available/i.test(String(e))||!['symbol','decimals','gauge','pool','stakingToken','token0','token1'].includes(functionName)||args.length)throw e;
+  result=await crossRpc(chain,'eth_call',[{to:address,data},'latest']);const file=`cache/chain-${chain}-metadata-observations.json`,rows=existsSync(new URL(file,ROOT))?json(file):[];rows.push({chainId:chain,address,functionName,result,requestedBlock:String(block),observedAt:new Date().toISOString(),basis:'Only token display metadata/decimals and immutable manager/gauge wiring; balances, pending, prices and allocation state never fall back to latest.'});save(file,rows);
+ }
+ return decodeFunctionResult({abi:a,functionName,data:result});
+}
+export const chainRpc=(chain:number,method:string,params:any[])=>chain===8453?rpc(method,params):chain===5042?arcRpc(method,params):crossRpc(chain,method,params);
+export const chainRead=(chain:number,address:string,a:any[],name:string,args:any[]=[],block?:bigint)=>chain===8453?read(address,a,name,args,block):chain===5042?arcRead(address,a,name,args,block):crossRead(chain,address,a,name,args,block);
+async function blockAt(chain:number,ts:number,upper:bigint){let lo=0n,hi=upper;while(lo<hi){const mid=(lo+hi+1n)/2n,b=await crossRpc(chain,'eth_getBlockByNumber',[toHex(mid),false]);if(Number(BigInt(b.timestamp))<=ts)lo=mid;else hi=mid-1n;}return lo;}
+async function logs(chain:number,address:string,topics:any[],from:bigint,to:bigint){const spans=[];for(let f=from;f<=to;f+=100000n)spans.push([f,f+99999n<to?f+99999n:to]);const out=[];for(let i=0;i<spans.length;i+=4){await Promise.all(spans.slice(i,i+4).map(async([f,t])=>out.push(...await crossRpc(chain,'eth_getLogs',[{address,topics,fromBlock:toHex(f),toBlock:toHex(t)}]))));if(i%40===0)console.log('cross logs',chain,address,i,'/',spans.length);}return out.sort((a,b)=>Number(BigInt(a.blockNumber)-BigInt(b.blockNumber))||Number(BigInt(a.logIndex)-BigInt(b.logIndex)));}
+export async function collectChain(config:typeof extraChains[number]){
+ const chain=config.id;if(Number(BigInt(await crossRpc(chain,'eth_chainId',[])))!==chain)throw Error('Wrong RPC chain '+chain);
+ const officialUrl=`https://raw.githubusercontent.com/dromos-labs/metadex-public/main/deployment-addresses/leaf-${config.name}.json`;
+ const officialResponse=await fetch(officialUrl,{signal:AbortSignal.timeout(20000)});if(!officialResponse.ok)throw Error('Deployment source HTTP '+officialResponse.status);const official=await officialResponse.json();save(`cache/official-leaf-${chain}.json`,{url:officialUrl,document:official});if(!JSON.stringify(official).toLowerCase().includes(L.toLowerCase()))throw Error('Official LeafVoter address mismatch '+chain);
+ const latest=await crossRpc(chain,'eth_getBlockByNumber',['latest',false]);const pin=await blockAt(chain,initial.timestamp,BigInt(latest.number));const block=await crossRpc(chain,'eth_getBlockByNumber',[toHex(pin),false]);if(initial.timestamp-Number(BigInt(block.timestamp))>5)throw Error('Misaligned cross-chain snapshot');save(`cache/chain-${chain}-pin.json`,block);
+ const from=await blockAt(chain,Date.parse('2026-10-22T00:00:00Z')/1000,pin);const ids=initial.positions.map(p=>toHex(BigInt(p.id),{size:32}));
+ const leaf=(await logs(chain,L,[null,ids],from,pin)).map(l=>dec(abi(L),l));save(`cache/chain-${chain}-leaf.json`,leaf);console.log('cross leaf',chain,leaf.length);
+ const gaugeAbi=parseAbi(['function votingRewardsManager() view returns (address)']);const gauges=[...new Set(leaf.filter(e=>e.eventName==='GaugesAllocated').flatMap(e=>e.args._allocations.map(g=>g.gauge)))];const gaugeManagers=new Map();
+ const managerForGauge=makeGaugeResolver({read:(...args:any[])=>crossRead(chain,...args),abi,L,end:pin,rpc:(method:string,params:any[])=>crossRpc(chain,method,params),json:(name:string)=>name==='cache/leaf.json'?leaf:json(name),save:(name:string,value:any)=>save(name.replace('cache/','cache/chain-'+chain+'-'),Array.isArray(value)?value.map(v=>({...v,chainId:chain})):value)});
+ for(const gauge of gauges)gaugeManagers.set(gauge.toLowerCase(),await managerForGauge(gauge));
+ const managers=[...new Set([...gaugeManagers.values(),...leaf.filter(e=>/Claim/.test(e.eventName)).map(e=>e.args._votingRewardsManager)].filter(Boolean))];const topic=(name:string)=>toEventSelector(abi(M).find(a=>a.type==='event'&&a.name===name));const bounds=[];
+ for(const manager of managers){const allocations=leaf.filter(e=>e.eventName==='GaugesAllocated'&&e.args._allocations.some(g=>gaugeManagers.get(g.gauge.toLowerCase())?.toLowerCase()===manager.toLowerCase()));const first=allocations.reduce((n,e)=>BigInt(e.blockNumber)<n?BigInt(e.blockNumber):n,pin);const scanFrom=allocations.length?from+((first-from)/100000n)*100000n:from;const payouts=(await logs(chain,manager,[[topic('ClaimFees'),topic('ClaimIncentives')],ids],scanFrom,pin)).map(l=>dec(abi(M),l));save(`cache/cross-payouts-${chain}-${manager.toLowerCase()}.json`,payouts);bounds.push({manager,fromBlock:String(scanFrom),toBlock:String(pin),firstAllocationBlock:String(first)});console.log('cross manager',chain,manager,payouts.length);}
+ save(`cache/chain-${chain}-coverage.json`,{chainId:chain,leafFrom:String(from),toBlock:String(pin),managers:bounds,basis:'Leaf history from protocol launch; manager coverage starts no later than earliest selected NFT allocation.'});
+ const txs=[...new Set(leaf.map(e=>e.transactionHash))];for(let i=0;i<txs.length;i+=4)await Promise.all(txs.slice(i,i+4).map(async tx=>save(`cache/chain-${chain}-receipt-${tx}.json`,await crossRpc(chain,'eth_getTransactionReceipt',[tx]))));
+ const pending=[];for(const p of initial.positions){const current=await crossRead(chain,L,abi(L),'allocatedGauges',[BigInt(p.id)]);const past=leaf.filter(e=>e.eventName==='GaugesAllocated'&&String(e.args._tokenId)===String(p.id)).flatMap(e=>e.args._allocations.map(g=>g.gauge));for(const gauge of [...new Set([...current,...past])]){const manager=await managerForGauge(gauge);if(!manager)continue;const fees=await crossRead(chain,manager,abi(M),'earnedFees',[BigInt(p.id),100000n]);const token0=await crossRead(chain,manager,abi(M),'token0'),token1=await crossRead(chain,manager,abi(M),'token1');const count=await crossRead(chain,manager,abi(M),'incentiveCount');const incentives=[];for(let id=1n;id<=count;id++)incentives.push({programId:String(id),info:await crossRead(chain,manager,abi(M),'incentive',[id]),amount:await crossRead(chain,manager,abi(M),'earnedIncentives',[BigInt(p.id),id,100000n])});pending.push({chainId:chain,tokenId:p.id,gauge,manager,token0,token1,fees,incentives});}}
+ save(`cache/chain-${chain}-pending.json`,pending);console.log('cross pending complete',chain,pending.length);
+}
+if(process.argv[1]&&resolve(process.argv[1])===fileURLToPath(import.meta.url))await Promise.all(extraChains.map(collectChain));
