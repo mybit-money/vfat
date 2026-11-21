@@ -1,0 +1,6 @@
+interface:
+  display_name: "Доходность sAERO"
+  short_description: "Обновление выплат и фактического APR позиций sAERO"
+  default_prompt: "Используй $saero-position-report: обнови доходность моих sAERO и общий APR на сейчас."
+policy:
+  allow_implicit_invocation: true

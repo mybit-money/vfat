@@ -1,0 +1,21 @@
+# Local sAERO dependencies and RPC caches; keep the small public ABI/test inputs.
+/reports/saero-*/**/node_modules/
+/reports/saero-*/**/cache/*
+!/reports/saero-*/**/cache/*.abi.json
+!/reports/saero-*/**/cache/acquisition-investigation.json
+!/reports/saero-*/**/cache/transfers.json
+!/reports/saero-*/**/cache/acquisitions.json
+/.skill-work/saero-position-report/**/node_modules/
+
+# Disposable validation runs and one-off migration/debug helpers.
+/reports/saero-skill-forward-test/
+/reports/saero-skill-validation/
+/reports/saero-*/**/probe-*.ts
+/reports/saero-*/**/extend-*.ts
+/reports/saero-*/**/finish-*.ts
+/reports/saero-*/**/inspect-zero.ts
+/reports/saero-*/**/check-provider.ts
+/reports/saero-*/**/repair-null-receipts.ts
+/reports/saero-*/**/investigate-acquisition.ts
+/reports/saero-*/**/preflight-*.ts
+/.skill-work/patch-saero-skill.cjs
