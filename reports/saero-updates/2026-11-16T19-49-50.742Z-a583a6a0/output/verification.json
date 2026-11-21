@@ -1,0 +1,24 @@
+{
+  "verifiedAt": "2026-11-16T20:03:47.604Z",
+  "nftCount": 7,
+  "payoutCount": 186,
+  "totalClaimedUsd": 667.0421283551539,
+  "checks": [
+    "NFT ownership and unique count",
+    "principal reconstructed exactly in base units",
+    "unique payout log IDs",
+    "one-to-one transfer matching",
+    "historical USD price coverage",
+    "reward sums and APR formula",
+    "continuous Base and Arc log ranges",
+    "Arbitrum/Robinhood official Leaf deployment addresses, aligned snapshots, continuous Leaf/manager coverage, dispatch execution, all historical/current pending managers",
+    "Purchased NFT actual payment plus marketplace fee, wallet acquisition timestamp, physical principal at purchase, owner-only payout cutoff, USD-capital exposure from purchase"
+  ],
+  "status": "passed",
+  "chainIds": [
+    8453,
+    5042,
+    42161,
+    4663
+  ]
+}

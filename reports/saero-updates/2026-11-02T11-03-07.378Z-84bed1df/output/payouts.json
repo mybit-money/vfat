@@ -1,0 +1,1929 @@
+[
+  {
+    "chainId": 8453,
+    "tokenId": "4932",
+    "tx": "0x129eaf0cae3a5586696543f682b1b410d4ba31e8d5b4353925a32c11b9ae7aeb",
+    "logIndex": 105,
+    "blockNumber": 53060489,
+    "timestamp": 1792910325,
+    "at": "2026-10-25T06:38:45.000Z",
+    "event": "ClaimFees",
+    "manager": "0x48654da89d4f73e65efda616d30eddb107d1718d",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "symbol": "USDC",
+    "rawAmount": "967395",
+    "amount": 0.967395,
+    "price": {
+      "usd": 0.9995784331072365,
+      "source": "https://coins.llama.fi/prices/historical/1792910325/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+      "quoteTimestamp": 1792910314,
+      "offsetSeconds": -11,
+      "confidence": 0.99
+    },
+    "usd": 0.9669871782957751,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 104
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4932",
+    "tx": "0x129eaf0cae3a5586696543f682b1b410d4ba31e8d5b4353925a32c11b9ae7aeb",
+    "logIndex": 107,
+    "blockNumber": 53060489,
+    "timestamp": 1792910325,
+    "at": "2026-10-25T06:38:45.000Z",
+    "event": "ClaimFees",
+    "manager": "0x48654da89d4f73e65efda616d30eddb107d1718d",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0xe904aea5e1b110c9174728fa2effc8aed19e98ef",
+    "symbol": "PAXG",
+    "rawAmount": "411710112329702",
+    "amount": 0.000411710112329702,
+    "price": {
+      "usd": 3996.782273562951,
+      "source": "https://coins.llama.fi/prices/historical/1792910325/base:0xe904aea5e1b110c9174728fa2effc8aed19e98ef?searchWidth=4h",
+      "quoteTimestamp": 1792910520,
+      "offsetSeconds": 195,
+      "confidence": 0.99
+    },
+    "usd": 1.6455156788059644,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 106
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4932",
+    "tx": "0x129eaf0cae3a5586696543f682b1b410d4ba31e8d5b4353925a32c11b9ae7aeb",
+    "logIndex": 110,
+    "blockNumber": 53060489,
+    "timestamp": 1792910325,
+    "at": "2026-10-25T06:38:45.000Z",
+    "event": "ClaimIncentives",
+    "manager": "0x48654da89d4f73e65efda616d30eddb107d1718d",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
+    "symbol": "AERO",
+    "rawAmount": "7993439449001547047",
+    "amount": 7.9934394490015475,
+    "price": {
+      "usd": 0.6816066482134469,
+      "source": "Base pool 0xD0Acf293547457Fb4fE9eE32CA93e89497626816 slot0 at block 53060489; USDC: https://coins.llama.fi/prices/historical/1792910325/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+      "quoteTimestamp": 1792910325,
+      "offsetSeconds": 0,
+      "confidence": null,
+      "quoteUsd": 0.9995784331072365
+    },
+    "usd": 5.4483814705310865,
+    "programId": "1",
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 109
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4932",
+    "tx": "0x129eaf0cae3a5586696543f682b1b410d4ba31e8d5b4353925a32c11b9ae7aeb",
+    "logIndex": 113,
+    "blockNumber": 53060489,
+    "timestamp": 1792910325,
+    "at": "2026-10-25T06:38:45.000Z",
+    "event": "ClaimIncentives",
+    "manager": "0x48654da89d4f73e65efda616d30eddb107d1718d",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
+    "symbol": "AERO",
+    "rawAmount": "11323166537391231754",
+    "amount": 11.323166537391232,
+    "price": {
+      "usd": 0.6816066482134469,
+      "source": "Base pool 0xD0Acf293547457Fb4fE9eE32CA93e89497626816 slot0 at block 53060489; USDC: https://coins.llama.fi/prices/historical/1792910325/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+      "quoteTimestamp": 1792910325,
+      "offsetSeconds": 0,
+      "confidence": null,
+      "quoteUsd": 0.9995784331072365
+    },
+    "usd": 7.7179455907138985,
+    "programId": "2",
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 112
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4978",
+    "tx": "0x600be0d4cd4aef3858e204f28f00cf0f9779794d5c3bc647c8811818fe48cc56",
+    "logIndex": 171,
+    "blockNumber": 53060505,
+    "timestamp": 1792910357,
+    "at": "2026-10-25T06:39:17.000Z",
+    "event": "ClaimFees",
+    "manager": "0x6a9916d352ece1e2b63ed007ede983c9f03f3e71",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
+    "symbol": "AERO",
+    "rawAmount": "1512448339903116334",
+    "amount": 1.5124483399031163,
+    "price": {
+      "usd": 0.6816242440103022,
+      "source": "Base pool 0xD0Acf293547457Fb4fE9eE32CA93e89497626816 slot0 at block 53060505; USDC: https://coins.llama.fi/prices/historical/1792910357/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+      "quoteTimestamp": 1792910357,
+      "offsetSeconds": 0,
+      "confidence": null,
+      "quoteUsd": 0.9996042386955032
+    },
+    "usd": 1.0309214562910982,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 170
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4978",
+    "tx": "0x600be0d4cd4aef3858e204f28f00cf0f9779794d5c3bc647c8811818fe48cc56",
+    "logIndex": 173,
+    "blockNumber": 53060505,
+    "timestamp": 1792910357,
+    "at": "2026-10-25T06:39:17.000Z",
+    "event": "ClaimFees",
+    "manager": "0x6a9916d352ece1e2b63ed007ede983c9f03f3e71",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0x74ccbe53f77b08632ce0cb91d3a545bf6b8e0979",
+    "symbol": "fBOMB",
+    "rawAmount": "37627655063724012521",
+    "amount": 37.62765506372401,
+    "price": {
+      "usd": 0.016509569123327544,
+      "source": "https://coins.llama.fi/prices/historical/1792910357/base:0x74ccbe53f77b08632ce0cb91d3a545bf6b8e0979?searchWidth=4h",
+      "quoteTimestamp": 1792911179,
+      "offsetSeconds": 822,
+      "confidence": 0.99
+    },
+    "usd": 0.6212163722232773,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 172
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4978",
+    "tx": "0x600be0d4cd4aef3858e204f28f00cf0f9779794d5c3bc647c8811818fe48cc56",
+    "logIndex": 176,
+    "blockNumber": 53060505,
+    "timestamp": 1792910357,
+    "at": "2026-10-25T06:39:17.000Z",
+    "event": "ClaimIncentives",
+    "manager": "0x6a9916d352ece1e2b63ed007ede983c9f03f3e71",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0x74ccbe53f77b08632ce0cb91d3a545bf6b8e0979",
+    "symbol": "fBOMB",
+    "rawAmount": "163945585971707784103",
+    "amount": 163.94558597170777,
+    "price": {
+      "usd": 0.016509569123327544,
+      "source": "https://coins.llama.fi/prices/historical/1792910357/base:0x74ccbe53f77b08632ce0cb91d3a545bf6b8e0979?searchWidth=4h",
+      "quoteTimestamp": 1792911179,
+      "offsetSeconds": 822,
+      "confidence": 0.99
+    },
+    "usd": 2.706670984064348,
+    "programId": "1",
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 175
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4978",
+    "tx": "0x600be0d4cd4aef3858e204f28f00cf0f9779794d5c3bc647c8811818fe48cc56",
+    "logIndex": 179,
+    "blockNumber": 53060505,
+    "timestamp": 1792910357,
+    "at": "2026-10-25T06:39:17.000Z",
+    "event": "ClaimIncentives",
+    "manager": "0x6a9916d352ece1e2b63ed007ede983c9f03f3e71",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0x74ccbe53f77b08632ce0cb91d3a545bf6b8e0979",
+    "symbol": "fBOMB",
+    "rawAmount": "671446757419571422301",
+    "amount": 671.4467574195714,
+    "price": {
+      "usd": 0.016509569123327544,
+      "source": "https://coins.llama.fi/prices/historical/1792910357/base:0x74ccbe53f77b08632ce0cb91d3a545bf6b8e0979?searchWidth=4h",
+      "quoteTimestamp": 1792911179,
+      "offsetSeconds": 822,
+      "confidence": 0.99
+    },
+    "usd": 11.085296654252556,
+    "programId": "2",
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 178
+    }
+  },
+  {
+    "chainId": 5042,
+    "tokenId": "4961",
+    "tx": "0xa10f242b44dfa0a1d5a594f1049451730c900561d1e0f19f7f646be43c8327f0",
+    "logIndex": 12,
+    "blockNumber": 27753184,
+    "timestamp": 1792910367,
+    "at": "2026-10-25T06:39:27.000Z",
+    "event": "ClaimFees",
+    "manager": "0x3c69724b3255ee226c481eac808138e7710bec9c",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0x128cc466b61f542da60c70e3aa11c10e19b84edb",
+    "symbol": "WETH",
+    "rawAmount": "5441193468661242",
+    "amount": 0.005441193468661242,
+    "price": {
+      "usd": 2342.787428866716,
+      "source": "https://coins.llama.fi/prices/historical/1792910367/arc:0x128cc466b61f542da60c70e3aa11c10e19b84edb?searchWidth=4h",
+      "quoteTimestamp": 1792911187,
+      "offsetSeconds": 820,
+      "confidence": 0.99
+    },
+    "usd": 12.747559656411239,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 11
+    }
+  },
+  {
+    "chainId": 5042,
+    "tokenId": "4961",
+    "tx": "0xa10f242b44dfa0a1d5a594f1049451730c900561d1e0f19f7f646be43c8327f0",
+    "logIndex": 15,
+    "blockNumber": 27753184,
+    "timestamp": 1792910367,
+    "at": "2026-10-25T06:39:27.000Z",
+    "event": "ClaimFees",
+    "manager": "0x3c69724b3255ee226c481eac808138e7710bec9c",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0x3600000000000000000000000000000000000000",
+    "symbol": "USDC",
+    "rawAmount": "11982573",
+    "amount": 11.982573,
+    "price": {
+      "usd": 0.9996042386955032,
+      "source": "https://coins.llama.fi/prices/historical/1792910367/arc:0x3600000000000000000000000000000000000000?searchWidth=4h",
+      "quoteTimestamp": 1792910391,
+      "offsetSeconds": 24,
+      "confidence": 0.99
+    },
+    "usd": 11.977830761278293,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 14
+    }
+  },
+  {
+    "chainId": 5042,
+    "tokenId": "4961",
+    "tx": "0xa10f242b44dfa0a1d5a594f1049451730c900561d1e0f19f7f646be43c8327f0",
+    "logIndex": 18,
+    "blockNumber": 27753184,
+    "timestamp": 1792910367,
+    "at": "2026-10-25T06:39:27.000Z",
+    "event": "ClaimIncentives",
+    "manager": "0x3c69724b3255ee226c481eac808138e7710bec9c",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0x128cc466b61f542da60c70e3aa11c10e19b84edb",
+    "symbol": "WETH",
+    "rawAmount": "1688043798711883",
+    "amount": 0.001688043798711883,
+    "price": {
+      "usd": 2342.787428866716,
+      "source": "https://coins.llama.fi/prices/historical/1792910367/arc:0x128cc466b61f542da60c70e3aa11c10e19b84edb?searchWidth=4h",
+      "quoteTimestamp": 1792911187,
+      "offsetSeconds": 820,
+      "confidence": 0.99
+    },
+    "usd": 3.9547277909986165,
+    "programId": "1",
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 17
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4993",
+    "tx": "0x10e280de26a907847d6868143e7eff595d826bd1bbd8011643732be4c9e76fec",
+    "logIndex": 436,
+    "blockNumber": 53060510,
+    "timestamp": 1792910367,
+    "at": "2026-10-25T06:39:27.000Z",
+    "event": "ClaimFees",
+    "manager": "0x1aa768ab1195a9586175fd680704da70ab793172",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "symbol": "USDC",
+    "rawAmount": "6136413",
+    "amount": 6.136413,
+    "price": {
+      "usd": 0.9996042386955032,
+      "source": "https://coins.llama.fi/prices/historical/1792910367/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+      "quoteTimestamp": 1792910391,
+      "offsetSeconds": 24,
+      "confidence": 0.99
+    },
+    "usd": 6.133984445186189,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 435
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4993",
+    "tx": "0x10e280de26a907847d6868143e7eff595d826bd1bbd8011643732be4c9e76fec",
+    "logIndex": 438,
+    "blockNumber": 53060510,
+    "timestamp": 1792910367,
+    "at": "2026-10-25T06:39:27.000Z",
+    "event": "ClaimFees",
+    "manager": "0x1aa768ab1195a9586175fd680704da70ab793172",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+    "symbol": "cbBTC",
+    "rawAmount": "10300",
+    "amount": 0.000103,
+    "price": {
+      "usd": 80396.49878347864,
+      "source": "https://coins.llama.fi/prices/historical/1792910367/base:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf?searchWidth=4h",
+      "quoteTimestamp": 1792910400,
+      "offsetSeconds": 33,
+      "confidence": 0.99
+    },
+    "usd": 8.2808393746983,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 437
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4993",
+    "tx": "0x10e280de26a907847d6868143e7eff595d826bd1bbd8011643732be4c9e76fec",
+    "logIndex": 441,
+    "blockNumber": 53060510,
+    "timestamp": 1792910367,
+    "at": "2026-10-25T06:39:27.000Z",
+    "event": "ClaimIncentives",
+    "manager": "0x1aa768ab1195a9586175fd680704da70ab793172",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
+    "symbol": "AERO",
+    "rawAmount": "10243413584532926471",
+    "amount": 10.243413584532927,
+    "price": {
+      "usd": 0.6816242435142791,
+      "source": "Base pool 0xD0Acf293547457Fb4fE9eE32CA93e89497626816 slot0 at block 53060510; USDC: https://coins.llama.fi/prices/historical/1792910367/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+      "quoteTimestamp": 1792910367,
+      "offsetSeconds": 0,
+      "confidence": null,
+      "quoteUsd": 0.9996042386955032
+    },
+    "usd": 6.982159035561146,
+    "programId": "1",
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 440
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "5000",
+    "tx": "0xa94e45e09746cba7678a5822717e86c2d249d169a7c1376fbab315cf1ff3c01b",
+    "logIndex": 75,
+    "blockNumber": 53060517,
+    "timestamp": 1792910381,
+    "at": "2026-10-25T06:39:41.000Z",
+    "event": "ClaimFees",
+    "manager": "0x48654da89d4f73e65efda616d30eddb107d1718d",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "symbol": "USDC",
+    "rawAmount": "395239",
+    "amount": 0.395239,
+    "price": {
+      "usd": 0.9996042386955032,
+      "source": "https://coins.llama.fi/prices/historical/1792910381/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+      "quoteTimestamp": 1792910391,
+      "offsetSeconds": 10,
+      "confidence": 0.99
+    },
+    "usd": 0.395082579697772,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 74
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "5000",
+    "tx": "0xa94e45e09746cba7678a5822717e86c2d249d169a7c1376fbab315cf1ff3c01b",
+    "logIndex": 77,
+    "blockNumber": 53060517,
+    "timestamp": 1792910381,
+    "at": "2026-10-25T06:39:41.000Z",
+    "event": "ClaimFees",
+    "manager": "0x48654da89d4f73e65efda616d30eddb107d1718d",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0xe904aea5e1b110c9174728fa2effc8aed19e98ef",
+    "symbol": "PAXG",
+    "rawAmount": "168208586256853",
+    "amount": 0.000168208586256853,
+    "price": {
+      "usd": 3996.782273562951,
+      "source": "https://coins.llama.fi/prices/historical/1792910381/base:0xe904aea5e1b110c9174728fa2effc8aed19e98ef?searchWidth=4h",
+      "quoteTimestamp": 1792910520,
+      "offsetSeconds": 139,
+      "confidence": 0.99
+    },
+    "usd": 0.6722930958124747,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 76
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "5000",
+    "tx": "0xa94e45e09746cba7678a5822717e86c2d249d169a7c1376fbab315cf1ff3c01b",
+    "logIndex": 80,
+    "blockNumber": 53060517,
+    "timestamp": 1792910381,
+    "at": "2026-10-25T06:39:41.000Z",
+    "event": "ClaimIncentives",
+    "manager": "0x48654da89d4f73e65efda616d30eddb107d1718d",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
+    "symbol": "AERO",
+    "rawAmount": "3265306822312836498",
+    "amount": 3.2653068223128363,
+    "price": {
+      "usd": 0.6816242435142791,
+      "source": "Base pool 0xD0Acf293547457Fb4fE9eE32CA93e89497626816 slot0 at block 53060517; USDC: https://coins.llama.fi/prices/historical/1792910381/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+      "quoteTimestamp": 1792910381,
+      "offsetSeconds": 0,
+      "confidence": null,
+      "quoteUsd": 0.9996042386955032
+    },
+    "usd": 2.2257122926010013,
+    "programId": "1",
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 79
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "5000",
+    "tx": "0xa94e45e09746cba7678a5822717e86c2d249d169a7c1376fbab315cf1ff3c01b",
+    "logIndex": 83,
+    "blockNumber": 53060517,
+    "timestamp": 1792910381,
+    "at": "2026-10-25T06:39:41.000Z",
+    "event": "ClaimIncentives",
+    "manager": "0x48654da89d4f73e65efda616d30eddb107d1718d",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
+    "symbol": "AERO",
+    "rawAmount": "4626854849268588181",
+    "amount": 4.626854849268589,
+    "price": {
+      "usd": 0.6816242435142791,
+      "source": "Base pool 0xD0Acf293547457Fb4fE9eE32CA93e89497626816 slot0 at block 53060517; USDC: https://coins.llama.fi/prices/historical/1792910381/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+      "quoteTimestamp": 1792910381,
+      "offsetSeconds": 0,
+      "confidence": null,
+      "quoteUsd": 0.9996042386955032
+    },
+    "usd": 3.1537764364830756,
+    "programId": "2",
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 82
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4932",
+    "tx": "0xc0ab31c56af3109fe86e9c80ca10812b532e4003bc9d9ff60599196999ab52fa",
+    "logIndex": 320,
+    "blockNumber": 53173431,
+    "timestamp": 1793136209,
+    "at": "2026-10-27T21:23:29.000Z",
+    "event": "ClaimFees",
+    "manager": "0x48654da89d4f73e65efda616d30eddb107d1718d",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "symbol": "USDC",
+    "rawAmount": "1717823",
+    "amount": 1.717823,
+    "price": {
+      "usd": 0.9993455170438791,
+      "source": "https://coins.llama.fi/prices/historical/1793136209/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+      "quoteTimestamp": 1793136182,
+      "offsetSeconds": -27,
+      "confidence": 0.99
+    },
+    "usd": 1.7166987141248675,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 319
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4932",
+    "tx": "0xc0ab31c56af3109fe86e9c80ca10812b532e4003bc9d9ff60599196999ab52fa",
+    "logIndex": 322,
+    "blockNumber": 53173431,
+    "timestamp": 1793136209,
+    "at": "2026-10-27T21:23:29.000Z",
+    "event": "ClaimFees",
+    "manager": "0x48654da89d4f73e65efda616d30eddb107d1718d",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0xe904aea5e1b110c9174728fa2effc8aed19e98ef",
+    "symbol": "PAXG",
+    "rawAmount": "365389589031720",
+    "amount": 0.00036538958903172,
+    "price": {
+      "usd": 4060.803160696706,
+      "source": "https://coins.llama.fi/prices/historical/1793136209/base:0xe904aea5e1b110c9174728fa2effc8aed19e98ef?searchWidth=4h",
+      "quoteTimestamp": 1793136182,
+      "offsetSeconds": -27,
+      "confidence": 0.99
+    },
+    "usd": 1.483775198025679,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 321
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4932",
+    "tx": "0xc0ab31c56af3109fe86e9c80ca10812b532e4003bc9d9ff60599196999ab52fa",
+    "logIndex": 325,
+    "blockNumber": 53173431,
+    "timestamp": 1793136209,
+    "at": "2026-10-27T21:23:29.000Z",
+    "event": "ClaimIncentives",
+    "manager": "0x48654da89d4f73e65efda616d30eddb107d1718d",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
+    "symbol": "AERO",
+    "rawAmount": "6132674121009735611",
+    "amount": 6.132674121009735,
+    "price": {
+      "usd": 0.697833434359155,
+      "source": "Base pool 0xD0Acf293547457Fb4fE9eE32CA93e89497626816 slot0 at block 53173431; USDC: https://coins.llama.fi/prices/historical/1793136209/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+      "quoteTimestamp": 1793136209,
+      "offsetSeconds": 0,
+      "confidence": null,
+      "quoteUsd": 0.9993455170438791
+    },
+    "usd": 4.279585043669735,
+    "programId": "2",
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 324
+    }
+  },
+  {
+    "chainId": 5042,
+    "tokenId": "4961",
+    "tx": "0xb76da25b62ca5505183921fbee5b694c1626893ff0bac9ac2c9ca721d896ceef",
+    "logIndex": 27,
+    "blockNumber": 28198709,
+    "timestamp": 1793136244,
+    "at": "2026-10-27T21:24:04.000Z",
+    "event": "ClaimFees",
+    "manager": "0x3c69724b3255ee226c481eac808138e7710bec9c",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0x128cc466b61f542da60c70e3aa11c10e19b84edb",
+    "symbol": "WETH",
+    "rawAmount": "1893994050752846",
+    "amount": 0.001893994050752846,
+    "price": {
+      "usd": 2339.6226842996252,
+      "source": "https://coins.llama.fi/prices/historical/1793136244/arc:0x128cc466b61f542da60c70e3aa11c10e19b84edb?searchWidth=4h",
+      "quoteTimestamp": 1793136182,
+      "offsetSeconds": -62,
+      "confidence": 0.99
+    },
+    "usd": 4.431231445069894,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 26
+    }
+  },
+  {
+    "chainId": 5042,
+    "tokenId": "4961",
+    "tx": "0xb76da25b62ca5505183921fbee5b694c1626893ff0bac9ac2c9ca721d896ceef",
+    "logIndex": 30,
+    "blockNumber": 28198709,
+    "timestamp": 1793136244,
+    "at": "2026-10-27T21:24:04.000Z",
+    "event": "ClaimFees",
+    "manager": "0x3c69724b3255ee226c481eac808138e7710bec9c",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0x3600000000000000000000000000000000000000",
+    "symbol": "USDC",
+    "rawAmount": "4389159",
+    "amount": 4.389159,
+    "price": {
+      "usd": 0.9993263520380652,
+      "source": "https://coins.llama.fi/prices/historical/1793136244/arc:0x3600000000000000000000000000000000000000?searchWidth=4h",
+      "quoteTimestamp": 1793136239,
+      "offsetSeconds": -5,
+      "confidence": 0.99
+    },
+    "usd": 4.3862022519850425,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 29
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4978",
+    "tx": "0x05635a2dd3ccd40cdb85fe10410761cdee4b7cd1fdfe9ba883ee8d15f4b2ef3a",
+    "logIndex": 114,
+    "blockNumber": 53173456,
+    "timestamp": 1793136259,
+    "at": "2026-10-27T21:24:19.000Z",
+    "event": "ClaimFees",
+    "manager": "0x6a9916d352ece1e2b63ed007ede983c9f03f3e71",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
+    "symbol": "AERO",
+    "rawAmount": "1440611638517416911",
+    "amount": 1.4406116385174168,
+    "price": {
+      "usd": 0.6977663002564612,
+      "source": "Base pool 0xD0Acf293547457Fb4fE9eE32CA93e89497626816 slot0 at block 53173456; USDC: https://coins.llama.fi/prices/historical/1793136259/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+      "quoteTimestamp": 1793136259,
+      "offsetSeconds": 0,
+      "confidence": null,
+      "quoteUsd": 0.9993263520380652
+    },
+    "usd": 1.0052102531146965,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 113
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4978",
+    "tx": "0x05635a2dd3ccd40cdb85fe10410761cdee4b7cd1fdfe9ba883ee8d15f4b2ef3a",
+    "logIndex": 116,
+    "blockNumber": 53173456,
+    "timestamp": 1793136259,
+    "at": "2026-10-27T21:24:19.000Z",
+    "event": "ClaimFees",
+    "manager": "0x6a9916d352ece1e2b63ed007ede983c9f03f3e71",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0x74ccbe53f77b08632ce0cb91d3a545bf6b8e0979",
+    "symbol": "fBOMB",
+    "rawAmount": "297302359112928053170",
+    "amount": 297.30235911292806,
+    "price": {
+      "usd": 0.01631267297491889,
+      "source": "https://coins.llama.fi/prices/historical/1793136259/base:0x74ccbe53f77b08632ce0cb91d3a545bf6b8e0979?searchWidth=4h",
+      "quoteTimestamp": 1793136182,
+      "offsetSeconds": -77,
+      "confidence": 0.99
+    },
+    "usd": 4.849796158881092,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 115
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4978",
+    "tx": "0x05635a2dd3ccd40cdb85fe10410761cdee4b7cd1fdfe9ba883ee8d15f4b2ef3a",
+    "logIndex": 120,
+    "blockNumber": 53173456,
+    "timestamp": 1793136259,
+    "at": "2026-10-27T21:24:19.000Z",
+    "event": "ClaimFees",
+    "manager": "0x48654da89d4f73e65efda616d30eddb107d1718d",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "symbol": "USDC",
+    "rawAmount": "296343",
+    "amount": 0.296343,
+    "price": {
+      "usd": 0.9993263520380652,
+      "source": "https://coins.llama.fi/prices/historical/1793136259/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+      "quoteTimestamp": 1793136239,
+      "offsetSeconds": -20,
+      "confidence": 0.99
+    },
+    "usd": 0.2961433691420164,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 119
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4978",
+    "tx": "0x05635a2dd3ccd40cdb85fe10410761cdee4b7cd1fdfe9ba883ee8d15f4b2ef3a",
+    "logIndex": 122,
+    "blockNumber": 53173456,
+    "timestamp": 1793136259,
+    "at": "2026-10-27T21:24:19.000Z",
+    "event": "ClaimFees",
+    "manager": "0x48654da89d4f73e65efda616d30eddb107d1718d",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0xe904aea5e1b110c9174728fa2effc8aed19e98ef",
+    "symbol": "PAXG",
+    "rawAmount": "108224944908725",
+    "amount": 0.000108224944908725,
+    "price": {
+      "usd": 4060.905576072399,
+      "source": "https://coins.llama.fi/prices/historical/1793136259/base:0xe904aea5e1b110c9174728fa2effc8aed19e98ef?searchWidth=4h",
+      "quoteTimestamp": 1793136239,
+      "offsetSeconds": -20,
+      "confidence": 0.99
+    },
+    "usd": 0.43949128224996953,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 121
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4978",
+    "tx": "0x05635a2dd3ccd40cdb85fe10410761cdee4b7cd1fdfe9ba883ee8d15f4b2ef3a",
+    "logIndex": 125,
+    "blockNumber": 53173456,
+    "timestamp": 1793136259,
+    "at": "2026-10-27T21:24:19.000Z",
+    "event": "ClaimIncentives",
+    "manager": "0x48654da89d4f73e65efda616d30eddb107d1718d",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
+    "symbol": "AERO",
+    "rawAmount": "1284509152177404358",
+    "amount": 1.2845091521774044,
+    "price": {
+      "usd": 0.6977663002564612,
+      "source": "Base pool 0xD0Acf293547457Fb4fE9eE32CA93e89497626816 slot0 at block 53173456; USDC: https://coins.llama.fi/prices/historical/1793136259/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+      "quoteTimestamp": 1793136259,
+      "offsetSeconds": 0,
+      "confidence": null,
+      "quoteUsd": 0.9993263520380652
+    },
+    "usd": 0.8962871987603912,
+    "programId": "2",
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 124
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4993",
+    "tx": "0x929a285b6ab47f7459d40184de6dab131a47d15055fe25da8976d6f2066f88de",
+    "logIndex": 689,
+    "blockNumber": 53173466,
+    "timestamp": 1793136279,
+    "at": "2026-10-27T21:24:39.000Z",
+    "event": "ClaimFees",
+    "manager": "0x1aa768ab1195a9586175fd680704da70ab793172",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "symbol": "USDC",
+    "rawAmount": "6220497",
+    "amount": 6.220497,
+    "price": {
+      "usd": 0.9993321827706205,
+      "source": "https://coins.llama.fi/prices/historical/1793136279/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+      "quoteTimestamp": 1793136293,
+      "offsetSeconds": 14,
+      "confidence": 0.99
+    },
+    "usd": 6.216342844928096,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 688
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4993",
+    "tx": "0x929a285b6ab47f7459d40184de6dab131a47d15055fe25da8976d6f2066f88de",
+    "logIndex": 691,
+    "blockNumber": 53173466,
+    "timestamp": 1793136279,
+    "at": "2026-10-27T21:24:39.000Z",
+    "event": "ClaimFees",
+    "manager": "0x1aa768ab1195a9586175fd680704da70ab793172",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+    "symbol": "cbBTC",
+    "rawAmount": "13553",
+    "amount": 0.00013553,
+    "price": {
+      "usd": 80573.45238715157,
+      "source": "https://coins.llama.fi/prices/historical/1793136279/base:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf?searchWidth=4h",
+      "quoteTimestamp": 1793136293,
+      "offsetSeconds": 14,
+      "confidence": 0.99
+    },
+    "usd": 10.920120002030652,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 690
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "5000",
+    "tx": "0x99adfbee2c0d47c117bed2895963d253871488eadca2241ff64712b4eaf168ee",
+    "logIndex": 104,
+    "blockNumber": 53173476,
+    "timestamp": 1793136299,
+    "at": "2026-10-27T21:24:59.000Z",
+    "event": "ClaimFees",
+    "manager": "0x48654da89d4f73e65efda616d30eddb107d1718d",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "symbol": "USDC",
+    "rawAmount": "704651",
+    "amount": 0.704651,
+    "price": {
+      "usd": 0.9993500374442649,
+      "source": "https://coins.llama.fi/prices/historical/1793136299/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+      "quoteTimestamp": 1793136300,
+      "offsetSeconds": 1,
+      "confidence": 0.99
+    },
+    "usd": 0.7041930032351387,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 103
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "5000",
+    "tx": "0x99adfbee2c0d47c117bed2895963d253871488eadca2241ff64712b4eaf168ee",
+    "logIndex": 106,
+    "blockNumber": 53173476,
+    "timestamp": 1793136299,
+    "at": "2026-10-27T21:24:59.000Z",
+    "event": "ClaimFees",
+    "manager": "0x48654da89d4f73e65efda616d30eddb107d1718d",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0xe904aea5e1b110c9174728fa2effc8aed19e98ef",
+    "symbol": "PAXG",
+    "rawAmount": "149281996600588",
+    "amount": 0.000149281996600588,
+    "price": {
+      "usd": 4061.031687004208,
+      "source": "https://coins.llama.fi/prices/historical/1793136299/base:0xe904aea5e1b110c9174728fa2effc8aed19e98ef?searchWidth=4h",
+      "quoteTimestamp": 1793136300,
+      "offsetSeconds": 1,
+      "confidence": 0.99
+    },
+    "usd": 0.6062389184942423,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 105
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "5000",
+    "tx": "0x99adfbee2c0d47c117bed2895963d253871488eadca2241ff64712b4eaf168ee",
+    "logIndex": 109,
+    "blockNumber": 53173476,
+    "timestamp": 1793136299,
+    "at": "2026-10-27T21:24:59.000Z",
+    "event": "ClaimIncentives",
+    "manager": "0x48654da89d4f73e65efda616d30eddb107d1718d",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
+    "symbol": "AERO",
+    "rawAmount": "2505784983786899228",
+    "amount": 2.5057849837868993,
+    "price": {
+      "usd": 0.6977828382755181,
+      "source": "Base pool 0xD0Acf293547457Fb4fE9eE32CA93e89497626816 slot0 at block 53173476; USDC: https://coins.llama.fi/prices/historical/1793136299/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+      "quoteTimestamp": 1793136299,
+      "offsetSeconds": 0,
+      "confidence": null,
+      "quoteUsd": 0.9993500374442649
+    },
+    "usd": 1.7484937580949957,
+    "programId": "2",
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 108
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4932",
+    "tx": "0xe85ecc54458f08e1862a3a984e5ac7f936bc67464326d265a618a1b8f52a1108",
+    "logIndex": 506,
+    "blockNumber": 53294397,
+    "timestamp": 1793378141,
+    "at": "2026-10-30T16:35:41.000Z",
+    "event": "ClaimFees",
+    "manager": "0x48654da89d4f73e65efda616d30eddb107d1718d",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "symbol": "USDC",
+    "rawAmount": "2549532",
+    "amount": 2.549532,
+    "price": {
+      "usd": 0.9997770174918338,
+      "source": "https://coins.llama.fi/prices/historical/1793378141/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+      "quoteTimestamp": 1793378157,
+      "offsetSeconds": 16,
+      "confidence": 0.99
+    },
+    "usd": 2.5489634989599903,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 505
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4932",
+    "tx": "0xe85ecc54458f08e1862a3a984e5ac7f936bc67464326d265a618a1b8f52a1108",
+    "logIndex": 508,
+    "blockNumber": 53294397,
+    "timestamp": 1793378141,
+    "at": "2026-10-30T16:35:41.000Z",
+    "event": "ClaimFees",
+    "manager": "0x48654da89d4f73e65efda616d30eddb107d1718d",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0xe904aea5e1b110c9174728fa2effc8aed19e98ef",
+    "symbol": "PAXG",
+    "rawAmount": "746093663099204",
+    "amount": 0.000746093663099204,
+    "price": {
+      "usd": 3912.6761482639167,
+      "source": "https://coins.llama.fi/prices/historical/1793378141/base:0xe904aea5e1b110c9174728fa2effc8aed19e98ef?searchWidth=4h",
+      "quoteTimestamp": 1793378157,
+      "offsetSeconds": 16,
+      "confidence": 0.99
+    },
+    "usd": 2.91922287997911,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 507
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4932",
+    "tx": "0xe85ecc54458f08e1862a3a984e5ac7f936bc67464326d265a618a1b8f52a1108",
+    "logIndex": 511,
+    "blockNumber": 53294397,
+    "timestamp": 1793378141,
+    "at": "2026-10-30T16:35:41.000Z",
+    "event": "ClaimIncentives",
+    "manager": "0x48654da89d4f73e65efda616d30eddb107d1718d",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
+    "symbol": "AERO",
+    "rawAmount": "3645119044190185302",
+    "amount": 3.6451190441901855,
+    "price": {
+      "usd": 0.6271882416680579,
+      "source": "Base pool 0xD0Acf293547457Fb4fE9eE32CA93e89497626816 slot0 at block 53294397; USDC: https://coins.llama.fi/prices/historical/1793378141/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+      "quoteTimestamp": 1793378141,
+      "offsetSeconds": 0,
+      "confidence": null,
+      "quoteUsd": 0.9997770174918338
+    },
+    "usd": 2.286175803996394,
+    "programId": "2",
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 510
+    }
+  },
+  {
+    "chainId": 5042,
+    "tokenId": "4961",
+    "tx": "0x11be058e4855e50377a1390c102a27a3aeabd3de4598cfe72a3d1a2cdeeb4330",
+    "logIndex": 12,
+    "blockNumber": 28675933,
+    "timestamp": 1793378177,
+    "at": "2026-10-30T16:36:17.000Z",
+    "event": "ClaimFees",
+    "manager": "0x3c69724b3255ee226c481eac808138e7710bec9c",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0x128cc466b61f542da60c70e3aa11c10e19b84edb",
+    "symbol": "WETH",
+    "rawAmount": "4299122705969525",
+    "amount": 0.004299122705969525,
+    "price": {
+      "usd": 2235.4316417045384,
+      "source": "https://coins.llama.fi/prices/historical/1793378177/arc:0x128cc466b61f542da60c70e3aa11c10e19b84edb?searchWidth=4h",
+      "quoteTimestamp": 1793377375,
+      "offsetSeconds": -802,
+      "confidence": 0.99
+    },
+    "usd": 9.610394928494712,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 11
+    }
+  },
+  {
+    "chainId": 5042,
+    "tokenId": "4961",
+    "tx": "0x11be058e4855e50377a1390c102a27a3aeabd3de4598cfe72a3d1a2cdeeb4330",
+    "logIndex": 15,
+    "blockNumber": 28675933,
+    "timestamp": 1793378177,
+    "at": "2026-10-30T16:36:17.000Z",
+    "event": "ClaimFees",
+    "manager": "0x3c69724b3255ee226c481eac808138e7710bec9c",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0x3600000000000000000000000000000000000000",
+    "symbol": "USDC",
+    "rawAmount": "9898291",
+    "amount": 9.898291,
+    "price": {
+      "usd": 0.9997770174918338,
+      "source": "https://coins.llama.fi/prices/historical/1793378177/arc:0x3600000000000000000000000000000000000000?searchWidth=4h",
+      "quoteTimestamp": 1793378157,
+      "offsetSeconds": -20,
+      "confidence": 0.99
+    },
+    "usd": 9.896083854246262,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 14
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4978",
+    "tx": "0xb1499cc172ca95c796238b443c9ed47b65d285e72874bbdf716f4b5d79269a85",
+    "logIndex": 329,
+    "blockNumber": 53294431,
+    "timestamp": 1793378209,
+    "at": "2026-10-30T16:36:49.000Z",
+    "event": "ClaimFees",
+    "manager": "0x48654da89d4f73e65efda616d30eddb107d1718d",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "symbol": "USDC",
+    "rawAmount": "6601232",
+    "amount": 6.601232,
+    "price": {
+      "usd": 0.9998361698554183,
+      "source": "https://coins.llama.fi/prices/historical/1793378209/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+      "quoteTimestamp": 1793378220,
+      "offsetSeconds": 11,
+      "confidence": 0.99
+    },
+    "usd": 6.600150519207023,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 328
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4978",
+    "tx": "0xb1499cc172ca95c796238b443c9ed47b65d285e72874bbdf716f4b5d79269a85",
+    "logIndex": 331,
+    "blockNumber": 53294431,
+    "timestamp": 1793378209,
+    "at": "2026-10-30T16:36:49.000Z",
+    "event": "ClaimFees",
+    "manager": "0x48654da89d4f73e65efda616d30eddb107d1718d",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0xe904aea5e1b110c9174728fa2effc8aed19e98ef",
+    "symbol": "PAXG",
+    "rawAmount": "1931780731087989",
+    "amount": 0.001931780731087989,
+    "price": {
+      "usd": 3913.2848068241587,
+      "source": "https://coins.llama.fi/prices/historical/1793378209/base:0xe904aea5e1b110c9174728fa2effc8aed19e98ef?searchWidth=4h",
+      "quoteTimestamp": 1793378220,
+      "offsetSeconds": 11,
+      "confidence": 0.99
+    },
+    "usd": 7.559608185082293,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 330
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4978",
+    "tx": "0xb1499cc172ca95c796238b443c9ed47b65d285e72874bbdf716f4b5d79269a85",
+    "logIndex": 334,
+    "blockNumber": 53294431,
+    "timestamp": 1793378209,
+    "at": "2026-10-30T16:36:49.000Z",
+    "event": "ClaimIncentives",
+    "manager": "0x48654da89d4f73e65efda616d30eddb107d1718d",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
+    "symbol": "AERO",
+    "rawAmount": "9434723878568767680",
+    "amount": 9.434723878568768,
+    "price": {
+      "usd": 0.6272253454979013,
+      "source": "Base pool 0xD0Acf293547457Fb4fE9eE32CA93e89497626816 slot0 at block 53294431; USDC: https://coins.llama.fi/prices/historical/1793378209/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+      "quoteTimestamp": 1793378209,
+      "offsetSeconds": 0,
+      "confidence": null,
+      "quoteUsd": 0.9998361698554183
+    },
+    "usd": 5.917697944412595,
+    "programId": "2",
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 333
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4993",
+    "tx": "0x7486bdadccd24dff0726bc64221273920ea67f606a5c2fb2d615c6610a35e3a0",
+    "logIndex": 553,
+    "blockNumber": 53294439,
+    "timestamp": 1793378225,
+    "at": "2026-10-30T16:37:05.000Z",
+    "event": "ClaimFees",
+    "manager": "0x1aa768ab1195a9586175fd680704da70ab793172",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "symbol": "USDC",
+    "rawAmount": "11457451",
+    "amount": 11.457451,
+    "price": {
+      "usd": 0.9998361698554183,
+      "source": "https://coins.llama.fi/prices/historical/1793378225/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+      "quoteTimestamp": 1793378220,
+      "offsetSeconds": -5,
+      "confidence": 0.99
+    },
+    "usd": 11.455573924146133,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 552
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4993",
+    "tx": "0x7486bdadccd24dff0726bc64221273920ea67f606a5c2fb2d615c6610a35e3a0",
+    "logIndex": 555,
+    "blockNumber": 53294439,
+    "timestamp": 1793378225,
+    "at": "2026-10-30T16:37:05.000Z",
+    "event": "ClaimFees",
+    "manager": "0x1aa768ab1195a9586175fd680704da70ab793172",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+    "symbol": "cbBTC",
+    "rawAmount": "23611",
+    "amount": 0.00023611,
+    "price": {
+      "usd": 77400.93370450684,
+      "source": "https://coins.llama.fi/prices/historical/1793378225/base:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf?searchWidth=4h",
+      "quoteTimestamp": 1793378220,
+      "offsetSeconds": -5,
+      "confidence": 0.99
+    },
+    "usd": 18.27513445697111,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 554
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "5000",
+    "tx": "0xa27c1daa163d05db08567e771460a2f845dc5c992ecc85e48e66c5e0771c03f0",
+    "logIndex": 284,
+    "blockNumber": 53294502,
+    "timestamp": 1793378351,
+    "at": "2026-10-30T16:39:11.000Z",
+    "event": "ClaimFees",
+    "manager": "0x48654da89d4f73e65efda616d30eddb107d1718d",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "symbol": "USDC",
+    "rawAmount": "1038793",
+    "amount": 1.038793,
+    "price": {
+      "usd": 0.9998080661940006,
+      "source": "https://coins.llama.fi/prices/historical/1793378351/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+      "quoteTimestamp": 1793378338,
+      "offsetSeconds": -13,
+      "confidence": 0.99
+    },
+    "usd": 1.0385936205058646,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 283
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "5000",
+    "tx": "0xa27c1daa163d05db08567e771460a2f845dc5c992ecc85e48e66c5e0771c03f0",
+    "logIndex": 286,
+    "blockNumber": 53294502,
+    "timestamp": 1793378351,
+    "at": "2026-10-30T16:39:11.000Z",
+    "event": "ClaimFees",
+    "manager": "0x48654da89d4f73e65efda616d30eddb107d1718d",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0xe904aea5e1b110c9174728fa2effc8aed19e98ef",
+    "symbol": "PAXG",
+    "rawAmount": "304818516009113",
+    "amount": 0.000304818516009113,
+    "price": {
+      "usd": 3911.8851906496857,
+      "source": "https://coins.llama.fi/prices/historical/1793378351/base:0xe904aea5e1b110c9174728fa2effc8aed19e98ef?searchWidth=4h",
+      "quoteTimestamp": 1793378338,
+      "offsetSeconds": -13,
+      "confidence": 0.99
+    },
+    "usd": 1.1924150386118633,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 285
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "5000",
+    "tx": "0xa27c1daa163d05db08567e771460a2f845dc5c992ecc85e48e66c5e0771c03f0",
+    "logIndex": 289,
+    "blockNumber": 53294502,
+    "timestamp": 1793378351,
+    "at": "2026-10-30T16:39:11.000Z",
+    "event": "ClaimIncentives",
+    "manager": "0x48654da89d4f73e65efda616d30eddb107d1718d",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
+    "symbol": "AERO",
+    "rawAmount": "1488314847427743627",
+    "amount": 1.4883148474277437,
+    "price": {
+      "usd": 0.6272076454477076,
+      "source": "Base pool 0xD0Acf293547457Fb4fE9eE32CA93e89497626816 slot0 at block 53294502; USDC: https://coins.llama.fi/prices/historical/1793378351/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+      "quoteTimestamp": 1793378351,
+      "offsetSeconds": 0,
+      "confidence": null,
+      "quoteUsd": 0.9998080661940006
+    },
+    "usd": 0.9334824511400193,
+    "programId": "2",
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 288
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "20188",
+    "tx": "0x1c3b9ffa05721ec34d9888333cb1a7c3803b72a118441b31de301b5b6004f6da",
+    "logIndex": 428,
+    "blockNumber": 53294508,
+    "timestamp": 1793378363,
+    "at": "2026-10-30T16:39:23.000Z",
+    "event": "ClaimFees",
+    "manager": "0x60ee4d688c5c36c4e856da519617d9407189c80c",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0xb2000000000000000000004884b426556b92883d",
+    "symbol": "MSTRc",
+    "rawAmount": "1757370",
+    "amount": 0.0175737,
+    "price": {
+      "usd": 132.97878485891488,
+      "source": "https://coins.llama.fi/prices/historical/1793378363/base:0xb2000000000000000000004884b426556b92883d?searchWidth=4h",
+      "quoteTimestamp": 1793379177,
+      "offsetSeconds": 814,
+      "confidence": 0.99
+    },
+    "usd": 2.3369292714751126,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 427
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "20188",
+    "tx": "0x1c3b9ffa05721ec34d9888333cb1a7c3803b72a118441b31de301b5b6004f6da",
+    "logIndex": 430,
+    "blockNumber": 53294508,
+    "timestamp": 1793378363,
+    "at": "2026-10-30T16:39:23.000Z",
+    "event": "ClaimFees",
+    "manager": "0x60ee4d688c5c36c4e856da519617d9407189c80c",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+    "symbol": "cbBTC",
+    "rawAmount": "2790",
+    "amount": 0.0000279,
+    "price": {
+      "usd": 77408.98954661803,
+      "source": "https://coins.llama.fi/prices/historical/1793378363/base:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf?searchWidth=4h",
+      "quoteTimestamp": 1793378338,
+      "offsetSeconds": -25,
+      "confidence": 0.99
+    },
+    "usd": 2.1597108083506433,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 429
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4932",
+    "tx": "0x302663fb4daa0e3ded6da2d759f6882bd9d410250a702e1ddd672a1dee00755c",
+    "logIndex": 85,
+    "blockNumber": 53347057,
+    "timestamp": 1793483461,
+    "at": "2026-10-31T21:51:01.000Z",
+    "event": "ClaimFees",
+    "manager": "0x48654da89d4f73e65efda616d30eddb107d1718d",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "symbol": "USDC",
+    "rawAmount": "137613",
+    "amount": 0.137613,
+    "price": {
+      "usd": 1.0002415434316259,
+      "source": "https://coins.llama.fi/prices/historical/1793483461/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+      "quoteTimestamp": 1793483458,
+      "offsetSeconds": -3,
+      "confidence": 0.99
+    },
+    "usd": 0.13764623951625635,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 84
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4932",
+    "tx": "0x302663fb4daa0e3ded6da2d759f6882bd9d410250a702e1ddd672a1dee00755c",
+    "logIndex": 87,
+    "blockNumber": 53347057,
+    "timestamp": 1793483461,
+    "at": "2026-10-31T21:51:01.000Z",
+    "event": "ClaimFees",
+    "manager": "0x48654da89d4f73e65efda616d30eddb107d1718d",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0xe904aea5e1b110c9174728fa2effc8aed19e98ef",
+    "symbol": "PAXG",
+    "rawAmount": "23728354293232",
+    "amount": 0.000023728354293232,
+    "price": {
+      "usd": 3896.0570423252,
+      "source": "https://coins.llama.fi/prices/historical/1793483461/base:0xe904aea5e1b110c9174728fa2effc8aed19e98ef?searchWidth=4h",
+      "quoteTimestamp": 1793483822,
+      "offsetSeconds": 361,
+      "confidence": 0.99
+    },
+    "usd": 0.09244702184693393,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 86
+    }
+  },
+  {
+    "chainId": 5042,
+    "tokenId": "4932",
+    "tx": "0x12e8c1a5bbfd5f9538317f3811b39a6bef3c40484917bb72141cb64e0285aa32",
+    "logIndex": 13,
+    "blockNumber": 28883653,
+    "timestamp": 1793483487,
+    "at": "2026-10-31T21:51:27.000Z",
+    "event": "ClaimFees",
+    "manager": "0xddbfa69e601b37d96453b9daf70ecb98e82402fb",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0x128cc466b61f542da60c70e3aa11c10e19b84edb",
+    "symbol": "WETH",
+    "rawAmount": "7532731615365",
+    "amount": 0.000007532731615365,
+    "price": {
+      "usd": 2252.6161893987064,
+      "source": "https://coins.llama.fi/prices/historical/1793483487/arc:0x128cc466b61f542da60c70e3aa11c10e19b84edb?searchWidth=4h",
+      "quoteTimestamp": 1793479978,
+      "offsetSeconds": -3509,
+      "confidence": 0.99
+    },
+    "usd": 0.01696835318716667,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 12
+    }
+  },
+  {
+    "chainId": 5042,
+    "tokenId": "4932",
+    "tx": "0x12e8c1a5bbfd5f9538317f3811b39a6bef3c40484917bb72141cb64e0285aa32",
+    "logIndex": 15,
+    "blockNumber": 28883653,
+    "timestamp": 1793483487,
+    "at": "2026-10-31T21:51:27.000Z",
+    "event": "ClaimFees",
+    "manager": "0xddbfa69e601b37d96453b9daf70ecb98e82402fb",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0x171a4217b86a807a64eb94757db6849fb4bdbaa0",
+    "symbol": "cirBTC",
+    "rawAmount": "35",
+    "amount": 3.5e-7,
+    "price": {
+      "usd": 77462.59497043518,
+      "source": "https://coins.llama.fi/prices/historical/1793483487/arc:0x171a4217b86a807a64eb94757db6849fb4bdbaa0?searchWidth=4h",
+      "quoteTimestamp": 1793483578,
+      "offsetSeconds": 91,
+      "confidence": 0.99
+    },
+    "usd": 0.027111908239652312,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 14
+    }
+  },
+  {
+    "chainId": 5042,
+    "tokenId": "4961",
+    "tx": "0x08bae9f460636551decaddb92d3f188aea89319b0de8dc6a5ef7a4b6ed959c0d",
+    "logIndex": 12,
+    "blockNumber": 28883914,
+    "timestamp": 1793483619,
+    "at": "2026-10-31T21:53:39.000Z",
+    "event": "ClaimFees",
+    "manager": "0x3c69724b3255ee226c481eac808138e7710bec9c",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0x128cc466b61f542da60c70e3aa11c10e19b84edb",
+    "symbol": "WETH",
+    "rawAmount": "427484397658503",
+    "amount": 0.000427484397658503,
+    "price": {
+      "usd": 2252.6161893987064,
+      "source": "https://coins.llama.fi/prices/historical/1793483619/arc:0x128cc466b61f542da60c70e3aa11c10e19b84edb?searchWidth=4h",
+      "quoteTimestamp": 1793479978,
+      "offsetSeconds": -3641,
+      "confidence": 0.99
+    },
+    "usd": 0.9629582748808984,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 11
+    }
+  },
+  {
+    "chainId": 5042,
+    "tokenId": "4961",
+    "tx": "0x08bae9f460636551decaddb92d3f188aea89319b0de8dc6a5ef7a4b6ed959c0d",
+    "logIndex": 15,
+    "blockNumber": 28883914,
+    "timestamp": 1793483619,
+    "at": "2026-10-31T21:53:39.000Z",
+    "event": "ClaimFees",
+    "manager": "0x3c69724b3255ee226c481eac808138e7710bec9c",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0x3600000000000000000000000000000000000000",
+    "symbol": "USDC",
+    "rawAmount": "893150",
+    "amount": 0.89315,
+    "price": {
+      "usd": 1.0000932003941991,
+      "source": "https://coins.llama.fi/prices/historical/1793483619/arc:0x3600000000000000000000000000000000000000?searchWidth=4h",
+      "quoteTimestamp": 1793483628,
+      "offsetSeconds": 9,
+      "confidence": 0.99
+    },
+    "usd": 0.893233241932079,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 14
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4978",
+    "tx": "0x9975bf34cb82131ab41d157263126f2f5df3a2e6d3d3b189b4c78042340d1827",
+    "logIndex": 208,
+    "blockNumber": 53347261,
+    "timestamp": 1793483869,
+    "at": "2026-10-31T21:57:49.000Z",
+    "event": "ClaimFees",
+    "manager": "0x48654da89d4f73e65efda616d30eddb107d1718d",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "symbol": "USDC",
+    "rawAmount": "371655",
+    "amount": 0.371655,
+    "price": {
+      "usd": 1.000052929323439,
+      "source": "https://coins.llama.fi/prices/historical/1793483869/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+      "quoteTimestamp": 1793483881,
+      "offsetSeconds": 12,
+      "confidence": 0.99
+    },
+    "usd": 0.3716746714477027,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 207
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4978",
+    "tx": "0x9975bf34cb82131ab41d157263126f2f5df3a2e6d3d3b189b4c78042340d1827",
+    "logIndex": 210,
+    "blockNumber": 53347261,
+    "timestamp": 1793483869,
+    "at": "2026-10-31T21:57:49.000Z",
+    "event": "ClaimFees",
+    "manager": "0x48654da89d4f73e65efda616d30eddb107d1718d",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0xe904aea5e1b110c9174728fa2effc8aed19e98ef",
+    "symbol": "PAXG",
+    "rawAmount": "61436874081187",
+    "amount": 0.000061436874081187,
+    "price": {
+      "usd": 3896.0570423252,
+      "source": "https://coins.llama.fi/prices/historical/1793483869/base:0xe904aea5e1b110c9174728fa2effc8aed19e98ef?searchWidth=4h",
+      "quoteTimestamp": 1793483822,
+      "offsetSeconds": -47,
+      "confidence": 0.99
+    },
+    "usd": 0.23936156592245517,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 209
+    }
+  },
+  {
+    "chainId": 5042,
+    "tokenId": "4978",
+    "tx": "0x0639aa19299ae75ab27c0ffcc6d64ad7062cd4703c6be89b5defac7d8eddd084",
+    "logIndex": 11,
+    "blockNumber": 28884458,
+    "timestamp": 1793483895,
+    "at": "2026-10-31T21:58:15.000Z",
+    "event": "ClaimFees",
+    "manager": "0xddbfa69e601b37d96453b9daf70ecb98e82402fb",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0x128cc466b61f542da60c70e3aa11c10e19b84edb",
+    "symbol": "WETH",
+    "rawAmount": "3738882592672",
+    "amount": 0.000003738882592672,
+    "price": {
+      "usd": 2252.6161893987064,
+      "source": "https://coins.llama.fi/prices/historical/1793483895/arc:0x128cc466b61f542da60c70e3aa11c10e19b84edb?searchWidth=4h",
+      "quoteTimestamp": 1793479978,
+      "offsetSeconds": -3917,
+      "confidence": 0.99
+    },
+    "usd": 0.008422267458513957,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 10
+    }
+  },
+  {
+    "chainId": 5042,
+    "tokenId": "4978",
+    "tx": "0x0639aa19299ae75ab27c0ffcc6d64ad7062cd4703c6be89b5defac7d8eddd084",
+    "logIndex": 13,
+    "blockNumber": 28884458,
+    "timestamp": 1793483895,
+    "at": "2026-10-31T21:58:15.000Z",
+    "event": "ClaimFees",
+    "manager": "0xddbfa69e601b37d96453b9daf70ecb98e82402fb",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0x171a4217b86a807a64eb94757db6849fb4bdbaa0",
+    "symbol": "cirBTC",
+    "rawAmount": "24",
+    "amount": 2.4e-7,
+    "price": {
+      "usd": 77462.59497043518,
+      "source": "https://coins.llama.fi/prices/historical/1793483895/arc:0x171a4217b86a807a64eb94757db6849fb4bdbaa0?searchWidth=4h",
+      "quoteTimestamp": 1793483578,
+      "offsetSeconds": -317,
+      "confidence": 0.99
+    },
+    "usd": 0.018591022792904442,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 12
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4993",
+    "tx": "0x0ba0f3b57edbc63b29cfb2170ad6ce7059937c5b505629bce88d27bcb70d9b28",
+    "logIndex": 233,
+    "blockNumber": 53347285,
+    "timestamp": 1793483917,
+    "at": "2026-10-31T21:58:37.000Z",
+    "event": "ClaimFees",
+    "manager": "0x1aa768ab1195a9586175fd680704da70ab793172",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "symbol": "USDC",
+    "rawAmount": "1698494",
+    "amount": 1.698494,
+    "price": {
+      "usd": 1.0000636276484685,
+      "source": "https://coins.llama.fi/prices/historical/1793483917/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+      "quoteTimestamp": 1793483935,
+      "offsetSeconds": 18,
+      "confidence": 0.99
+    },
+    "usd": 1.6986020711791576,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 232
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4993",
+    "tx": "0x0ba0f3b57edbc63b29cfb2170ad6ce7059937c5b505629bce88d27bcb70d9b28",
+    "logIndex": 235,
+    "blockNumber": 53347285,
+    "timestamp": 1793483917,
+    "at": "2026-10-31T21:58:37.000Z",
+    "event": "ClaimFees",
+    "manager": "0x1aa768ab1195a9586175fd680704da70ab793172",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+    "symbol": "cbBTC",
+    "rawAmount": "5931",
+    "amount": 0.00005931,
+    "price": {
+      "usd": 77496.92195626943,
+      "source": "https://coins.llama.fi/prices/historical/1793483917/base:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf?searchWidth=4h",
+      "quoteTimestamp": 1793483935,
+      "offsetSeconds": 18,
+      "confidence": 0.99
+    },
+    "usd": 4.59634244122634,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 234
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "5000",
+    "tx": "0x0062f0df96e9277ea6c480a68c893a28abed6ce38b0fc8f6c14dcc102017af86",
+    "logIndex": 671,
+    "blockNumber": 53347290,
+    "timestamp": 1793483927,
+    "at": "2026-10-31T21:58:47.000Z",
+    "event": "ClaimFees",
+    "manager": "0x48654da89d4f73e65efda616d30eddb107d1718d",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "symbol": "USDC",
+    "rawAmount": "58644",
+    "amount": 0.058644,
+    "price": {
+      "usd": 1.0000636276484685,
+      "source": "https://coins.llama.fi/prices/historical/1793483927/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+      "quoteTimestamp": 1793483935,
+      "offsetSeconds": 8,
+      "confidence": 0.99
+    },
+    "usd": 0.058647731379816784,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 670
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "5000",
+    "tx": "0x0062f0df96e9277ea6c480a68c893a28abed6ce38b0fc8f6c14dcc102017af86",
+    "logIndex": 673,
+    "blockNumber": 53347290,
+    "timestamp": 1793483927,
+    "at": "2026-10-31T21:58:47.000Z",
+    "event": "ClaimFees",
+    "manager": "0x48654da89d4f73e65efda616d30eddb107d1718d",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0xe904aea5e1b110c9174728fa2effc8aed19e98ef",
+    "symbol": "PAXG",
+    "rawAmount": "9694214505969",
+    "amount": 0.000009694214505969,
+    "price": {
+      "usd": 3896.0570423252,
+      "source": "https://coins.llama.fi/prices/historical/1793483927/base:0xe904aea5e1b110c9174728fa2effc8aed19e98ef?searchWidth=4h",
+      "quoteTimestamp": 1793483822,
+      "offsetSeconds": -105,
+      "confidence": 0.99
+    },
+    "usd": 0.03776921269579163,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 672
+    }
+  },
+  {
+    "chainId": 5042,
+    "tokenId": "5000",
+    "tx": "0x83896ecab9dca264fbc3395e171771c990e0d01cceb8db23e972d51263652b08",
+    "logIndex": 5,
+    "blockNumber": 28884582,
+    "timestamp": 1793483958,
+    "at": "2026-10-31T21:59:18.000Z",
+    "event": "ClaimFees",
+    "manager": "0xddbfa69e601b37d96453b9daf70ecb98e82402fb",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0x128cc466b61f542da60c70e3aa11c10e19b84edb",
+    "symbol": "WETH",
+    "rawAmount": "589963770261",
+    "amount": 5.89963770261e-7,
+    "price": {
+      "usd": 2252.6161893987064,
+      "source": "https://coins.llama.fi/prices/historical/1793483958/arc:0x128cc466b61f542da60c70e3aa11c10e19b84edb?searchWidth=4h",
+      "quoteTimestamp": 1793479978,
+      "offsetSeconds": -3980,
+      "confidence": 0.99
+    },
+    "usd": 0.0013289619400486277,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 4
+    }
+  },
+  {
+    "chainId": 5042,
+    "tokenId": "5000",
+    "tx": "0x83896ecab9dca264fbc3395e171771c990e0d01cceb8db23e972d51263652b08",
+    "logIndex": 7,
+    "blockNumber": 28884582,
+    "timestamp": 1793483958,
+    "at": "2026-10-31T21:59:18.000Z",
+    "event": "ClaimFees",
+    "manager": "0xddbfa69e601b37d96453b9daf70ecb98e82402fb",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0x171a4217b86a807a64eb94757db6849fb4bdbaa0",
+    "symbol": "cirBTC",
+    "rawAmount": "3",
+    "amount": 3e-8,
+    "price": {
+      "usd": 77462.59497043518,
+      "source": "https://coins.llama.fi/prices/historical/1793483958/arc:0x171a4217b86a807a64eb94757db6849fb4bdbaa0?searchWidth=4h",
+      "quoteTimestamp": 1793483578,
+      "offsetSeconds": -380,
+      "confidence": 0.99
+    },
+    "usd": 0.0023238778491130553,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 6
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "20188",
+    "tx": "0x4b5602f57dc8f80bac4199aed332090e17ef09b1e712788eac73a2a4b86a2d10",
+    "logIndex": 80,
+    "blockNumber": 53347324,
+    "timestamp": 1793483995,
+    "at": "2026-10-31T21:59:55.000Z",
+    "event": "ClaimFees",
+    "manager": "0x60ee4d688c5c36c4e856da519617d9407189c80c",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0xb2000000000000000000004884b426556b92883d",
+    "symbol": "MSTRc",
+    "rawAmount": "441521",
+    "amount": 0.00441521,
+    "price": {
+      "usd": 132.96341593270645,
+      "source": "https://coins.llama.fi/prices/historical/1793483995/base:0xb2000000000000000000004884b426556b92883d?searchWidth=4h",
+      "quoteTimestamp": 1793483578,
+      "offsetSeconds": -417,
+      "confidence": 0.99
+    },
+    "usd": 0.5870614036602448,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 79
+    }
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "20188",
+    "tx": "0x4b5602f57dc8f80bac4199aed332090e17ef09b1e712788eac73a2a4b86a2d10",
+    "logIndex": 82,
+    "blockNumber": 53347324,
+    "timestamp": 1793483995,
+    "at": "2026-10-31T21:59:55.000Z",
+    "event": "ClaimFees",
+    "manager": "0x60ee4d688c5c36c4e856da519617d9407189c80c",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "token": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+    "symbol": "cbBTC",
+    "rawAmount": "692",
+    "amount": 0.00000692,
+    "price": {
+      "usd": 77537.4456748532,
+      "source": "https://coins.llama.fi/prices/historical/1793483995/base:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf?searchWidth=4h",
+      "quoteTimestamp": 1793484000,
+      "offsetSeconds": 5,
+      "confidence": 0.99
+    },
+    "usd": 0.5365591240699841,
+    "programId": null,
+    "transferEvidence": {
+      "kind": "ERC20 Transfer",
+      "logIndex": 81
+    }
+  }
+]

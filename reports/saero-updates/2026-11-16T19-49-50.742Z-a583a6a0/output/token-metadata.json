@@ -1,0 +1,104 @@
+[
+  {
+    "chainId": 5042,
+    "address": "0x128cc466b61f542da60c70e3aa11c10e19b84edb",
+    "symbol": "WETH",
+    "decimals": 18
+  },
+  {
+    "chainId": 5042,
+    "address": "0x3600000000000000000000000000000000000000",
+    "symbol": "USDC",
+    "decimals": 6
+  },
+  {
+    "chainId": 5042,
+    "address": "0x171a4217b86a807a64eb94757db6849fb4bdbaa0",
+    "symbol": "cirBTC",
+    "decimals": 8
+  },
+  {
+    "chainId": 42161,
+    "address": "0x004b506865409877c9fa29bfb1eba929984b9bbc",
+    "symbol": "USDG",
+    "decimals": 6
+  },
+  {
+    "chainId": 42161,
+    "address": "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+    "symbol": "WBTC",
+    "decimals": 8
+  },
+  {
+    "chainId": 42161,
+    "address": "0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+    "symbol": "WETH",
+    "decimals": 18
+  },
+  {
+    "chainId": 4663,
+    "address": "0x117cc2133c37b721f49de2a7a74833232b3b4c0c",
+    "symbol": "SPY",
+    "decimals": 18
+  },
+  {
+    "chainId": 4663,
+    "address": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+    "symbol": "USDG",
+    "decimals": 6
+  },
+  {
+    "chainId": 8453,
+    "address": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "symbol": "USDC",
+    "decimals": 6
+  },
+  {
+    "chainId": 8453,
+    "address": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+    "symbol": "cbBTC",
+    "decimals": 8
+  },
+  {
+    "chainId": 8453,
+    "address": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
+    "symbol": "AERO",
+    "decimals": 18
+  },
+  {
+    "chainId": 8453,
+    "address": "0xe904aea5e1b110c9174728fa2effc8aed19e98ef",
+    "symbol": "PAXG",
+    "decimals": 18
+  },
+  {
+    "chainId": 8453,
+    "address": "0x44b63af715d5ef02cc3646a6ce96875e11d69e85",
+    "symbol": "RSGP",
+    "decimals": 18
+  },
+  {
+    "chainId": 8453,
+    "address": "0xa88594d404727625a9437c3f886c7643872296ae",
+    "symbol": "WELL",
+    "decimals": 18
+  },
+  {
+    "chainId": 8453,
+    "address": "0xb2000000000000000000004884b426556b92883d",
+    "symbol": "MSTRc",
+    "decimals": 8
+  },
+  {
+    "chainId": 8453,
+    "address": "0x74ccbe53f77b08632ce0cb91d3a545bf6b8e0979",
+    "symbol": "fBOMB",
+    "decimals": 18
+  },
+  {
+    "chainId": 8453,
+    "address": "0x4200000000000000000000000000000000000006",
+    "symbol": "WETH",
+    "decimals": 18
+  }
+]

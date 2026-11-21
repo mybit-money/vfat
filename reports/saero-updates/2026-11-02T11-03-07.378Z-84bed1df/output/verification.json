@@ -1,0 +1,16 @@
+{
+  "verifiedAt": "2026-11-02T11:19:27.318Z",
+  "nftCount": 6,
+  "payoutCount": 66,
+  "totalClaimedUsd": 226.7438968725168,
+  "checks": [
+    "NFT ownership and unique count",
+    "principal reconstructed exactly in base units",
+    "unique payout log IDs",
+    "one-to-one transfer matching",
+    "historical USD price coverage",
+    "reward sums and APR formula",
+    "continuous Base and Arc log ranges"
+  ],
+  "status": "passed"
+}

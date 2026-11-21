@@ -1,0 +1,14 @@
+{
+  "status": "complete",
+  "wallet": "0x330d2a845d2df4e329034d72719c7c53f9c1f87a",
+  "outputRoot": "C:\\Projects\\vfat\\reports\\saero-updates",
+  "directory": "C:\\Projects\\vfat\\reports\\saero-updates\\2026-11-13T18-50-57.809Z-ffa0435d",
+  "seedDirectory": "C:\\Projects\\vfat\\reports\\saero-updates\\2026-11-02T11-03-07.378Z-84bed1df",
+  "preparedAt": "2026-11-13T18:51:05.313Z",
+  "snapshot": {
+    "blockNumber": "57027744",
+    "at": "2026-11-13T18:52:04.000Z",
+    "arcBlock": "0x1da2b3d"
+  },
+  "completedAt": "2026-11-13T19:07:53.742Z"
+}

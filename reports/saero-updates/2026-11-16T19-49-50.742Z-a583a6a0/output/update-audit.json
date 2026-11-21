@@ -1,0 +1,30 @@
+{
+  "asOf": "2026-11-16T19:51:09.000Z",
+  "previousPayoutsPreserved": 145,
+  "newPayoutRows": 41,
+  "nftCount": 7,
+  "totalAero": 79382.54346383065,
+  "capitalBasisUsd": 63227.22356669699,
+  "currentStakeUsd": 34205.14546348927,
+  "capitalTimeAverageUsd": 60815.7073986574,
+  "actualPortfolioDays": 25.56537037037037,
+  "totalClaimedUsd": 667.0421283551539,
+  "pendingUsd": 0.8157552592586004,
+  "totalEarnedUsd": 667.8578836144125,
+  "claimedAprPct": 15.65951389128342,
+  "totalEarnedAprPct": 15.678664601967538,
+  "averages": {
+    "earned": {
+      "day": 26.123536406436855,
+      "week": 182.86475484505797,
+      "month30": 783.7060921931056
+    },
+    "claimed": {
+      "day": 26.09162780321928,
+      "week": 182.64139462253496,
+      "month30": 782.7488340965783
+    }
+  },
+  "nativeEthPayouts": 4,
+  "nativeEthUsd": 2.519850821753091
+}

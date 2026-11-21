@@ -1,0 +1,497 @@
+{
+  "wallet": "0x330d2a845d2df4e329034d72719c7c53f9c1f87a",
+  "chainId": 8453,
+  "snapshot": {
+    "blockNumber": "58341468",
+    "at": "2026-11-16T19:51:09.000Z",
+    "arcBlock": "0x1e214c7"
+  },
+  "from": "2026-10-22T00:00:00Z",
+  "nftCount": "7",
+  "positions": [
+    {
+      "tokenId": "4932",
+      "aero": "7919.580826551678019696",
+      "createdAt": "2026-10-22T06:17:01.000Z",
+      "acquiredAt": null,
+      "participationStartedAt": "2026-10-22T06:17:01.000Z",
+      "capitalBasisMethod": "AERO spot at stake creation/deposit",
+      "firstAllocationAt": "2026-10-22T08:00:49.000Z",
+      "isPermanent": false,
+      "stakeEnd": 1918425600,
+      "capitalChanges": 1,
+      "claimCount": 14,
+      "claimedUsd": 83.73776528862676,
+      "pricedSubtotalUsd": 83.73776528862676,
+      "unpricedPayoutCount": 0,
+      "days": 25.56537037037037,
+      "capitalUsdSeconds": 14358612569.83875,
+      "averageCapitalUsd": 6500.498255126089,
+      "roiPct": 1.2881745675817047,
+      "aprPct": 18.391429905206987,
+      "capitalBasisUsd": 6500.498255126089,
+      "currentStakeUsd": 3412.4683130805392,
+      "roiOnCurrentStakePct": 2.453876713452443,
+      "pendingUsd": 0.017533798613016228,
+      "latestClaimAt": "2026-11-16T19:36:10.000Z",
+      "aprThroughLastClaimPct": 18.398918255474488,
+      "aprFromFirstAllocationPct": 18.443432441027795
+    },
+    {
+      "tokenId": "4961",
+      "aero": "16451.062554565124499486",
+      "createdAt": "2026-10-22T06:21:15.000Z",
+      "acquiredAt": null,
+      "participationStartedAt": "2026-10-22T06:21:15.000Z",
+      "capitalBasisMethod": "AERO spot at stake creation/deposit",
+      "firstAllocationAt": "2026-10-22T07:52:05.000Z",
+      "isPermanent": false,
+      "stakeEnd": 1917820800,
+      "capitalChanges": 1,
+      "claimCount": 14,
+      "claimedUsd": 145.65032407106258,
+      "pricedSubtotalUsd": 145.65032407106258,
+      "unpricedPayoutCount": 0,
+      "days": 25.562430555555554,
+      "capitalUsdSeconds": 29823519201.511456,
+      "averageCapitalUsd": 13503.395916819232,
+      "roiPct": 1.0786199632171563,
+      "aprPct": 15.401363564338324,
+      "capitalBasisUsd": 13503.395916819232,
+      "currentStakeUsd": 7088.598615692523,
+      "roiOnCurrentStakePct": 2.0547125315944164,
+      "pendingUsd": 0.006804099229093098,
+      "latestClaimAt": "2026-11-16T19:36:53.000Z",
+      "aprThroughLastClaimPct": 15.40733509139954,
+      "aprFromFirstAllocationPct": 15.439462495423014
+    },
+    {
+      "tokenId": "4978",
+      "aero": "20604.87175644261109031",
+      "createdAt": "2026-10-22T06:23:09.000Z",
+      "acquiredAt": null,
+      "participationStartedAt": "2026-10-22T06:23:09.000Z",
+      "capitalBasisMethod": "AERO spot at stake creation/deposit",
+      "firstAllocationAt": "2026-10-22T07:27:03.000Z",
+      "isPermanent": false,
+      "stakeEnd": 1917820800,
+      "capitalChanges": 1,
+      "claimCount": 14,
+      "claimedUsd": 179.44767058512838,
+      "pricedSubtotalUsd": 179.44767058512838,
+      "unpricedPayoutCount": 0,
+      "days": 25.56111111111111,
+      "capitalUsdSeconds": 37351149955.272194,
+      "averageCapitalUsd": 16912.605029374135,
+      "roiPct": 1.0610291570899943,
+      "aprPct": 15.150970576138366,
+      "capitalBasisUsd": 16912.605029374135,
+      "currentStakeUsd": 8878.433531256005,
+      "roiOnCurrentStakePct": 2.0211636428137165,
+      "pendingUsd": 0.044397985638810346,
+      "latestClaimAt": "2026-11-16T19:37:07.000Z",
+      "aprThroughLastClaimPct": 15.156749203442804,
+      "aprFromFirstAllocationPct": 15.177318942809894
+    },
+    {
+      "tokenId": "4993",
+      "aero": "21785.447548798638781149",
+      "createdAt": "2026-10-22T06:24:09.000Z",
+      "acquiredAt": null,
+      "participationStartedAt": "2026-10-22T06:24:09.000Z",
+      "capitalBasisMethod": "AERO spot at stake creation/deposit",
+      "firstAllocationAt": "2026-10-22T07:24:37.000Z",
+      "isPermanent": false,
+      "stakeEnd": 1918425600,
+      "capitalChanges": 1,
+      "claimCount": 13,
+      "claimedUsd": 175.75718286374538,
+      "pricedSubtotalUsd": 175.75718286374538,
+      "unpricedPayoutCount": 0,
+      "days": 25.560416666666665,
+      "capitalUsdSeconds": 39489989924.08089,
+      "averageCapitalUsd": 17881.55782146552,
+      "roiPct": 0.9828963707667661,
+      "aprPct": 14.035654426468124,
+      "capitalBasisUsd": 17881.55782146552,
+      "currentStakeUsd": 9387.131853911933,
+      "roiOnCurrentStakePct": 1.8723203806975555,
+      "pendingUsd": 0.027179783453123475,
+      "latestClaimAt": "2026-11-16T19:37:20.000Z",
+      "aprThroughLastClaimPct": 14.040925129927029,
+      "aprFromFirstAllocationPct": 14.058750189814157
+    },
+    {
+      "tokenId": "5000",
+      "aero": "3251.272947432096695941",
+      "createdAt": "2026-10-22T06:25:23.000Z",
+      "acquiredAt": null,
+      "participationStartedAt": "2026-10-22T06:25:23.000Z",
+      "capitalBasisMethod": "AERO spot at stake creation/deposit",
+      "firstAllocationAt": "2026-10-22T08:01:05.000Z",
+      "isPermanent": false,
+      "stakeEnd": 1917820800,
+      "capitalChanges": 1,
+      "claimCount": 16,
+      "claimedUsd": 29.313766700918528,
+      "pricedSubtotalUsd": 29.313766700918528,
+      "unpricedPayoutCount": 0,
+      "days": 25.559560185185184,
+      "capitalUsdSeconds": 5893201411.134003,
+      "averageCapitalUsd": 2668.6042002177205,
+      "roiPct": 1.0984681317119616,
+      "aprPct": 15.686532364796284,
+      "capitalBasisUsd": 2668.6042002177205,
+      "currentStakeUsd": 1400.9410539874364,
+      "roiOnCurrentStakePct": 2.0924339833916674,
+      "pendingUsd": 0.005339884730740785,
+      "latestClaimAt": "2026-11-16T19:37:31.000Z",
+      "aprThroughLastClaimPct": 15.692345012914181,
+      "aprFromFirstAllocationPct": 15.72742581129809
+    },
+    {
+      "tokenId": "20188",
+      "aero": "6473.001475918803541152",
+      "createdAt": "2026-10-29T16:02:27.000Z",
+      "acquiredAt": null,
+      "participationStartedAt": "2026-10-29T16:02:27.000Z",
+      "capitalBasisMethod": "AERO spot at stake creation/deposit",
+      "firstAllocationAt": "2026-10-29T16:07:05.000Z",
+      "isPermanent": true,
+      "stakeEnd": 0,
+      "capitalChanges": 1,
+      "claimCount": 11,
+      "claimedUsd": 51.473925016847666,
+      "pricedSubtotalUsd": 51.473925016847666,
+      "unpricedPayoutCount": 0,
+      "days": 18.158819444444443,
+      "capitalUsdSeconds": 7100321823.035324,
+      "averageCapitalUsd": 4525.605366637299,
+      "roiPct": 1.1373931407345577,
+      "aprPct": 22.86208625170978,
+      "capitalBasisUsd": 4525.605366637299,
+      "currentStakeUsd": 2789.1517128078067,
+      "roiOnCurrentStakePct": 1.8455046665435588,
+      "pendingUsd": 0.010672043135255648,
+      "latestClaimAt": "2026-11-16T19:37:46.000Z",
+      "aprThroughLastClaimPct": 22.873793434174964,
+      "aprFromFirstAllocationPct": 22.866137942200403
+    },
+    {
+      "tokenId": "25558",
+      "aero": "2897.30635412169474259",
+      "createdAt": "2026-11-13T14:04:41.000Z",
+      "acquiredAt": "2026-11-13T20:48:24.000Z",
+      "participationStartedAt": "2026-11-13T20:48:24.000Z",
+      "capitalBasisMethod": "Actual NFT purchase payment including marketplace fee",
+      "firstAllocationAt": "2026-11-13T15:35:25.000Z",
+      "isPermanent": true,
+      "stakeEnd": 0,
+      "capitalChanges": 1,
+      "claimCount": 1,
+      "claimedUsd": 1.6614938288244638,
+      "pricedSubtotalUsd": 1.6614938288244638,
+      "unpricedPayoutCount": 0,
+      "days": 2.9602430555555554,
+      "capitalUsdSeconds": 315858771.23697984,
+      "averageCapitalUsd": 1234.9569770569854,
+      "roiPct": 0.13453860010443072,
+      "aprPct": 16.588701710137542,
+      "capitalBasisUsd": 1234.9569770569854,
+      "currentStakeUsd": 1248.420382753028,
+      "roiOnCurrentStakePct": 0.13308768839231241,
+      "pendingUsd": 0.7038276644585607,
+      "latestClaimAt": "2026-11-15T22:44:46.000Z",
+      "aprThroughLastClaimPct": 23.599744651262796,
+      "aprFromFirstAllocationPct": 16.588701710137542
+    }
+  ],
+  "totalClaimedUsd": 667.0421283551539,
+  "portfolioAprPct": 15.65951389128342,
+  "payoutRows": 186,
+  "pendingUsd": 0.8157552592586004,
+  "warnings": [],
+  "errors": [],
+  "methodology": {
+    "rewardUsd": "Each ClaimFees/ClaimIncentives amount, matched one-to-one to a transfer in the successful receipt; historical USD price at payout block/time. Never add FeeClaimSucceeded or dispatch amounts a second time.",
+    "capital": "AERO at deposit-block spot price in AERO/USDC, multiplied by historical USDC/USD; existing capital at the analysis start is valued at that start. Each current NFT is reconstructed from mint/size events; purchased NFTs use actual acquisition payment including marketplace fee, at acquisition-block USD price, and capital exposure starts at wallet acquisition. Claims before acquisition are excluded.",
+    "apr": "100 * claimed USD * 365 * 86400 / sum(cost-basis principal USD * seconds held in each size interval), ending at the snapshot. Excludes unclaimed income and token capital gains/losses.",
+    "roi": "Claimed USD divided by the time-weighted average historical-cost principal USD. Also report current-value denominator separately.",
+    "prices": "DefiLlama historical token prices, max quote distance 4h, confidence >=0.5; missing tokens priced via onchain concentrated pool slot0 at the payout block and a historically priced quote token. These are valuation estimates, not executable sale proceeds.",
+    "pending": "earnedFees/earnedIncentives at aligned pinned blocks across all current/historical Base, Arc, Arbitrum and Robinhood gauges; all programs 1..incentiveCount.",
+    "gas": "Gross claimed yield: gas costs excluded.",
+    "ownership": "Purchased NFTs: participation starts at confirmed wallet acquisition; actual payment including marketplace fee is valued at the purchase block; previous-owner payouts excluded. Physical size history retained separately.",
+    "metadata": "Symbols/decimals and immutable manager/gauge wiring may be observed at latest when a public RPC has pruned the snapshot state; those observations are preserved separately. Rewards, pending, prices and capital exposure remain fixed to the report cutoff."
+  },
+  "periodStatus": {
+    "latestUtcDay": "2026-11-16",
+    "isLatestDayComplete": false,
+    "latestDayFromUtc": "2026-11-16T00:00:00.000Z",
+    "actualCutoffUtc": "2026-11-16T19:51:09.000Z"
+  },
+  "activityRefresh": {
+    "overlapUtc": "2026-11-13T00:00:00.000Z",
+    "conservativeFromBlocks": {
+      "4663": "112695123",
+      "5042": "30833135",
+      "8453": "53378736",
+      "42161": "523691939"
+    },
+    "invalidatedActivityResponses": 1233,
+    "rebuild": "Full normalized event histories replaced; payouts deduplicated by chainId, transactionHash, logIndex."
+  },
+  "nonRewardAllocationTargets": [
+    {
+      "chainId": 8453,
+      "gauge": "0x2E67Fe7bD6843e2D0095f5d02C60a7cD29a26902",
+      "reason": "Official ProtocolConstants.sol derives DEALLOC_GAUGE from keccak256(DROMOS_DEALLOC_GAUGE). LeafAllocationLibrary treats this sentinel as a return-to-root deallocation, never as a rewards gauge. Actual rewards are collected from all historical real managers.",
+      "source": "https://github.com/dromos-labs/metadex-public/blob/main/V3/src/libraries/ProtocolConstants.sol",
+      "allocationBlocks": [
+        "0x32ddecc",
+        "0x32df0f6",
+        "0x32df110"
+      ],
+      "tokenIds": [
+        "4932",
+        "4978",
+        "5000"
+      ]
+    },
+    {
+      "chainId": 5042,
+      "gauge": "0x2E67Fe7bD6843e2D0095f5d02C60a7cD29a26902",
+      "reason": "Official ProtocolConstants.sol derives DEALLOC_GAUGE from keccak256(DROMOS_DEALLOC_GAUGE). LeafAllocationLibrary treats this sentinel as a return-to-root deallocation, never as a rewards gauge. Actual rewards are collected from all historical real managers.",
+      "source": "https://github.com/dromos-labs/metadex-public/blob/main/V3/src/libraries/ProtocolConstants.sol",
+      "allocationBlocks": [
+        "0x1bdd7ea",
+        "0x1bdd951",
+        "0x1bddb10",
+        "0x1bddbec"
+      ],
+      "tokenIds": [
+        "4961",
+        "5000",
+        "4978",
+        "4932"
+      ]
+    },
+    {
+      "chainId": 42161,
+      "gauge": "0x2E67Fe7bD6843e2D0095f5d02C60a7cD29a26902",
+      "reason": "Official ProtocolConstants.sol derives DEALLOC_GAUGE from keccak256(DROMOS_DEALLOC_GAUGE). LeafAllocationLibrary treats this sentinel as a return-to-root deallocation, never as a rewards gauge. Actual rewards are collected from all historical real managers.",
+      "source": "https://github.com/dromos-labs/metadex-public/blob/main/V3/src/libraries/ProtocolConstants.sol",
+      "allocationBlocks": [
+        "0x1f1bbed1"
+      ],
+      "tokenIds": [
+        "5000"
+      ]
+    },
+    {
+      "chainId": 4663,
+      "gauge": "0x2E67Fe7bD6843e2D0095f5d02C60a7cD29a26902",
+      "reason": "Official ProtocolConstants.sol derives DEALLOC_GAUGE from keccak256(DROMOS_DEALLOC_GAUGE). LeafAllocationLibrary treats this sentinel as a return-to-root deallocation, never as a rewards gauge. Actual rewards are collected from all historical real managers.",
+      "source": "https://github.com/dromos-labs/metadex-public/blob/main/V3/src/libraries/ProtocolConstants.sol",
+      "allocationBlocks": [
+        "0x68d2684"
+      ],
+      "tokenIds": [
+        "4961"
+      ]
+    }
+  ],
+  "coveredChains": [
+    8453,
+    5042,
+    42161,
+    4663
+  ],
+  "acquisitions": [
+    {
+      "tokenId": "25558",
+      "wallet": "0x330d2a845d2df4e329034d72719c7c53f9c1f87a",
+      "tx": "0x44839493839f603bdce49e5678aa611d9b39a2d920d0386c59ee4425b15d4fff",
+      "blockNumber": "57062644",
+      "transactionIndex": "8",
+      "logIndex": 28,
+      "paymentToken": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
+      "rawPayment": "2578602655168308500000",
+      "paymentTransfers": [
+        {
+          "to": "0x0485012B20Fd84102F75379755d4d6cf7642a6c6",
+          "rawAmount": "2552816628616625415000",
+          "logIndex": 26
+        },
+        {
+          "to": "0xaB027d4851daB7eE70b4ca2618647bcf4e61EE09",
+          "rawAmount": "25786026551683085000",
+          "logIndex": 27
+        }
+      ],
+      "refundTransfers": [],
+      "sellerOrEscrow": "0x0485012B20Fd84102F75379755d4d6cf7642a6c6",
+      "timestamp": 1794602904,
+      "acquiredAt": "2026-11-13T20:48:24.000Z",
+      "nftCreatedAt": "2026-11-13T14:04:41.000Z",
+      "acquiredPrincipalRaw": "2897306354121694742590",
+      "paymentAero": "2578.6026551683085",
+      "paymentPrice": {
+        "usd": 0.47892488382487075,
+        "source": "Base pool 0xD0Acf293547457Fb4fE9eE32CA93e89497626816 slot0 at block 57062644; USDC: https://coins.llama.fi/prices/historical/1794602904/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+        "quoteTimestamp": 1794602904,
+        "offsetSeconds": 0,
+        "confidence": null,
+        "quoteUsd": 0.9998743837499999
+      },
+      "costUsd": 1234.9569770569854,
+      "includesMarketplaceFee": true,
+      "verification": "Successful wallet-initiated transaction: exactly one NFT received; all outgoing payment-token transfers including marketplace fee, less refunds; no native or other-token payment."
+    }
+  ],
+  "metadataObservations": [
+    {
+      "chainId": 4663,
+      "address": "0x1fbd69076a3fd4bbc9f3ea28c99406bc3e1824d4",
+      "functionName": "gauge",
+      "result": "0x00000000000000000000000077723be829731f95e5ec31304fad1a238c84b660",
+      "requestedBlock": "116017426",
+      "observedAt": "2026-11-16T20:02:37.846Z",
+      "basis": "Only token display metadata/decimals and immutable manager/gauge wiring; balances, pending, prices and allocation state never fall back to latest."
+    },
+    {
+      "chainId": 4663,
+      "address": "0x77723be829731F95E5ec31304FAd1A238C84B660",
+      "functionName": "pool",
+      "result": "0x0000000000000000000000004a9b7ccba4a3cd9ee604afa95d3dfa77d0d593e5",
+      "requestedBlock": "116017426",
+      "observedAt": "2026-11-16T20:02:39.204Z",
+      "basis": "Only token display metadata/decimals and immutable manager/gauge wiring; balances, pending, prices and allocation state never fall back to latest."
+    },
+    {
+      "chainId": 4663,
+      "address": "0x1fbd69076a3fd4bbc9f3ea28c99406bc3e1824d4",
+      "functionName": "token0",
+      "result": "0x000000000000000000000000117cc2133c37b721f49de2a7a74833232b3b4c0c",
+      "requestedBlock": "116017426",
+      "observedAt": "2026-11-16T20:02:40.507Z",
+      "basis": "Only token display metadata/decimals and immutable manager/gauge wiring; balances, pending, prices and allocation state never fall back to latest."
+    },
+    {
+      "chainId": 4663,
+      "address": "0x1fbd69076a3fd4bbc9f3ea28c99406bc3e1824d4",
+      "functionName": "token1",
+      "result": "0x0000000000000000000000005fc5360d0400a0fd4f2af552add042d716f1d168",
+      "requestedBlock": "116017426",
+      "observedAt": "2026-11-16T20:02:41.830Z",
+      "basis": "Only token display metadata/decimals and immutable manager/gauge wiring; balances, pending, prices and allocation state never fall back to latest."
+    },
+    {
+      "chainId": 4663,
+      "address": "0x117cc2133c37b721f49de2a7a74833232b3b4c0c",
+      "functionName": "symbol",
+      "result": "0x000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000035350590000000000000000000000000000000000000000000000000000000000",
+      "requestedBlock": "116017426",
+      "observedAt": "2026-11-16T20:02:43.099Z",
+      "basis": "Only token display metadata/decimals and immutable manager/gauge wiring; balances, pending, prices and allocation state never fall back to latest."
+    },
+    {
+      "chainId": 4663,
+      "address": "0x117cc2133c37b721f49de2a7a74833232b3b4c0c",
+      "functionName": "decimals",
+      "result": "0x0000000000000000000000000000000000000000000000000000000000000012",
+      "requestedBlock": "116017426",
+      "observedAt": "2026-11-16T20:02:44.539Z",
+      "basis": "Only token display metadata/decimals and immutable manager/gauge wiring; balances, pending, prices and allocation state never fall back to latest."
+    },
+    {
+      "chainId": 4663,
+      "address": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+      "functionName": "symbol",
+      "result": "0x000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000045553444700000000000000000000000000000000000000000000000000000000",
+      "requestedBlock": "116017426",
+      "observedAt": "2026-11-16T20:02:45.821Z",
+      "basis": "Only token display metadata/decimals and immutable manager/gauge wiring; balances, pending, prices and allocation state never fall back to latest."
+    },
+    {
+      "chainId": 4663,
+      "address": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+      "functionName": "decimals",
+      "result": "0x0000000000000000000000000000000000000000000000000000000000000006",
+      "requestedBlock": "116017426",
+      "observedAt": "2026-11-16T20:02:46.971Z",
+      "basis": "Only token display metadata/decimals and immutable manager/gauge wiring; balances, pending, prices and allocation state never fall back to latest."
+    },
+    {
+      "chainId": 4663,
+      "address": "0x1fbd69076a3fd4bbc9f3ea28c99406bc3e1824d4",
+      "functionName": "gauge",
+      "result": "0x00000000000000000000000077723be829731f95e5ec31304fad1a238c84b660",
+      "requestedBlock": "116017426",
+      "observedAt": "2026-11-16T20:03:35.858Z",
+      "basis": "Only token display metadata/decimals and immutable manager/gauge wiring; balances, pending, prices and allocation state never fall back to latest."
+    },
+    {
+      "chainId": 4663,
+      "address": "0x77723be829731F95E5ec31304FAd1A238C84B660",
+      "functionName": "pool",
+      "result": "0x0000000000000000000000004a9b7ccba4a3cd9ee604afa95d3dfa77d0d593e5",
+      "requestedBlock": "116017426",
+      "observedAt": "2026-11-16T20:03:36.206Z",
+      "basis": "Only token display metadata/decimals and immutable manager/gauge wiring; balances, pending, prices and allocation state never fall back to latest."
+    },
+    {
+      "chainId": 4663,
+      "address": "0x1fbd69076a3fd4bbc9f3ea28c99406bc3e1824d4",
+      "functionName": "token0",
+      "result": "0x000000000000000000000000117cc2133c37b721f49de2a7a74833232b3b4c0c",
+      "requestedBlock": "116017426",
+      "observedAt": "2026-11-16T20:03:36.554Z",
+      "basis": "Only token display metadata/decimals and immutable manager/gauge wiring; balances, pending, prices and allocation state never fall back to latest."
+    },
+    {
+      "chainId": 4663,
+      "address": "0x1fbd69076a3fd4bbc9f3ea28c99406bc3e1824d4",
+      "functionName": "token1",
+      "result": "0x0000000000000000000000005fc5360d0400a0fd4f2af552add042d716f1d168",
+      "requestedBlock": "116017426",
+      "observedAt": "2026-11-16T20:03:36.898Z",
+      "basis": "Only token display metadata/decimals and immutable manager/gauge wiring; balances, pending, prices and allocation state never fall back to latest."
+    },
+    {
+      "chainId": 4663,
+      "address": "0x117cc2133c37b721f49de2a7a74833232b3b4c0c",
+      "functionName": "symbol",
+      "result": "0x000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000035350590000000000000000000000000000000000000000000000000000000000",
+      "requestedBlock": "116017426",
+      "observedAt": "2026-11-16T20:03:37.242Z",
+      "basis": "Only token display metadata/decimals and immutable manager/gauge wiring; balances, pending, prices and allocation state never fall back to latest."
+    },
+    {
+      "chainId": 4663,
+      "address": "0x117cc2133c37b721f49de2a7a74833232b3b4c0c",
+      "functionName": "decimals",
+      "result": "0x0000000000000000000000000000000000000000000000000000000000000012",
+      "requestedBlock": "116017426",
+      "observedAt": "2026-11-16T20:03:37.593Z",
+      "basis": "Only token display metadata/decimals and immutable manager/gauge wiring; balances, pending, prices and allocation state never fall back to latest."
+    },
+    {
+      "chainId": 4663,
+      "address": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+      "functionName": "symbol",
+      "result": "0x000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000045553444700000000000000000000000000000000000000000000000000000000",
+      "requestedBlock": "116017426",
+      "observedAt": "2026-11-16T20:03:37.948Z",
+      "basis": "Only token display metadata/decimals and immutable manager/gauge wiring; balances, pending, prices and allocation state never fall back to latest."
+    },
+    {
+      "chainId": 4663,
+      "address": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+      "functionName": "decimals",
+      "result": "0x0000000000000000000000000000000000000000000000000000000000000006",
+      "requestedBlock": "116017426",
+      "observedAt": "2026-11-16T20:03:38.290Z",
+      "basis": "Only token display metadata/decimals and immutable manager/gauge wiring; balances, pending, prices and allocation state never fall back to latest."
+    }
+  ]
+}

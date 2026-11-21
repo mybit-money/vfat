@@ -1,0 +1,36 @@
+{
+  "previousPayoutsPreserved": 66,
+  "newPayoutRows": 79,
+  "nativeEthPayouts": 4,
+  "nativeValuationUsd": 2.519850821753091,
+  "totalAero": 76485.23710970895,
+  "claimedTransactions": 64,
+  "weeks": [
+    {
+      "from": "2026-10-16T18:52:04.000Z",
+      "to": "2026-10-23T18:52:04.000Z",
+      "claimedUsd": 0,
+      "aprPct": 0
+    },
+    {
+      "from": "2026-10-23T18:52:04.000Z",
+      "to": "2026-10-30T18:52:04.000Z",
+      "claimedUsd": 216.45684748129176,
+      "aprPct": 19.396474742163335
+    },
+    {
+      "from": "2026-10-30T18:52:04.000Z",
+      "to": "2026-11-06T18:52:04.000Z",
+      "claimedUsd": 127.68377526508107,
+      "aprPct": 10.739721612663914
+    },
+    {
+      "from": "2026-11-06T18:52:04.000Z",
+      "to": "2026-11-13T18:52:04.000Z",
+      "claimedUsd": 208.80842835018046,
+      "aprPct": 17.56326820853415
+    }
+  ],
+  "totalEarnedUsd": 585.7180898531614,
+  "totalEarnedAprPct": 15.689645428430023
+}

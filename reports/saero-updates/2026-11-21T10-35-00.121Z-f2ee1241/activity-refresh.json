@@ -1,0 +1,1524 @@
+{
+  "overlapUtc": "2026-11-16T00:00:00.000Z",
+  "policy": "Re-read from no later than last report UTC midnight; rebuild normalized histories and deduplicate by chain/transactionHash/logIndex.",
+  "conservativeFromBlocks": {
+    "4663": "115111156",
+    "5042": "31346872",
+    "8453": "57984121",
+    "42161": "524585554"
+  },
+  "invalidated": [
+    {
+      "file": "023425b4395b128c2a598080e05e3675c8bf6bd56c4fcfa977cce115ae31d621.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "02519181c3c9950957f394dc3f80688cdc0dd022d108de26fa6e91e7c2e6433f.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "02da91e61a7b167c72c3001eb89851c0f974822688319ef878412c3ddf43505f.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "031e715b1f55528bce84ca7258afd0df64bb84d1932bee2a35329c4d835b94a0.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "03814fc3aa8e277127b76c6e01ffc50f7568ee80216752d014d26182e71e63a0.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "044627ec4e5a6389074d47d260d0fab6c5c073cdb5a400e5ebe9f4965250a490.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "095a0723ebdc48ae180b56135b71e496a5625488b03f819d27418c341edab234.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "0b39e2ac98939f0f5b7571a00f0ea60d91c634bb1ff34780bdf77ac768e79a6a.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "0d521436ef0f235f3cab139d945f8449363a91f08dc255bd4a030b02350a6d05.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "0e8542118262904ba14ab25602df73ce372a3a8d0ff2bde936e71468d8d0c55f.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "11d6df009134825a8191a3f68db0523413a10cbba7db59abfb94f8ba36bf1ef0.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "1379fac84b8463d17c627230555d7bf592a6347e895b5a4dafca83ea071a8efe.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "13fb096e067d4c1c8da2f0d9792816d64f078412bd7540095e8c575f7f1a9634.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "188a8339e0c462299fb04afd5d8f274b4cb334cb5181e5ace4051a8d374ee8cf.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "1f7b7b281af3c76be155262e2dca3a701bae658cd05dda70a9fee9c1e789d139.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "2770aee8b1bb6982c4bee00c3a396cb1b5c88bb5e9b041dd59700a77ac5e42a7.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "2a5deaca83dcedfc24c32c38d0b1258851dc245ec1b158620b9c3805f0a57cb6.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "2e82f5b471337bcb8fc6fb8024665602fe6a3effced6b5e51d15e04278c36812.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "2ec10d7085bedd107d26e056193680cddf8495acd8b76ddf9cd30dc4f38e43f9.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "2fac3302240c296497a39f3e84a55bbbf535b8f3b0479d15e624b12bb1fbe380.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "30406b2dfda21e492f0e7da38ae78f3f5004c19b6d4280c97ddc4e9058b7eb08.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "31d1f62271cafb6951c34efb8e1e268b849dfc98b508d3c0a5abeef3fb3f49a1.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "32da71f8305bba103e6fbd8a6dc464db81e920d29dd61116a751d220ce315384.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "35f93821a879c2df09824aaba69e54deebbe12bb94b7b7a962a436aa6a8a1db5.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "3a169379850a3ee1043dde4d72f01b76eaaebebc27fbfadaa3d58a59a35d268a.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "3a7132663b07739850799d602d52509d5848a77dd16976487a16bef6f365a365.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "3b606351f5e25c2fd58e4f72dbf2d19fd83724ba5356467af04108b47c493c08.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "3b6e88d01691064a797b8ce5aad2629705bcc90438fd60a3d69c2901f048d61a.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "3f029ec9ed34b60eab6ab0764edf79e42bbee47d2cf34a9103a4f0f8d5085c9a.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "40e16a720f389535bc917fee7561cbbbf071b341d45e6377be9790380011e800.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "4185c520eed9523d6ae7693beb5dd7500ab699f30d44a1b9f6ecab5cda047237.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "42a58c090b3ef9da9b453447b4010d55b250427547ebaebbc337b565119440c2.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "42da580a506e33432c33c8ae8ae8a6925fddcabe5d0d84a7f467e25e5d829c5f.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "449554259fc2d8a3575ba82ce7592b468405840e5cea83ca26bd6e1dc0697155.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "456e748b153b9f9c1d7a76eebc1d549f671bc9e001dcfda1433b2281807650b3.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "4a24583d6076bffe5d63a5e8f1aaa177cd9c80c3f7f81693e133d3f40b063538.json",
+      "chainId": 8453,
+      "method": "eth_getTransactionReceipt"
+    },
+    {
+      "file": "4a95dcbf02a89941dedaee201cec16ea4393204f606a0c0400c20f7a84840d98.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "4bfb6c8b9f590ead211f06a367a738251c02110e8590d775a8b727f437947ad9.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "53498ab0290c25a260b34409e421a1d631408d35c19ccdfe6df7683524226b92.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "57606766a78c7034e1fdbedef9b453ee7c957f05c0def1ef23aac3c1de252d05.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "58f2605b1349b04338d1b7b4c079c33535bee22a19344c1d93b88a3e9c4b10da.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "59de7ad467bfbc9084b45f7b53ee036b7f40a1441de6cc611becf398cb5362a1.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "5baed0f87ed35460924bd0948d1e3b34cf13a4072b1ba1a1895896b1cbe60e26.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "610b4bcb4e3c441eee9c0c33b1894118ff32d21e215be896fc798051c1ce2aa5.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "618238f70739e5de8cb4ecbade03b6bb80a4990a57896a66cc14552a817d17b0.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "61ab4e6763123ecf522e26905e2aceb63e419492200337fc8326719d264265dc.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "654efb5f936cf09459d9d7d347b8ac2749d29b9bef895df39f3b474ef9f94908.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "6adc63d0a28409b125993a9476d9bb1439fffcd762baff8f5dfb76123b6abbb2.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "6d2c71b39bd9d5a9b99310560cad68f6312eea4a80b7c3eeeaa45546c6afca98.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "6e8ba501588103d18b894819feeff3c176635d3c68d2433a0e5a5c3358009164.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "6f0b1e58c8b90f629c672f7c33c746f81578a4f877a4688d181136d2e77877ff.json",
+      "chainId": 8453,
+      "method": "eth_getTransactionReceipt"
+    },
+    {
+      "file": "713d234fd34b58ce51f257c2248a5ce424eed643552638dc88a3fac24a55fdb2.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "744262142aec0ddc07806208536e19871047c6428d2e55cb6bfd5abf548a64b0.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "7547e743678bad3dccb1b75e85a2ab3e7e4606e7df5420ba30a38a4b5ddf4194.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "7602a95be96728d63e12f099e2104d7b873d33ca094916e57e694087cea67ca4.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "77c7427032fc273582db193e1febc68fe806bde4eff69dfe570c91824daaad06.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "79ec141c2d02bd70009fc1555d8a558d83f3df8c1c5b2f6a320fe58a8605e620.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "7bbf6a82ee669ca1cdc0956927fd2587612d1b3402cfc4e11e8e79a1c4f57fcc.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "7c65a5886c35a9cbcc2e6e0f85eaf5c6a5fdae4efd1040ff37f912cae339691d.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "80753192b806305f2a17b20b8cf34caf18b84e7e18cd0bea37bdbb7fe16cf4b3.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "80b6579fd86a757d8f97b01d349aa0718be8e9867d6f00710e94b97d2a33d91d.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "81798c3d8df3e43cff83617c66cd0c39c934dd212c75ab817c7bbd4affd1058f.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "83a531c4cff780c0a2551f7e72e488195a23dc2cfce8f9c5bab5c2d773e67a9b.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "84afe65773917080bd6ec673f4124df152ebddd68be6e5cc997a4614d238c659.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "877f0c14d00508ab9e9e9962bbf2ed830127f0e0873d1b6beceda7c8a79735aa.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "8e18c13fd14e8df1035a92ae8ec5b9bfef0a084829688fe7d51c2aa7ae6cddaf.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "9623595f47206e71b7de6ae75224ed0232f576378a4f3b18f1e8d47d24c60142.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "96cb47ae03f60b966cb5618bb14e2ad71a57320bca6383f803f6e465dd6f8f2a.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "9a7a5c843ca19a47a9d2eccb48762fbbfdf907dd379102dd5edd2ef5ba459439.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "9d0243621487abb1cdbdd679dcb0dfff3bb20bf2733dd5892a5daff9af9dd916.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "9dfc8373ead7947a6b9ea393d9522e93f0c952861bdd0ae10f717bf8bac2d25e.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "a2feee4c9ddf11d42b66a27d8421b34baa530f2de735c6fa1f6de2a760eb20af.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "a531155d445248dc07eba5cdd8b53f97e3822d88e1cc7288102c98e0068ae0b6.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "a6a877cb51cdbf96e68bdf36a379e727ee71a06907e7e55bcfd45d34049e5f26.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "abb3cb95d039ec8378eb20deb4e8bf986ba8aba5632a3407f952386391ebbd5b.json",
+      "chainId": 8453,
+      "method": "eth_getTransactionReceipt"
+    },
+    {
+      "file": "ac4bbcf3c618f8e4306ee7440b85cb5dbacf7cac708968af0f1e49d9b83f023e.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "addacb65a2acbed2f379a12983921b095335f4c8cbd91098c0ac636f52db2a35.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "afaab44bd8a408c104b1ad61c21c6ed8487dd17134228949253a6a50ae080687.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-016009f4271a37773bdb1d7b4685ee6e57658c9322cc5c784a539e4a29ce163c.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-0345195c224bd5c919612eef0c78d6cf5b252f46832dd08df53740c58620e3c6.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-042563cc79080bf952c8f2391a066582963608b40495149719d21625d0e1043d.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-0434803ab5754b2f0168664785a200e1e18a181b823107a52b45eb3ad12a19e3.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-0471591420adccaf7a1e867c54c572321badea81aa088fda3da78ab14ac04718.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-04a18ec9d8eafc3a802117283714db5409e404cb539a196a12b971b251498f0e.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-06928329294049edb76e089756c35442de60f5176bfa25b6a4205824b42a456e.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-09516b976bc348ab648eaba7cbb484f10b8f1a324ee9411360958ac199afb831.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-0b3d820bf76fe4047febf12391fc5f2348210bd13b222543ca5a9a68a9d17555.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-0b8ccea14e0f1c16dc78b296100fe90f76e01a4aecf37996eb46ba060172aebc.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-0d8ef7f13530afbcd309ce5492f070b6736a71d6db3448ba5632bba632eafedf.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-0ed3fe861fb464df8d72391f8904f4e5116d5228b7716a219ac015655f36713f.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-12976b3b1d38aa01913b866ad9443d99b8d875d255412ead0c67b6752d59d043.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-13a43e076959263b9dcba4d8d09e869c4eebe4ed41d62efd5f9c8955926a3114.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-163cfa2f0feaff6d99908a12a02ca0841ebbadecb18ae8f5fd30c239539acff9.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-170596ac5e0707a845165ee7304fb72259a6f727e0a9623f26e130084f6edae5.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-1806d9c8163bcb91c74b396644be4cb189d33a40e86b7e7766d0cbea339a9e2f.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-1aedae2d485f18eb31c368c075f52dad79393f809b6fcd0fdd3250097baf1df5.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-1af23fdbf4b6308b3ee694a3596a15888a2aeae8863a90b9468497c6502c69e1.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-1c099d187f6f6d84732bba80702cd1c3880f9c55489038c83cb42d424e0c2b8b.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-1e7da1d949877217e2cf4ec62a6b12b8623c7a65d6bc14ab729319145e0453e7.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-265792b7019ef0cc0f275242795afbb5b1d251d6493be1d38d0536a5e80d1689.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-283eab70dd67809195debbbbc4183c1a392b3e116038e864ef82939ae55193ab.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-2a420781479a46b597ec313b62cec820f74355457e57153d49582c535557682b.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-2e50d01e807075aeae2b4e6ffd78656699dbba8a576597f8559a05ff7ff0993e.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-3121be1dd598de2192fdf9f31fbd9187fad0caba227746c1ad833e1859903017.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-314cf844626e7785456ebbc888c2016d51c1a214d90f94d316111760b75bd399.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-3236617de284f039b933c32b385b899b7e8c15c1136c411ead26b5c462f3a7db.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-32eea934806d40b716a7a08d2d9bdb4f51e742c68b5a35d61ae7ce1563f1efc4.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-336f703f1e4a27a3d493525e2bb9e77c5f210234c45d00227613b7b6720fe80e.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-34b4ee273e7ef42f73e8f7c7339f6b1a95077125e393db2e02973c50252b2a33.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-36aaf3d0115caf98a34562a72af012030a638e5c31982716328c1ab11b57d795.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-3fc4bd9f6a95a9a0ccae58c6b7a0ae5a56a974253003930b68d7b20428516c25.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-3fd251084e6ed92b2f7e466077132ecb866303b4ce925870d7e7b2d25e454d58.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-40f194e00cd237e0d1d5eb64cdedbfe7536f896fcd70c545c82cd483a55ece1e.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-41688e91af491187b4d45556460ed37daa3cd731845418bb8266f1ec50f0af64.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-434a1ffa54f8c66a491b0f1670387dd4b3ce7cfe5d0a7b4894e37ed37d9bf80a.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-4369a437e9851aa768749ec35cb6a1ea182ef97265dcf8f29fe4ca4390982542.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-459b7f0b4ef6cceaa0d7d3ec2ccd7d64ceec123e20fc55946e25a40c3e33d083.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-4695980fc83783fafc87d184f0160a07f6f6d72f73e8e47715502cdd44489648.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-486b2a5207b534cbadae9e3cfab1750c221fb41782e62bdf5b95bed39e510b4e.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-498dfd0c3a4d5f327f6ead3145a7065b2ea53d3b1e54c097972d36d1e3daac12.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-4b1c29ceacd5e66299e145aff3e07c36546e2fd0ff774ebc69ebb6389f47f9e4.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-4c63b70763eed34a90ccdc118df411471b82ea6466f0bcc7cb02149df6127c54.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-4dd3a4826cbb511f5c2bd03168a8576da3529528daf7d92d18bece95e599d69d.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-4f7f4c43f29adca32e474fcd8eaf9a68d87fbbec4811bc83a050f8cbdab719d4.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-50a92523474805894cb511d6a4a66296897472b30f65bd3e29f26df64390855e.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-51e7b6d7f35f848bd100ddd443a69b875d31b1f143a5be8f9d120c494249760c.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-5275286dbfeef629b4894c8a022bcfd15320f88504a969b291a9d05719f8a281.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-554b28f24dba418243c9b2eb7bf2bd5be7562a03aeca216330dad5741fa7dad9.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-567f9acac18bcf542a7fcaf6893a280b88d6e09b8ac35ffda1cf93ad2bb8c9fa.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-5872cbcec574ca35e58551b54bec8cc561dfe1006f1406a3cf4edd1de9900d1d.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-5b9923be09a45e7a7290abefa633c7d45d6ac3b2848d7bb030f07c1f814ad1c4.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-5d18c2effb34b9c7fb41274422569b0f14f8e51d1a6275d70a3fcf6cd509f75e.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-5d556cf038af55f3df03dbd6a2fc0d303ad757fa31beafb41dd2e0a1be85643b.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-5e5814b7b56c86598e7cd2d86c07e786beb7d3452e41639a41943c49d4f7f192.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-5ff56afd747d2a469d59fdf953b1b8645506fd906d3191e75182e0ca5a317fd1.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-60c3e03c99fc77b6790df87b42c11aaed0d3cc00fcca23af766d3f271976de93.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-6376c3c9ded1d28c228254ac85188c3478fb40cf322d57e500a5a6d5e977576f.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-66dd85a9ffc2292773dfc7426c911bd0ccc660bf94fac14f27162bea0040f00d.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-6b07fbe93a5a148327b3fc1130cdd223056bbc696ad1e35b3fc57309072c619e.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-6b71a7914d96960087fbbe5b9b62687999c799e3df3ff0d8c81681165e361a97.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-6db823f3ab90fc5bc7c7825505959336d70e2ba5feef43695b831c83bb389a96.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-75892f3fd25b72b5438b738adb8f04b00f7ab46ade473ff6b51fcb3c9b3551af.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-75a987bd0d1e5a08ac37f979fc6e3ea4d574861ccce274f1d49ca8c229794e5e.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-76a41f923f04b0df4dc6c9a8f76783d13337f56f88364bbc4db9d3cb81ae2a6a.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-7a29defa2783daf472a0b7b359c1f3961fba16ec8c3aeab39a383258e9bd73cc.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-7a47e0590df3e9d3e9c4fabaec6f4bf7574f763362d6d15d1ccc77013ef4ff2b.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-7c9e369db8ef903d9f2c2bd1c3abf965e0bc464f05a2ba1b5370900f4a0a7449.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-804f35969748f1bc5b11cec3edc3b6706ecff6ff51a11f6e901e77ef07b28f63.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-81bf9682aba3e9c390b7375f60aeb602c5626355575aee2c210e82b6a47e625b.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-82a3aaf8018da8837b1cc0acd1448949f58f47cb1089e3216a395ca4d765e711.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-8401c4341c55569e518b8427711a8b56e5bb61253fd4b5ea1a420e1c4038ac3b.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-84e228f395dc94bf9c37fa59418b8b6179a863c4d1ff3c44b176519063729d0b.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-8820fdd2e34d7f9e3af7838f036fa1338d605fd2a7afcfeb5128d9d0affdaa30.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-88a044aad5ac2e94532b6cdc733be7265d5025ec8753e337b8f8180779dea930.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-8c6558a72e0748c3ef4d6db8d09584982a78dcb558040991388eedf17360c274.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-8cb2f7d5fba2571e222e7442137f9942f5d5f8543030175fb7d045c6f95f2a9b.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-8d7c69f859bb0f5df2fea6bb889d0c51d96595fc2af30318efe36a2cc86ced8d.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-8d80eca0a41f376ec6b514151e88f5aa2eb8118034e3852929c78eaf65c242e2.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-8e54d7984c42819a98767005b46d8d6d741bd6929a18b65c03dd119525bd6c08.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-8fb4b344acc2a5f72ed781ba4f45d24be1cfcf8a9964bf9d098301190980ac94.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-8fcb48a82a6e87d6f1de2037d22714039feb003f700182bb990a626844227dd3.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-900b118483574afaef5a75ddf111794fc8a1a081aa4b69d9020250bb882ad3d3.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-913760f8d91cacb27ffd27521bd44b631388ad21d96be12908486396bc8474c7.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-9278f159c1530aa6ff2096e13a55380b7d12d5211015214e9e7923b37a5829d3.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-92a19e486c251e6a11a78c78ef11005e7e770ac914bf4a576ca4b6672216c107.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-92ff2889b67b50927ef5bca454143c4b90c53442604c92edf2875c64041d8beb.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-932bb65607a3713cb10f3564c6f465cbdeda41b1351284fd52ed8320c7ee8a69.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-9348fad7f397e99d537e9556ce46b1cc52ff43f637b73494aa5263c49b1acfd2.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-947c968f19833b7a1ed46ea6a6b614fcebf542497d94ae873ec8fec702c487bf.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-94cca1bd5af2c08153873130e960b0330a86da85cd6a4fa965410005ac102e23.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-9aab84b5be580160ea4962e650eba6369a6da52862b7ed89b825061fdde1200f.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-9bea2118ceeb608f515e6f310c9e4d2babf26ed1920592a32e14390b3be806dd.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-9fe6d7d6f1934a3d86ae0f4c6f52752e39e82364c2a2a886410727ce7b2d4e39.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-a2afadf17312492eb95fbd67b9027154702263c9609092b75d424571916dcb82.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-a57bae2e639ebfc2d7b81c5d0927bb818ae5f45282273a17032b1e33c75d190e.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-a68dc06673bb44dc2494c0420ea47f57ff2f434d8ba9bfeb6c10ae43c9c27172.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-a8cdea4347bd244102acbad9c30e1a36214ca8adb4a014a2e4cbfcdb7cb4d663.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-aa6d80d6943e7e4b92119aad9e2af5f2ecfb3ba0a6facaea2b7553fc0bc91848.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-acdf9c11cb8604c6014811fc5784814ed61f20513b13ea1b6cad3ecce7d06a63.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-add40012e9d1aaa4364b2f828253c970fd8a764935920a7592a38b93f321b7d5.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-af6619523c8908aee76cdc77a447103401989a9122682de3bc486ea024721144.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-b121d391b63165d901e047f6da1c46255224af3a2863f6017d3ffc07c5c38d45.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-b1d5e76365de8adb33f8b76ab07ff2af307766ec2941b76bbbff91da70e10844.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-b290e5f0a23ea088f0ff9544e6d64c41b89c4649310282350dd5baecf67076a8.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-b30a67b94471feea98cc8491a374d9254c671040dbc2eec94ef6096d0bb8bd9c.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-b33caa91aeb44b9d2e8978b6d43f23196edb926e98bdb8114efb68e2c3bb5be3.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-b6c135312f9e07db95f01000022c1607a4f3f9d38151361f1395f11772a66388.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-b85d523299639958889308068457a1465a92276df2eb9f7d5ff588eab1e26738.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-bab3473ca40eda3f568d3f1f8b137d1967df26affe7b32057af722e2b78512cd.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-bcb41857864956945f76f81f8f28fc73378355ce70db182a047735f54011f0c1.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-bdeeaa3e4e9813f36712a0e5e99b6699fcf8e11f5116b445908f8fb13f088ec2.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-c121fd47bea1024ea76a32770b9b5b4c34567ba2e1ca58ec77f6441e657b02c6.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-c3ed3a114f11d6ef0d853376a49d0a4c48f3a39692c1ffdd6d2bc93605a7f6aa.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-c99f3aad2cad7a0fb50dbf21e8e2cd9eaa6e6acb71bfc580a72c8e3082445297.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-c9d5e69b9f41e04b4c5b54c15ff36e930246c9ab89b9714f97282a236c4c4a78.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-cda5da6d2fc01ece16e5835be1c4c3ff78bf22579143d62386c781e968009430.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-cf51038208dfe04889dd0c6a52a40206f9532bbabda7cd0f7ab1130e4a4a0ae0.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-cf6f411ae6b28d9f882abd712f58b91e8ed8eea953984b583a0ec2ba0dbedfc5.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-d11125f5b11d8d5407a7fcc2203fddc902acb2e574a3fa776e0afb87e200ea7d.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-d23a0e2b3e02fde19eb8fb52ef23199b8e5561283b70b74ce6ad328308125565.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-d2d1b6d705b172ed4304830b72264274e1537a91d4afe39404211e741c99c03b.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-d744e2f02de2e7ddc9790b48c8bf8ca247a8f9fa6e1c85a389b9eb91ffb764c0.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-d7496fca0cfbeceff9a75fe7c365dc9878228643432450d4208256931e38262e.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-d948f768a9158b7969d18f86c43e0cc3fc2b1553b06420deca008291b6d20e66.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-dce588442f8cd929499097abad77957247366a56b2400de118acb3f81cdb0123.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-dd297be41a2ab115e28c8e6dae3b5b3cb887fd35c6f5fafb1b605b118c035edd.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-dd2ca5556b0ffcec08650b29734767b088c3106814dbac2066b0d8c75659426e.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-ddda0aa00d32ab44a9bd8e74d4e9c08db4cd274290c0f55434ecea67a13b0e57.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-dfb5b51264859e2fd2f2c0fdd964ff2632dfe21b23665b3a48ba5d361e29e91b.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-e045e780f1fa5c6e508fd6784e3fb6dcd987b6fce4cad47d820112efe980d0e7.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-e2e41e4b038df2c5a3dbb3275544d3c6f848b290c7ffe6488ed028c7a7b9769a.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-e64d42bc3523dd0f7a6c7e5e7dd973c4011f131136dba9bebec7b402efa1e69f.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-e6a9d11bd81a62def68fdef67aeb6169100c36a5da889a3714e7b5d089656e2e.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-e6ee4adf13d5608f8861ca7b26353cefe5f9e6fc625f140b29b4355edbe206ef.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-e9fee19e8e0c0a74d33eb6ffde29ed66faa196469debc3491b623445484c2012.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-ea802bd4d6b57de5a988b55cb030c427fe269a08d98d092b88bec332a2e62093.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-eb361694033594dc04d4ca3b4f2ee085cfded83747de8a532e010e8a40ada199.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-eb6bcbb63b02fb923ff7aebdba3f72dd43a78199ce5451a025f9410be997476a.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-eca73f89fe4e24b4cfea629356e1a31bc8350b5e284edc5fb3d0452d4c10c1af.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-ee7d0e0229c098f423e92e41e885be0b34ac35c491f078c114eba5b2bf56ca2f.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-efc80bded65a799be03198f55ef8fd3a0d0c3b09176f6328461f6372306c5515.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-f103eba551e56eb9016c33cbe069beaab9c2e6fb04e7095b463df0290094c27e.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-f3a914dca563e65fc740138a149ca5fdfab543bcf209e107cdba10e94696e013.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-f79b7ad70822a9252cd1fb797120ec338b388a980759e8d061d3eb49bc2752d8.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-fb50297a5d03f05333f6f2bb9eeec8552d897251ac6955ee8fcd970cfe8c3e06.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-fd4605b898f958d973d5d3bbc725df997148478e1dfa2166469c29c41496abeb.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-ffd597e4b8e29d332d3ed6fa672ddab0be39b3ab9f00e1b0a0eee404645e71ed.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "arc-ffdb450ceed8542d093d2ba02545279a8e0aac29fa5bd64f23b7469236c62e22.json",
+      "chainId": 5042,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "b2523d1c6466aedacd462c05feac36af3b1ed146e35ab14898f95eabcce7cfca.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "b71f4b854c3366f9796e818841c282a0b435e2a3b7286d469caa31f009892652.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "b967edb37cfd924b032b4e9729f578415e19fd0d050f8ed91a6107005a25ba33.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "ba3fb3b297c34414406ebffdec3a780851097331d072449d6b2dae63029fbcc9.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "ba86ff0b0c6a99727b740e0b048743c198942c3ed05328a827d4dbac5086cf0a.json",
+      "chainId": 8453,
+      "method": "eth_getTransactionReceipt"
+    },
+    {
+      "file": "babf6046d43705fdcee95c8faca06a0dd7feb4bb718ad96b5074d1a308d7d566.json",
+      "chainId": 8453,
+      "method": "eth_getTransactionReceipt"
+    },
+    {
+      "file": "bb52a9ca16066098dafbc91c94fc2657c331f76b3eb0bcaf7ed9dae6a6f7c3b1.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "bb57d177a33957ddcd5e0b8b75fcf48cc6ffc66207b6fa3b454ad6d414142ca2.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "bd2e9d4b6d69c3f02a52f79cb37847a1dddfcdf4018ea1d0ebb1b255dbf6348b.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "be23fd211264ec17e70f3be16b11bff50787a1c69b657e107b2932ac6c63baba.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "bece1a37439c60294401c00d7a791d15cb9347445ed1e6a2b4d4fa1d07682f59.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "bf63438b79b3df20e9e476e901929b474bc2b1fd71651bd1ea8b05ccb5ae8a36.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "c386b4e35002fe6ec9a328f114b201cdbfd3a21d1dfa4361012ddd08fb00d357.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "c5ca9ed4f822433c39d9131775975e006930a5d4fc31bb0fab73c851f46f3b7f.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "c5f719d6508403cbd8f95b2b85c5cad5443691bcac82a05d5fbb9907e1aed841.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "c600563d15279139b92423d8c05bca6760c801dba791f086d3d493d2318aa5ef.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "c73176f0c57d581ab622bd9f5f691ac63267af4cde73c0e4f63e8c1e4ce9b365.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "c9b6a3959a8dff8281c8aca4953fb76f3562bf4f428d79dab3aec0d9def071ed.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "ca2b83945888720eea717f9d4b1edf63100d6694733580de895708b0c050287d.json",
+      "chainId": 8453,
+      "method": "eth_getTransactionReceipt"
+    },
+    {
+      "file": "cf5b6597e3ca8fa78ae51e83048e1b509da30d50003b3113b68caf7b05edda94.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "chain-42161-47305b1453df5fc380e8e594a347c94e8ad48fb63f523ca2989af6dd5ff845a3.json",
+      "chainId": 42161,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "chain-42161-603329451f4fb87c3ad51b042084b160692af65c175c6a5a4a6df08a91286b1f.json",
+      "chainId": 42161,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "chain-42161-6d25bf09fe45018e92ec373052f3298a599f90e780320afb9555020fe07074fa.json",
+      "chainId": 42161,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "chain-42161-bf0362d299e6be2d838095fc5e822eb298aabdd49446ff3137cb9c84d3e75b8b.json",
+      "chainId": 42161,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "chain-42161-d70ac83a7e8bff68341b4ad993d0a37ff7872cc7c9d66a3250b18c18f8c1cfca.json",
+      "chainId": 42161,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "chain-42161-da43239d3d24b7591e358f8432467d9f9765ab7f185aaa8f10c81fc3b59f9045.json",
+      "chainId": 42161,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "chain-4663-010665acb6a5c7b02720b888b3c82d9c0287c7ab1ac42900465cdb1b9ebf3341.json",
+      "chainId": 4663,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "chain-4663-02dc06de88a6c330c25c1d0c40729d897d6821a23817b2a69c150ce598752a16.json",
+      "chainId": 4663,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "chain-4663-0a97c650fd5621baed04d1508bb64b8dbbdaed1487948a21a7d9ccb0c6f1289e.json",
+      "chainId": 4663,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "chain-4663-0d9681411cb674e1d8f0a86881e84aacce8b55249a3178dfdf9b28e34970bad4.json",
+      "chainId": 4663,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "chain-4663-1729023cf41de015ac27ba54d6650b5a39737ee9bb3e6e38b86f72adac15e25e.json",
+      "chainId": 4663,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "chain-4663-2c3769ac5bee50da49a04577f8e24413d165150fa4bfc17c95fa5da2debdeee1.json",
+      "chainId": 4663,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "chain-4663-57b10b019a8f05672af98dad5faea87ac4246c439775a420d70017c12f94e733.json",
+      "chainId": 4663,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "chain-4663-58172fdb0bf67da6e335981a7eddc7f8fac70e0576928b1521c5f3dbd1c94f82.json",
+      "chainId": 4663,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "chain-4663-7103ef8d8d831ed0c0ab7012f49542953abaac9b89519148b576057d59e2a748.json",
+      "chainId": 4663,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "chain-4663-745e9f24b31345e58686cccb07324e76e7bf1e99c50785db825d7008f97fbff0.json",
+      "chainId": 4663,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "chain-4663-b93fe953d3562d6e11943c1940ded850d9942e9d167da5813200bc00a8634e51.json",
+      "chainId": 4663,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "chain-4663-bfbb1080dac846faa136fe72f11a42bacf2e2c59aa8672b20864584c75707fd0.json",
+      "chainId": 4663,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "chain-4663-d210c55a515623dc6191f67be29d4bf269375d41505752511d6661a7cd5b0ad6.json",
+      "chainId": 4663,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "chain-4663-d776c4087a2da17f3b28271c4834aa85eb621453d02ab935c6053a8208291b0c.json",
+      "chainId": 4663,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "chain-4663-d7dc0bee5d7ce382d2d52d262a492de9e3269a63f7ca02fdb880793623ef2ab3.json",
+      "chainId": 4663,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "chain-4663-dc59cc165a3e2e9598bb0649b9e03fe0922fcc874ca480434d83de056a15e7c3.json",
+      "chainId": 4663,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "chain-4663-e4a0bc80302cd0863658ca74e4b4fba0ea6aae80f6c97c9e0557d919c2eb8cea.json",
+      "chainId": 4663,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "chain-4663-eabfd63b95fd5fc60a445ae966459c851381e7aa0de30f437f3c74884889ef06.json",
+      "chainId": 4663,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "chain-4663-fe7b236a864a47addaa502fb18e75376a17f57d88c9c72642a974aa48aee725e.json",
+      "chainId": 4663,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "chain-4663-ffd1d9032ea99bb58f6b680e0f64246a3f2bcddc55cac648311ae497d03ecad9.json",
+      "chainId": 4663,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "d14a345749a2f224ad834b6e2a3e89c2cb20f5ec948e4f9c73731042b7a1c523.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "d207070a97d2adc20ea3113b8366e24f3e4e0ae666f2bf4154eba811c7941985.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "d214bf422e2f2448dfa06be5ff7f23701296bfca11123441b49bb9f882573765.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "d397e197107b3c428151e8cb81e4403c6eb22dc088c1a918e93cb6bb69680ee3.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "d4a848b03927c1c3c65da5dcdecfaa603848c210d35153253fd3f188e1b0238d.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "d5afd8cbf35b8c8bbc5c786e42ce3a2cbd2b55faf8a520968ae45c74770915b9.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "d5fe9b772ddcf944e37e5afa5e7f24f3ab736d233f302591b209638d07114bb6.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "dbfe32701a1dbbdf086f9561280fd3a81f067c7a75b03605cf6233c9d349d1d9.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "e087e3ecbb00df7aab51912b0e215b70a0b222aca8faf22975f416fff1ea2ec3.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "e1a96d7487d738c68c0cb53f269d4b89de24f9e6d60de39ab14ecc128e4828ef.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "e3e377acfe05a57a3c34119c4b6ec5148ec76d73413f81203d6735460e05db4d.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "e5e4cae725ffbeefe186ef2c3d6ff5a36e8661f2fc24e9da24ed638915a1ad5e.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "e8428da58e92e8020577c45e7dd1ba195a6d192dc65033faa42cdc599558d30f.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "e8a77e8a1dc287f1b617227a238734cd65876a4d54902094bf4f979646610df6.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "ea94af4c0d42ffd33ef3a298d2ead564dec48e591277f45136e4f89607817239.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "ecb3e09036c2ec644986216128eb23787b2336ef9673617585b6bd4af684cd87.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "ece32b6b1d52dda00179d3bd259fc6c403ca3e4f960ba06417607691c6b502b6.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "ef2fcb67b8b3b557c2d755f5cb2c11dde37c8d85273b724e7a0b72158ed5273a.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "f34f4afb96722b83ec509734d2ad3a5a4ac579796fdb964feca16a6b63cf8ae1.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "f5cb8db49e8b83882a9b6c91756192fa02a23ffd1e3c8bab8f868f3800ac25fc.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "f698621a7c7eb46b94acf4307eb066ef261a28b20907efdfa07ef21c3e447c96.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "f8bd387da36c0a40cbeca525b7f8ff280573af24d29700ba35809be419ea430e.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "f8e1d21680bafcf9edd54a402598450ce00b38a9cac63118ca0ef95f5eae99c0.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "f8e82ada29eb6c6c0bba9c2c154566e2fbb94616cfe62c1dbdb3ad6f632a0b6f.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "fbd5324c2fc8dac521331954e91bb36a4d55cd19ba046490362e64876b3047ef.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "fbf20f4316df712781a2575712ea3395c2221134628cf794f67e9bfcb6c8a305.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "ff38ea2b835e28c8fc81450fb2e8dbbafc44b94e8e5566cc118e17fe4782af79.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    },
+    {
+      "file": "ff83543eb4fa77ffc8da6892c34b972b85104f9538c9aa9386045996263ec4ba.json",
+      "chainId": 8453,
+      "method": "eth_getLogs"
+    }
+  ],
+  "invalidatedCount": 302,
+  "at": "2026-11-21T10:35:51.613Z"
+}

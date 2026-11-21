@@ -1,0 +1,74 @@
+[
+  {
+    "chain": 5042,
+    "manager": "0x3c69724b3255ee226c481eac808138e7710bec9c",
+    "gauge": "0xD74d3B50d21365243fb4d9b9ACf29B804cA0C3f3",
+    "pool": "0xAd5eea00214715cce97cdc4D0D13E9Ee2B57EacE",
+    "token0": "0x128cc466b61f542da60c70e3aa11c10e19b84edb",
+    "token1": "0x3600000000000000000000000000000000000000"
+  },
+  {
+    "chain": 5042,
+    "manager": "0xddbfa69e601b37d96453b9daf70ecb98e82402fb",
+    "gauge": "0x22D897EFd03852E938863f69FF3771662453E34C",
+    "pool": "0x5E4D45a31beab080b73123B07F4757573e69f922",
+    "token0": "0x128cc466b61f542da60c70e3aa11c10e19b84edb",
+    "token1": "0x171a4217b86a807a64eb94757db6849fb4bdbaa0"
+  },
+  {
+    "chain": 42161,
+    "manager": "0x5ce92721e12e74c7a2811c521922da5a3b185a4e",
+    "gauge": "0xFC2799094fF8D06793CE9c5De474DC0B0DbeE6c3",
+    "pool": "0x346b3E6BC9C654c5C2437e6B005e2cCd3A43Ddd5",
+    "token0": "0x004b506865409877c9fa29bfb1eba929984b9bbc",
+    "token1": "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f"
+  },
+  {
+    "chain": 4663,
+    "manager": "0x1fbd69076a3fd4bbc9f3ea28c99406bc3e1824d4",
+    "gauge": "0x77723be829731F95E5ec31304FAd1A238C84B660",
+    "pool": "0x4A9b7cCBa4a3CD9Ee604AfA95d3DfA77D0d593e5",
+    "token0": "0x117cc2133c37b721f49de2a7a74833232b3b4c0c",
+    "token1": "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+  },
+  {
+    "chain": 8453,
+    "manager": "0x1aa768ab1195a9586175fd680704da70ab793172",
+    "gauge": "0x4262b2d1415345b98E656a56c2f12cDBb1118539",
+    "pool": "0x784E539F15Ca2D19449a6311c5dAb6cF37d8f1ba",
+    "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "token1": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf"
+  },
+  {
+    "chain": 8453,
+    "manager": "0x48654da89d4f73e65efda616d30eddb107d1718d",
+    "gauge": "0x48D58E28AB528f735f0d3E6746BEA74a757954b7",
+    "pool": "0x108c5c97155D35847c61683F1a254D9c0470A591",
+    "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "token1": "0xe904aea5e1b110c9174728fa2effc8aed19e98ef"
+  },
+  {
+    "chain": 8453,
+    "manager": "0x60ee4d688c5c36c4e856da519617d9407189c80c",
+    "gauge": "0x79fc4cbD860e3528f092Bd7d9261e0Cd141a4803",
+    "pool": "0x988B949de9d3A3d2172F22C19694c7a5148c9E87",
+    "token0": "0xb2000000000000000000004884b426556b92883d",
+    "token1": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf"
+  },
+  {
+    "chain": 8453,
+    "manager": "0x6a9916d352ece1e2b63ed007ede983c9f03f3e71",
+    "gauge": "0x8097eBcc6CB9f6e61134896717caB0f6c2640A26",
+    "pool": "0x92DE3FC2E4E946684c000B186DA937D72F42Fb2E",
+    "token0": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
+    "token1": "0x74ccbe53f77b08632ce0cb91d3a545bf6b8e0979"
+  },
+  {
+    "chain": 8453,
+    "manager": "0xe13a18e7eb6411e8f761910832e60e0fb845a212",
+    "gauge": "0x5b14d6D194E49330647eB4717010aDe1B1B3f8B5",
+    "pool": "0xbB5507DaaE822ba89C4dA61BbfDf4b49a1666BAc",
+    "token0": "0x4200000000000000000000000000000000000006",
+    "token1": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf"
+  }
+]

@@ -1,0 +1,1069 @@
+{
+  "5042:0x128cc466b61f542da60c70e3aa11c10e19b84edb:1792910367:27753184": {
+    "usd": 2342.787428866716,
+    "source": "https://coins.llama.fi/prices/historical/1792910367/arc:0x128cc466b61f542da60c70e3aa11c10e19b84edb?searchWidth=4h",
+    "quoteTimestamp": 1792911187,
+    "offsetSeconds": 820,
+    "confidence": 0.99
+  },
+  "5042:0x3600000000000000000000000000000000000000:1792910367:27753184": {
+    "usd": 0.9996042386955032,
+    "source": "https://coins.llama.fi/prices/historical/1792910367/arc:0x3600000000000000000000000000000000000000?searchWidth=4h",
+    "quoteTimestamp": 1792910391,
+    "offsetSeconds": 24,
+    "confidence": 0.99
+  },
+  "5042:0x128cc466b61f542da60c70e3aa11c10e19b84edb:1793136244:28198709": {
+    "usd": 2339.6226842996252,
+    "source": "https://coins.llama.fi/prices/historical/1793136244/arc:0x128cc466b61f542da60c70e3aa11c10e19b84edb?searchWidth=4h",
+    "quoteTimestamp": 1793136182,
+    "offsetSeconds": -62,
+    "confidence": 0.99
+  },
+  "5042:0x3600000000000000000000000000000000000000:1793136244:28198709": {
+    "usd": 0.9993263520380652,
+    "source": "https://coins.llama.fi/prices/historical/1793136244/arc:0x3600000000000000000000000000000000000000?searchWidth=4h",
+    "quoteTimestamp": 1793136239,
+    "offsetSeconds": -5,
+    "confidence": 0.99
+  },
+  "5042:0x128cc466b61f542da60c70e3aa11c10e19b84edb:1793378177:28675933": {
+    "usd": 2235.4316417045384,
+    "source": "https://coins.llama.fi/prices/historical/1793378177/arc:0x128cc466b61f542da60c70e3aa11c10e19b84edb?searchWidth=4h",
+    "quoteTimestamp": 1793377375,
+    "offsetSeconds": -802,
+    "confidence": 0.99
+  },
+  "5042:0x3600000000000000000000000000000000000000:1793378177:28675933": {
+    "usd": 0.9997770174918338,
+    "source": "https://coins.llama.fi/prices/historical/1793378177/arc:0x3600000000000000000000000000000000000000?searchWidth=4h",
+    "quoteTimestamp": 1793378157,
+    "offsetSeconds": -20,
+    "confidence": 0.99
+  },
+  "5042:0x128cc466b61f542da60c70e3aa11c10e19b84edb:1793483619:28883914": {
+    "usd": 2252.6161893987064,
+    "source": "https://coins.llama.fi/prices/historical/1793483619/arc:0x128cc466b61f542da60c70e3aa11c10e19b84edb?searchWidth=4h",
+    "quoteTimestamp": 1793479978,
+    "offsetSeconds": -3641,
+    "confidence": 0.99
+  },
+  "5042:0x3600000000000000000000000000000000000000:1793483619:28883914": {
+    "usd": 1.0000932003941991,
+    "source": "https://coins.llama.fi/prices/historical/1793483619/arc:0x3600000000000000000000000000000000000000?searchWidth=4h",
+    "quoteTimestamp": 1793483628,
+    "offsetSeconds": 9,
+    "confidence": 0.99
+  },
+  "5042:0x128cc466b61f542da60c70e3aa11c10e19b84edb:1793654416:29220288": {
+    "usd": 2244.0721162383115,
+    "source": "https://coins.llama.fi/prices/historical/1793654416/arc:0x128cc466b61f542da60c70e3aa11c10e19b84edb?searchWidth=4h",
+    "quoteTimestamp": 1793654577,
+    "offsetSeconds": 161,
+    "confidence": 0.99
+  },
+  "5042:0x3600000000000000000000000000000000000000:1793654416:29220288": {
+    "usd": 0.9993342418691706,
+    "source": "https://coins.llama.fi/prices/historical/1793654416/arc:0x3600000000000000000000000000000000000000?searchWidth=4h",
+    "quoteTimestamp": 1793654406,
+    "offsetSeconds": -10,
+    "confidence": 0.99
+  },
+  "5042:0x128cc466b61f542da60c70e3aa11c10e19b84edb:1793483487:28883653": {
+    "usd": 2252.6161893987064,
+    "source": "https://coins.llama.fi/prices/historical/1793483487/arc:0x128cc466b61f542da60c70e3aa11c10e19b84edb?searchWidth=4h",
+    "quoteTimestamp": 1793479978,
+    "offsetSeconds": -3509,
+    "confidence": 0.99
+  },
+  "5042:0x171a4217b86a807a64eb94757db6849fb4bdbaa0:1793483487:28883653": {
+    "usd": 77462.59497043518,
+    "source": "https://coins.llama.fi/prices/historical/1793483487/arc:0x171a4217b86a807a64eb94757db6849fb4bdbaa0?searchWidth=4h",
+    "quoteTimestamp": 1793483578,
+    "offsetSeconds": 91,
+    "confidence": 0.99
+  },
+  "5042:0x128cc466b61f542da60c70e3aa11c10e19b84edb:1793483895:28884458": {
+    "usd": 2252.6161893987064,
+    "source": "https://coins.llama.fi/prices/historical/1793483895/arc:0x128cc466b61f542da60c70e3aa11c10e19b84edb?searchWidth=4h",
+    "quoteTimestamp": 1793479978,
+    "offsetSeconds": -3917,
+    "confidence": 0.99
+  },
+  "5042:0x171a4217b86a807a64eb94757db6849fb4bdbaa0:1793483895:28884458": {
+    "usd": 77462.59497043518,
+    "source": "https://coins.llama.fi/prices/historical/1793483895/arc:0x171a4217b86a807a64eb94757db6849fb4bdbaa0?searchWidth=4h",
+    "quoteTimestamp": 1793483578,
+    "offsetSeconds": -317,
+    "confidence": 0.99
+  },
+  "5042:0x128cc466b61f542da60c70e3aa11c10e19b84edb:1793483958:28884582": {
+    "usd": 2252.6161893987064,
+    "source": "https://coins.llama.fi/prices/historical/1793483958/arc:0x128cc466b61f542da60c70e3aa11c10e19b84edb?searchWidth=4h",
+    "quoteTimestamp": 1793479978,
+    "offsetSeconds": -3980,
+    "confidence": 0.99
+  },
+  "5042:0x171a4217b86a807a64eb94757db6849fb4bdbaa0:1793483958:28884582": {
+    "usd": 77462.59497043518,
+    "source": "https://coins.llama.fi/prices/historical/1793483958/arc:0x171a4217b86a807a64eb94757db6849fb4bdbaa0?searchWidth=4h",
+    "quoteTimestamp": 1793483578,
+    "offsetSeconds": -380,
+    "confidence": 0.99
+  },
+  "5042:0x128cc466b61f542da60c70e3aa11c10e19b84edb:1793654300:29220059": {
+    "usd": 2244.0721162383115,
+    "source": "https://coins.llama.fi/prices/historical/1793654300/arc:0x128cc466b61f542da60c70e3aa11c10e19b84edb?searchWidth=4h",
+    "quoteTimestamp": 1793654577,
+    "offsetSeconds": 277,
+    "confidence": 0.99
+  },
+  "5042:0x171a4217b86a807a64eb94757db6849fb4bdbaa0:1793654300:29220059": {
+    "usd": 76725.4666271835,
+    "source": "https://coins.llama.fi/prices/historical/1793654300/arc:0x171a4217b86a807a64eb94757db6849fb4bdbaa0?searchWidth=4h",
+    "quoteTimestamp": 1793654577,
+    "offsetSeconds": 277,
+    "confidence": 0.99
+  },
+  "5042:0x128cc466b61f542da60c70e3aa11c10e19b84edb:1793654465:29220383": {
+    "usd": 2244.0721162383115,
+    "source": "https://coins.llama.fi/prices/historical/1793654465/arc:0x128cc466b61f542da60c70e3aa11c10e19b84edb?searchWidth=4h",
+    "quoteTimestamp": 1793654577,
+    "offsetSeconds": 112,
+    "confidence": 0.99
+  },
+  "5042:0x171a4217b86a807a64eb94757db6849fb4bdbaa0:1793654465:29220383": {
+    "usd": 76725.4666271835,
+    "source": "https://coins.llama.fi/prices/historical/1793654465/arc:0x171a4217b86a807a64eb94757db6849fb4bdbaa0?searchWidth=4h",
+    "quoteTimestamp": 1793654577,
+    "offsetSeconds": 112,
+    "confidence": 0.99
+  },
+  "5042:0x128cc466b61f542da60c70e3aa11c10e19b84edb:1793654535:29220522": {
+    "usd": 2244.0721162383115,
+    "source": "https://coins.llama.fi/prices/historical/1793654535/arc:0x128cc466b61f542da60c70e3aa11c10e19b84edb?searchWidth=4h",
+    "quoteTimestamp": 1793654577,
+    "offsetSeconds": 42,
+    "confidence": 0.99
+  },
+  "5042:0x171a4217b86a807a64eb94757db6849fb4bdbaa0:1793654535:29220522": {
+    "usd": 76725.4666271835,
+    "source": "https://coins.llama.fi/prices/historical/1793654535/arc:0x171a4217b86a807a64eb94757db6849fb4bdbaa0?searchWidth=4h",
+    "quoteTimestamp": 1793654577,
+    "offsetSeconds": 42,
+    "confidence": 0.99
+  },
+  "42161:0x82af49447d8a07e3bd95bd0d56f35241523fbab1:1793654535:520684298": {
+    "usd": 2247.43311452627,
+    "source": "https://coins.llama.fi/prices/historical/1793654535/arbitrum:0x82af49447d8a07e3bd95bd0d56f35241523fbab1?searchWidth=4h",
+    "quoteTimestamp": 1793654825,
+    "offsetSeconds": 290,
+    "confidence": 0.99
+  },
+  "42161:0x004b506865409877c9fa29bfb1eba929984b9bbc:1793776125:521106178": {
+    "usd": 0.9999871307993593,
+    "source": "https://coins.llama.fi/prices/historical/1793776125/arbitrum:0x004b506865409877c9fa29bfb1eba929984b9bbc?searchWidth=4h",
+    "quoteTimestamp": 1793776126,
+    "offsetSeconds": 1,
+    "confidence": 0.99
+  },
+  "42161:0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f:1793776125:521106178": {
+    "usd": 77801.94792587264,
+    "source": "https://coins.llama.fi/prices/historical/1793776125/arbitrum:0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f?searchWidth=4h",
+    "quoteTimestamp": 1793776299,
+    "offsetSeconds": 174,
+    "confidence": 0.99
+  },
+  "42161:0x82af49447d8a07e3bd95bd0d56f35241523fbab1:1793776125:521106178": {
+    "usd": 2294.4001496068977,
+    "source": "https://coins.llama.fi/prices/historical/1793776125/arbitrum:0x82af49447d8a07e3bd95bd0d56f35241523fbab1?searchWidth=4h",
+    "quoteTimestamp": 1793776200,
+    "offsetSeconds": 75,
+    "confidence": 0.99
+  },
+  "42161:0x004b506865409877c9fa29bfb1eba929984b9bbc:1793877190:521458452": {
+    "usd": 1.0003503726202034,
+    "source": "https://coins.llama.fi/prices/historical/1793877190/arbitrum:0x004b506865409877c9fa29bfb1eba929984b9bbc?searchWidth=4h",
+    "quoteTimestamp": 1793877179,
+    "offsetSeconds": -11,
+    "confidence": 0.99
+  },
+  "42161:0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f:1793877190:521458452": {
+    "usd": 80143.99109323272,
+    "source": "https://coins.llama.fi/prices/historical/1793877190/arbitrum:0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f?searchWidth=4h",
+    "quoteTimestamp": 1793877100,
+    "offsetSeconds": -90,
+    "confidence": 0.99
+  },
+  "42161:0x82af49447d8a07e3bd95bd0d56f35241523fbab1:1793877190:521458452": {
+    "usd": 2416.9648767448098,
+    "source": "https://coins.llama.fi/prices/historical/1793877190/arbitrum:0x82af49447d8a07e3bd95bd0d56f35241523fbab1?searchWidth=4h",
+    "quoteTimestamp": 1793877179,
+    "offsetSeconds": -11,
+    "confidence": 0.99
+  },
+  "42161:0x004b506865409877c9fa29bfb1eba929984b9bbc:1794073555:522148055": {
+    "usd": 0.9999442475000001,
+    "source": "https://coins.llama.fi/prices/historical/1794073555/arbitrum:0x004b506865409877c9fa29bfb1eba929984b9bbc?searchWidth=4h",
+    "quoteTimestamp": 1794073557,
+    "offsetSeconds": 2,
+    "confidence": 0.999
+  },
+  "42161:0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f:1794073555:522148055": {
+    "usd": 75734.71957279475,
+    "source": "https://coins.llama.fi/prices/historical/1794073555/arbitrum:0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f?searchWidth=4h",
+    "quoteTimestamp": 1794073321,
+    "offsetSeconds": -234,
+    "confidence": 0.99
+  },
+  "42161:0x82af49447d8a07e3bd95bd0d56f35241523fbab1:1794073555:522148055": {
+    "usd": 2234.630529264571,
+    "source": "https://coins.llama.fi/prices/historical/1794073555/arbitrum:0x82af49447d8a07e3bd95bd0d56f35241523fbab1?searchWidth=4h",
+    "quoteTimestamp": 1794073321,
+    "offsetSeconds": -234,
+    "confidence": 0.99
+  },
+  "4663:0x5fc5360d0400a0fd4f2af552add042d716f1d168:1793654416:104529590": {
+    "usd": 0.9998508533144681,
+    "source": "https://coins.llama.fi/prices/historical/1793654416/robinhood:0x5fc5360d0400a0fd4f2af552add042d716f1d168?searchWidth=4h",
+    "quoteTimestamp": 1793654406,
+    "offsetSeconds": -10,
+    "confidence": 0.99
+  },
+  "4663:0x117cc2133c37b721f49de2a7a74833232b3b4c0c:1793775912:105712239": {
+    "usd": 752.2149999999999,
+    "source": "https://coins.llama.fi/prices/historical/1793775912/robinhood:0x117cc2133c37b721f49de2a7a74833232b3b4c0c?searchWidth=4h",
+    "quoteTimestamp": 1793775846,
+    "offsetSeconds": -66,
+    "confidence": 0.995
+  },
+  "4663:0x5fc5360d0400a0fd4f2af552add042d716f1d168:1793775912:105712239": {
+    "usd": 1.0000047992021452,
+    "source": "https://coins.llama.fi/prices/historical/1793775912/robinhood:0x5fc5360d0400a0fd4f2af552add042d716f1d168?searchWidth=4h",
+    "quoteTimestamp": 1793775903,
+    "offsetSeconds": -9,
+    "confidence": 0.99
+  },
+  "4663:0x117cc2133c37b721f49de2a7a74833232b3b4c0c:1793877160:106693135": {
+    "usd": 767.865,
+    "source": "https://coins.llama.fi/prices/historical/1793877160/robinhood:0x117cc2133c37b721f49de2a7a74833232b3b4c0c?searchWidth=4h",
+    "quoteTimestamp": 1793876745,
+    "offsetSeconds": -415,
+    "confidence": 0.995
+  },
+  "4663:0x5fc5360d0400a0fd4f2af552add042d716f1d168:1793877160:106693135": {
+    "usd": 0.9998190279999999,
+    "source": "https://coins.llama.fi/prices/historical/1793877160/robinhood:0x5fc5360d0400a0fd4f2af552add042d716f1d168?searchWidth=4h",
+    "quoteTimestamp": 1793877162,
+    "offsetSeconds": 2,
+    "confidence": 0.999
+  },
+  "4663:0x117cc2133c37b721f49de2a7a74833232b3b4c0c:1794210231:109892108": {
+    "usd": 735.48,
+    "source": "https://coins.llama.fi/prices/historical/1794210231/robinhood:0x117cc2133c37b721f49de2a7a74833232b3b4c0c?searchWidth=4h",
+    "quoteTimestamp": 1794209915,
+    "offsetSeconds": -316,
+    "confidence": 0.995
+  },
+  "4663:0x5fc5360d0400a0fd4f2af552add042d716f1d168:1794210231:109892108": {
+    "usd": 0.9999121538558252,
+    "source": "https://coins.llama.fi/prices/historical/1794210231/robinhood:0x5fc5360d0400a0fd4f2af552add042d716f1d168?searchWidth=4h",
+    "quoteTimestamp": 1794210230,
+    "offsetSeconds": -1,
+    "confidence": 0.99
+  },
+  "4663:0x117cc2133c37b721f49de2a7a74833232b3b4c0c:1794499164:112651349": {
+    "usd": 758.605,
+    "source": "https://coins.llama.fi/prices/historical/1794499164/robinhood:0x117cc2133c37b721f49de2a7a74833232b3b4c0c?searchWidth=4h",
+    "quoteTimestamp": 1794498802,
+    "offsetSeconds": -362,
+    "confidence": 0.995
+  },
+  "4663:0x5fc5360d0400a0fd4f2af552add042d716f1d168:1794499164:112651349": {
+    "usd": 0.9999874843347913,
+    "source": "https://coins.llama.fi/prices/historical/1794499164/robinhood:0x5fc5360d0400a0fd4f2af552add042d716f1d168?searchWidth=4h",
+    "quoteTimestamp": 1794499142,
+    "offsetSeconds": -22,
+    "confidence": 0.99
+  },
+  "8453:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913:1792910367:53060510": {
+    "usd": 0.9996042386955032,
+    "source": "https://coins.llama.fi/prices/historical/1792910367/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+    "quoteTimestamp": 1792910391,
+    "offsetSeconds": 24,
+    "confidence": 0.99
+  },
+  "8453:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf:1792910367:53060510": {
+    "usd": 80396.49878347864,
+    "source": "https://coins.llama.fi/prices/historical/1792910367/base:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf?searchWidth=4h",
+    "quoteTimestamp": 1792910400,
+    "offsetSeconds": 33,
+    "confidence": 0.99
+  },
+  "8453:0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee:1792910367:53060510": {
+    "usd": 0.6816242435142791,
+    "source": "Base pool 0xD0Acf293547457Fb4fE9eE32CA93e89497626816 slot0 at block 53060510; USDC: https://coins.llama.fi/prices/historical/1792910367/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+    "quoteTimestamp": 1792910367,
+    "offsetSeconds": 0,
+    "confidence": null,
+    "quoteUsd": 0.9996042386955032
+  },
+  "8453:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913:1793136279:53173466": {
+    "usd": 0.9993321827706205,
+    "source": "https://coins.llama.fi/prices/historical/1793136279/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+    "quoteTimestamp": 1793136293,
+    "offsetSeconds": 14,
+    "confidence": 0.99
+  },
+  "8453:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf:1793136279:53173466": {
+    "usd": 80573.45238715157,
+    "source": "https://coins.llama.fi/prices/historical/1793136279/base:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf?searchWidth=4h",
+    "quoteTimestamp": 1793136293,
+    "offsetSeconds": 14,
+    "confidence": 0.99
+  },
+  "8453:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913:1793378225:53294439": {
+    "usd": 0.9998361698554183,
+    "source": "https://coins.llama.fi/prices/historical/1793378225/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+    "quoteTimestamp": 1793378220,
+    "offsetSeconds": -5,
+    "confidence": 0.99
+  },
+  "8453:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf:1793378225:53294439": {
+    "usd": 77400.93370450684,
+    "source": "https://coins.llama.fi/prices/historical/1793378225/base:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf?searchWidth=4h",
+    "quoteTimestamp": 1793378220,
+    "offsetSeconds": -5,
+    "confidence": 0.99
+  },
+  "8453:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913:1793483917:53347285": {
+    "usd": 1.0000636276484685,
+    "source": "https://coins.llama.fi/prices/historical/1793483917/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+    "quoteTimestamp": 1793483935,
+    "offsetSeconds": 18,
+    "confidence": 0.99
+  },
+  "8453:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf:1793483917:53347285": {
+    "usd": 77496.92195626943,
+    "source": "https://coins.llama.fi/prices/historical/1793483917/base:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf?searchWidth=4h",
+    "quoteTimestamp": 1793483935,
+    "offsetSeconds": 18,
+    "confidence": 0.99
+  },
+  "8453:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913:1793654491:53432572": {
+    "usd": 0.9993219435314422,
+    "source": "https://coins.llama.fi/prices/historical/1793654491/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+    "quoteTimestamp": 1793654509,
+    "offsetSeconds": 18,
+    "confidence": 0.99
+  },
+  "8453:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf:1793654491:53432572": {
+    "usd": 76703.30061735831,
+    "source": "https://coins.llama.fi/prices/historical/1793654491/base:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf?searchWidth=4h",
+    "quoteTimestamp": 1793654521,
+    "offsetSeconds": 30,
+    "confidence": 0.99
+  },
+  "8453:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913:1793776061:53493357": {
+    "usd": 0.9993941720753224,
+    "source": "https://coins.llama.fi/prices/historical/1793776061/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+    "quoteTimestamp": 1793776072,
+    "offsetSeconds": 11,
+    "confidence": 0.99
+  },
+  "8453:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf:1793776061:53493357": {
+    "usd": 77740.35920263558,
+    "source": "https://coins.llama.fi/prices/historical/1793776061/base:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf?searchWidth=4h",
+    "quoteTimestamp": 1793776072,
+    "offsetSeconds": 11,
+    "confidence": 0.99
+  },
+  "8453:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913:1793877153:53543903": {
+    "usd": 0.9998889524000001,
+    "source": "https://coins.llama.fi/prices/historical/1793877153/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+    "quoteTimestamp": 1793877163,
+    "offsetSeconds": 10,
+    "confidence": 0.999
+  },
+  "8453:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf:1793877153:53543903": {
+    "usd": 80169.45002155784,
+    "source": "https://coins.llama.fi/prices/historical/1793877153/base:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf?searchWidth=4h",
+    "quoteTimestamp": 1793877179,
+    "offsetSeconds": 26,
+    "confidence": 0.99
+  },
+  "8453:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913:1794073525:54415748": {
+    "usd": 0.999802594750934,
+    "source": "https://coins.llama.fi/prices/historical/1794073525/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+    "quoteTimestamp": 1794073503,
+    "offsetSeconds": -22,
+    "confidence": 0.99
+  },
+  "8453:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf:1794073525:54415748": {
+    "usd": 75777.39252020462,
+    "source": "https://coins.llama.fi/prices/historical/1794073525/base:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf?searchWidth=4h",
+    "quoteTimestamp": 1794073503,
+    "offsetSeconds": -22,
+    "confidence": 0.99
+  },
+  "8453:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913:1794210147:55098857": {
+    "usd": 0.9997437449999999,
+    "source": "https://coins.llama.fi/prices/historical/1794210147/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+    "quoteTimestamp": 1794210151,
+    "offsetSeconds": 4,
+    "confidence": 0.999
+  },
+  "8453:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf:1794210147:55098857": {
+    "usd": 74028.59321267638,
+    "source": "https://coins.llama.fi/prices/historical/1794210147/base:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf?searchWidth=4h",
+    "quoteTimestamp": 1794210121,
+    "offsetSeconds": -26,
+    "confidence": 0.99
+  },
+  "8453:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913:1794499226:56544253": {
+    "usd": 0.999788812,
+    "source": "https://coins.llama.fi/prices/historical/1794499226/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+    "quoteTimestamp": 1794499203,
+    "offsetSeconds": -23,
+    "confidence": 0.999
+  },
+  "8453:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf:1794499226:56544253": {
+    "usd": 71493.70740667367,
+    "source": "https://coins.llama.fi/prices/historical/1794499226/base:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf?searchWidth=4h",
+    "quoteTimestamp": 1794499200,
+    "offsetSeconds": -26,
+    "confidence": 0.99
+  },
+  "8453:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913:1792910325:53060489": {
+    "usd": 0.9995784331072365,
+    "source": "https://coins.llama.fi/prices/historical/1792910325/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+    "quoteTimestamp": 1792910314,
+    "offsetSeconds": -11,
+    "confidence": 0.99
+  },
+  "8453:0xe904aea5e1b110c9174728fa2effc8aed19e98ef:1792910325:53060489": {
+    "usd": 3996.782273562951,
+    "source": "https://coins.llama.fi/prices/historical/1792910325/base:0xe904aea5e1b110c9174728fa2effc8aed19e98ef?searchWidth=4h",
+    "quoteTimestamp": 1792910520,
+    "offsetSeconds": 195,
+    "confidence": 0.99
+  },
+  "8453:0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee:1792910325:53060489": {
+    "usd": 0.6816066482134469,
+    "source": "Base pool 0xD0Acf293547457Fb4fE9eE32CA93e89497626816 slot0 at block 53060489; USDC: https://coins.llama.fi/prices/historical/1792910325/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+    "quoteTimestamp": 1792910325,
+    "offsetSeconds": 0,
+    "confidence": null,
+    "quoteUsd": 0.9995784331072365
+  },
+  "8453:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913:1792910381:53060517": {
+    "usd": 0.9996042386955032,
+    "source": "https://coins.llama.fi/prices/historical/1792910381/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+    "quoteTimestamp": 1792910391,
+    "offsetSeconds": 10,
+    "confidence": 0.99
+  },
+  "8453:0xe904aea5e1b110c9174728fa2effc8aed19e98ef:1792910381:53060517": {
+    "usd": 3996.782273562951,
+    "source": "https://coins.llama.fi/prices/historical/1792910381/base:0xe904aea5e1b110c9174728fa2effc8aed19e98ef?searchWidth=4h",
+    "quoteTimestamp": 1792910520,
+    "offsetSeconds": 139,
+    "confidence": 0.99
+  },
+  "8453:0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee:1792910381:53060517": {
+    "usd": 0.6816242435142791,
+    "source": "Base pool 0xD0Acf293547457Fb4fE9eE32CA93e89497626816 slot0 at block 53060517; USDC: https://coins.llama.fi/prices/historical/1792910381/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+    "quoteTimestamp": 1792910381,
+    "offsetSeconds": 0,
+    "confidence": null,
+    "quoteUsd": 0.9996042386955032
+  },
+  "8453:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913:1793136209:53173431": {
+    "usd": 0.9993455170438791,
+    "source": "https://coins.llama.fi/prices/historical/1793136209/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+    "quoteTimestamp": 1793136182,
+    "offsetSeconds": -27,
+    "confidence": 0.99
+  },
+  "8453:0xe904aea5e1b110c9174728fa2effc8aed19e98ef:1793136209:53173431": {
+    "usd": 4060.803160696706,
+    "source": "https://coins.llama.fi/prices/historical/1793136209/base:0xe904aea5e1b110c9174728fa2effc8aed19e98ef?searchWidth=4h",
+    "quoteTimestamp": 1793136182,
+    "offsetSeconds": -27,
+    "confidence": 0.99
+  },
+  "8453:0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee:1793136209:53173431": {
+    "usd": 0.697833434359155,
+    "source": "Base pool 0xD0Acf293547457Fb4fE9eE32CA93e89497626816 slot0 at block 53173431; USDC: https://coins.llama.fi/prices/historical/1793136209/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+    "quoteTimestamp": 1793136209,
+    "offsetSeconds": 0,
+    "confidence": null,
+    "quoteUsd": 0.9993455170438791
+  },
+  "8453:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913:1793136259:53173456": {
+    "usd": 0.9993263520380652,
+    "source": "https://coins.llama.fi/prices/historical/1793136259/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+    "quoteTimestamp": 1793136239,
+    "offsetSeconds": -20,
+    "confidence": 0.99
+  },
+  "8453:0xe904aea5e1b110c9174728fa2effc8aed19e98ef:1793136259:53173456": {
+    "usd": 4060.905576072399,
+    "source": "https://coins.llama.fi/prices/historical/1793136259/base:0xe904aea5e1b110c9174728fa2effc8aed19e98ef?searchWidth=4h",
+    "quoteTimestamp": 1793136239,
+    "offsetSeconds": -20,
+    "confidence": 0.99
+  },
+  "8453:0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee:1793136259:53173456": {
+    "usd": 0.6977663002564612,
+    "source": "Base pool 0xD0Acf293547457Fb4fE9eE32CA93e89497626816 slot0 at block 53173456; USDC: https://coins.llama.fi/prices/historical/1793136259/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+    "quoteTimestamp": 1793136259,
+    "offsetSeconds": 0,
+    "confidence": null,
+    "quoteUsd": 0.9993263520380652
+  },
+  "8453:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913:1793136299:53173476": {
+    "usd": 0.9993500374442649,
+    "source": "https://coins.llama.fi/prices/historical/1793136299/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+    "quoteTimestamp": 1793136300,
+    "offsetSeconds": 1,
+    "confidence": 0.99
+  },
+  "8453:0xe904aea5e1b110c9174728fa2effc8aed19e98ef:1793136299:53173476": {
+    "usd": 4061.031687004208,
+    "source": "https://coins.llama.fi/prices/historical/1793136299/base:0xe904aea5e1b110c9174728fa2effc8aed19e98ef?searchWidth=4h",
+    "quoteTimestamp": 1793136300,
+    "offsetSeconds": 1,
+    "confidence": 0.99
+  },
+  "8453:0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee:1793136299:53173476": {
+    "usd": 0.6977828382755181,
+    "source": "Base pool 0xD0Acf293547457Fb4fE9eE32CA93e89497626816 slot0 at block 53173476; USDC: https://coins.llama.fi/prices/historical/1793136299/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+    "quoteTimestamp": 1793136299,
+    "offsetSeconds": 0,
+    "confidence": null,
+    "quoteUsd": 0.9993500374442649
+  },
+  "8453:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913:1793378141:53294397": {
+    "usd": 0.9997770174918338,
+    "source": "https://coins.llama.fi/prices/historical/1793378141/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+    "quoteTimestamp": 1793378157,
+    "offsetSeconds": 16,
+    "confidence": 0.99
+  },
+  "8453:0xe904aea5e1b110c9174728fa2effc8aed19e98ef:1793378141:53294397": {
+    "usd": 3912.6761482639167,
+    "source": "https://coins.llama.fi/prices/historical/1793378141/base:0xe904aea5e1b110c9174728fa2effc8aed19e98ef?searchWidth=4h",
+    "quoteTimestamp": 1793378157,
+    "offsetSeconds": 16,
+    "confidence": 0.99
+  },
+  "8453:0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee:1793378141:53294397": {
+    "usd": 0.6271882416680579,
+    "source": "Base pool 0xD0Acf293547457Fb4fE9eE32CA93e89497626816 slot0 at block 53294397; USDC: https://coins.llama.fi/prices/historical/1793378141/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+    "quoteTimestamp": 1793378141,
+    "offsetSeconds": 0,
+    "confidence": null,
+    "quoteUsd": 0.9997770174918338
+  },
+  "8453:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913:1793378209:53294431": {
+    "usd": 0.9998361698554183,
+    "source": "https://coins.llama.fi/prices/historical/1793378209/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+    "quoteTimestamp": 1793378220,
+    "offsetSeconds": 11,
+    "confidence": 0.99
+  },
+  "8453:0xe904aea5e1b110c9174728fa2effc8aed19e98ef:1793378209:53294431": {
+    "usd": 3913.2848068241587,
+    "source": "https://coins.llama.fi/prices/historical/1793378209/base:0xe904aea5e1b110c9174728fa2effc8aed19e98ef?searchWidth=4h",
+    "quoteTimestamp": 1793378220,
+    "offsetSeconds": 11,
+    "confidence": 0.99
+  },
+  "8453:0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee:1793378209:53294431": {
+    "usd": 0.6272253454979013,
+    "source": "Base pool 0xD0Acf293547457Fb4fE9eE32CA93e89497626816 slot0 at block 53294431; USDC: https://coins.llama.fi/prices/historical/1793378209/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+    "quoteTimestamp": 1793378209,
+    "offsetSeconds": 0,
+    "confidence": null,
+    "quoteUsd": 0.9998361698554183
+  },
+  "8453:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913:1793378351:53294502": {
+    "usd": 0.9998080661940006,
+    "source": "https://coins.llama.fi/prices/historical/1793378351/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+    "quoteTimestamp": 1793378338,
+    "offsetSeconds": -13,
+    "confidence": 0.99
+  },
+  "8453:0xe904aea5e1b110c9174728fa2effc8aed19e98ef:1793378351:53294502": {
+    "usd": 3911.8851906496857,
+    "source": "https://coins.llama.fi/prices/historical/1793378351/base:0xe904aea5e1b110c9174728fa2effc8aed19e98ef?searchWidth=4h",
+    "quoteTimestamp": 1793378338,
+    "offsetSeconds": -13,
+    "confidence": 0.99
+  },
+  "8453:0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee:1793378351:53294502": {
+    "usd": 0.6272076454477076,
+    "source": "Base pool 0xD0Acf293547457Fb4fE9eE32CA93e89497626816 slot0 at block 53294502; USDC: https://coins.llama.fi/prices/historical/1793378351/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+    "quoteTimestamp": 1793378351,
+    "offsetSeconds": 0,
+    "confidence": null,
+    "quoteUsd": 0.9998080661940006
+  },
+  "8453:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913:1793483461:53347057": {
+    "usd": 1.0002415434316259,
+    "source": "https://coins.llama.fi/prices/historical/1793483461/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+    "quoteTimestamp": 1793483458,
+    "offsetSeconds": -3,
+    "confidence": 0.99
+  },
+  "8453:0xe904aea5e1b110c9174728fa2effc8aed19e98ef:1793483461:53347057": {
+    "usd": 3896.0570423252,
+    "source": "https://coins.llama.fi/prices/historical/1793483461/base:0xe904aea5e1b110c9174728fa2effc8aed19e98ef?searchWidth=4h",
+    "quoteTimestamp": 1793483822,
+    "offsetSeconds": 361,
+    "confidence": 0.99
+  },
+  "8453:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913:1793483869:53347261": {
+    "usd": 1.000052929323439,
+    "source": "https://coins.llama.fi/prices/historical/1793483869/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+    "quoteTimestamp": 1793483881,
+    "offsetSeconds": 12,
+    "confidence": 0.99
+  },
+  "8453:0xe904aea5e1b110c9174728fa2effc8aed19e98ef:1793483869:53347261": {
+    "usd": 3896.0570423252,
+    "source": "https://coins.llama.fi/prices/historical/1793483869/base:0xe904aea5e1b110c9174728fa2effc8aed19e98ef?searchWidth=4h",
+    "quoteTimestamp": 1793483822,
+    "offsetSeconds": -47,
+    "confidence": 0.99
+  },
+  "8453:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913:1793483927:53347290": {
+    "usd": 1.0000636276484685,
+    "source": "https://coins.llama.fi/prices/historical/1793483927/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+    "quoteTimestamp": 1793483935,
+    "offsetSeconds": 8,
+    "confidence": 0.99
+  },
+  "8453:0xe904aea5e1b110c9174728fa2effc8aed19e98ef:1793483927:53347290": {
+    "usd": 3896.0570423252,
+    "source": "https://coins.llama.fi/prices/historical/1793483927/base:0xe904aea5e1b110c9174728fa2effc8aed19e98ef?searchWidth=4h",
+    "quoteTimestamp": 1793483822,
+    "offsetSeconds": -105,
+    "confidence": 0.99
+  },
+  "8453:0xb2000000000000000000004884b426556b92883d:1793378363:53294508": {
+    "usd": 132.97878485891488,
+    "source": "https://coins.llama.fi/prices/historical/1793378363/base:0xb2000000000000000000004884b426556b92883d?searchWidth=4h",
+    "quoteTimestamp": 1793379177,
+    "offsetSeconds": 814,
+    "confidence": 0.99
+  },
+  "8453:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf:1793378363:53294508": {
+    "usd": 77408.98954661803,
+    "source": "https://coins.llama.fi/prices/historical/1793378363/base:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf?searchWidth=4h",
+    "quoteTimestamp": 1793378338,
+    "offsetSeconds": -25,
+    "confidence": 0.99
+  },
+  "8453:0xb2000000000000000000004884b426556b92883d:1793483995:53347324": {
+    "usd": 132.96341593270645,
+    "source": "https://coins.llama.fi/prices/historical/1793483995/base:0xb2000000000000000000004884b426556b92883d?searchWidth=4h",
+    "quoteTimestamp": 1793483578,
+    "offsetSeconds": -417,
+    "confidence": 0.99
+  },
+  "8453:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf:1793483995:53347324": {
+    "usd": 77537.4456748532,
+    "source": "https://coins.llama.fi/prices/historical/1793483995/base:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf?searchWidth=4h",
+    "quoteTimestamp": 1793484000,
+    "offsetSeconds": 5,
+    "confidence": 0.99
+  },
+  "8453:0xb2000000000000000000004884b426556b92883d:1793654585:53432619": {
+    "usd": 131.63098533008397,
+    "source": "https://coins.llama.fi/prices/historical/1793654585/base:0xb2000000000000000000004884b426556b92883d?searchWidth=4h",
+    "quoteTimestamp": 1793654577,
+    "offsetSeconds": -8,
+    "confidence": 0.99
+  },
+  "8453:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf:1793654585:53432619": {
+    "usd": 76711.0524149872,
+    "source": "https://coins.llama.fi/prices/historical/1793654585/base:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf?searchWidth=4h",
+    "quoteTimestamp": 1793654577,
+    "offsetSeconds": -8,
+    "confidence": 0.99
+  },
+  "8453:0xb2000000000000000000004884b426556b92883d:1793775817:53493235": {
+    "usd": 135.8325222417404,
+    "source": "https://coins.llama.fi/prices/historical/1793775817/base:0xb2000000000000000000004884b426556b92883d?searchWidth=4h",
+    "quoteTimestamp": 1793775177,
+    "offsetSeconds": -640,
+    "confidence": 0.99
+  },
+  "8453:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf:1793775817:53493235": {
+    "usd": 77817.69597140969,
+    "source": "https://coins.llama.fi/prices/historical/1793775817/base:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf?searchWidth=4h",
+    "quoteTimestamp": 1793775838,
+    "offsetSeconds": 21,
+    "confidence": 0.99
+  },
+  "8453:0xb2000000000000000000004884b426556b92883d:1793776043:53493348": {
+    "usd": 135.8325222417404,
+    "source": "https://coins.llama.fi/prices/historical/1793776043/base:0xb2000000000000000000004884b426556b92883d?searchWidth=4h",
+    "quoteTimestamp": 1793775177,
+    "offsetSeconds": -866,
+    "confidence": 0.99
+  },
+  "8453:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf:1793776043:53493348": {
+    "usd": 77741.62193686854,
+    "source": "https://coins.llama.fi/prices/historical/1793776043/base:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf?searchWidth=4h",
+    "quoteTimestamp": 1793776020,
+    "offsetSeconds": -23,
+    "confidence": 0.99
+  },
+  "8453:0xb2000000000000000000004884b426556b92883d:1793776165:53493409": {
+    "usd": 136.02738443639643,
+    "source": "https://coins.llama.fi/prices/historical/1793776165/base:0xb2000000000000000000004884b426556b92883d?searchWidth=4h",
+    "quoteTimestamp": 1793776983,
+    "offsetSeconds": 818,
+    "confidence": 0.99
+  },
+  "8453:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf:1793776165:53493409": {
+    "usd": 77752.28489149254,
+    "source": "https://coins.llama.fi/prices/historical/1793776165/base:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf?searchWidth=4h",
+    "quoteTimestamp": 1793776200,
+    "offsetSeconds": 35,
+    "confidence": 0.99
+  },
+  "8453:0xb2000000000000000000004884b426556b92883d:1793877109:53543881": {
+    "usd": 142.73224860789117,
+    "source": "https://coins.llama.fi/prices/historical/1793877109/base:0xb2000000000000000000004884b426556b92883d?searchWidth=4h",
+    "quoteTimestamp": 1793877786,
+    "offsetSeconds": 677,
+    "confidence": 0.99
+  },
+  "8453:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf:1793877109:53543881": {
+    "usd": 80162.61167340739,
+    "source": "https://coins.llama.fi/prices/historical/1793877109/base:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf?searchWidth=4h",
+    "quoteTimestamp": 1793877100,
+    "offsetSeconds": -9,
+    "confidence": 0.99
+  },
+  "8453:0xb2000000000000000000004884b426556b92883d:1793877139:53543896": {
+    "usd": 142.73224860789117,
+    "source": "https://coins.llama.fi/prices/historical/1793877139/base:0xb2000000000000000000004884b426556b92883d?searchWidth=4h",
+    "quoteTimestamp": 1793877786,
+    "offsetSeconds": 647,
+    "confidence": 0.99
+  },
+  "8453:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf:1793877139:53543896": {
+    "usd": 80162.61167340739,
+    "source": "https://coins.llama.fi/prices/historical/1793877139/base:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf?searchWidth=4h",
+    "quoteTimestamp": 1793877100,
+    "offsetSeconds": -39,
+    "confidence": 0.99
+  },
+  "8453:0xb2000000000000000000004884b426556b92883d:1793877209:53543931": {
+    "usd": 142.73224860789117,
+    "source": "https://coins.llama.fi/prices/historical/1793877209/base:0xb2000000000000000000004884b426556b92883d?searchWidth=4h",
+    "quoteTimestamp": 1793877786,
+    "offsetSeconds": 577,
+    "confidence": 0.99
+  },
+  "8453:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf:1793877209:53543931": {
+    "usd": 80169.45002155784,
+    "source": "https://coins.llama.fi/prices/historical/1793877209/base:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf?searchWidth=4h",
+    "quoteTimestamp": 1793877179,
+    "offsetSeconds": -30,
+    "confidence": 0.99
+  },
+  "8453:0xb2000000000000000000004884b426556b92883d:1794073289:54414567": {
+    "usd": 127.62740040373329,
+    "source": "https://coins.llama.fi/prices/historical/1794073289/base:0xb2000000000000000000004884b426556b92883d?searchWidth=4h",
+    "quoteTimestamp": 1794073983,
+    "offsetSeconds": 694,
+    "confidence": 0.99
+  },
+  "8453:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf:1794073289:54414567": {
+    "usd": 75772.55765966629,
+    "source": "https://coins.llama.fi/prices/historical/1794073289/base:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf?searchWidth=4h",
+    "quoteTimestamp": 1794073265,
+    "offsetSeconds": -24,
+    "confidence": 0.99
+  },
+  "8453:0xb2000000000000000000004884b426556b92883d:1794073359:54414919": {
+    "usd": 127.62740040373329,
+    "source": "https://coins.llama.fi/prices/historical/1794073359/base:0xb2000000000000000000004884b426556b92883d?searchWidth=4h",
+    "quoteTimestamp": 1794073983,
+    "offsetSeconds": 624,
+    "confidence": 0.99
+  },
+  "8453:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf:1794073359:54414919": {
+    "usd": 75786.48078111127,
+    "source": "https://coins.llama.fi/prices/historical/1794073359/base:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf?searchWidth=4h",
+    "quoteTimestamp": 1794073380,
+    "offsetSeconds": 21,
+    "confidence": 0.99
+  },
+  "8453:0xb2000000000000000000004884b426556b92883d:1794073547:54415859": {
+    "usd": 127.62740040373329,
+    "source": "https://coins.llama.fi/prices/historical/1794073547/base:0xb2000000000000000000004884b426556b92883d?searchWidth=4h",
+    "quoteTimestamp": 1794073983,
+    "offsetSeconds": 436,
+    "confidence": 0.99
+  },
+  "8453:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf:1794073547:54415859": {
+    "usd": 75760.59686380127,
+    "source": "https://coins.llama.fi/prices/historical/1794073547/base:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf?searchWidth=4h",
+    "quoteTimestamp": 1794073563,
+    "offsetSeconds": 16,
+    "confidence": 0.99
+  },
+  "8453:0xb2000000000000000000004884b426556b92883d:1794073630:54416276": {
+    "usd": 127.62740040373329,
+    "source": "https://coins.llama.fi/prices/historical/1794073630/base:0xb2000000000000000000004884b426556b92883d?searchWidth=4h",
+    "quoteTimestamp": 1794073983,
+    "offsetSeconds": 353,
+    "confidence": 0.99
+  },
+  "8453:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf:1794073630:54416276": {
+    "usd": 75755.83414197895,
+    "source": "https://coins.llama.fi/prices/historical/1794073630/base:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf?searchWidth=4h",
+    "quoteTimestamp": 1794073617,
+    "offsetSeconds": -13,
+    "confidence": 0.99
+  },
+  "8453:0xb2000000000000000000004884b426556b92883d:1794210122:55098736": {
+    "usd": 122.43902047048287,
+    "source": "https://coins.llama.fi/prices/historical/1794210122/base:0xb2000000000000000000004884b426556b92883d?searchWidth=4h",
+    "quoteTimestamp": 1794210779,
+    "offsetSeconds": 657,
+    "confidence": 0.99
+  },
+  "8453:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf:1794210122:55098736": {
+    "usd": 74028.59321267638,
+    "source": "https://coins.llama.fi/prices/historical/1794210122/base:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf?searchWidth=4h",
+    "quoteTimestamp": 1794210121,
+    "offsetSeconds": -1,
+    "confidence": 0.99
+  },
+  "8453:0xb2000000000000000000004884b426556b92883d:1794210134:55098793": {
+    "usd": 122.43902047048287,
+    "source": "https://coins.llama.fi/prices/historical/1794210134/base:0xb2000000000000000000004884b426556b92883d?searchWidth=4h",
+    "quoteTimestamp": 1794210779,
+    "offsetSeconds": 645,
+    "confidence": 0.99
+  },
+  "8453:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf:1794210134:55098793": {
+    "usd": 74028.59321267638,
+    "source": "https://coins.llama.fi/prices/historical/1794210134/base:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf?searchWidth=4h",
+    "quoteTimestamp": 1794210121,
+    "offsetSeconds": -13,
+    "confidence": 0.99
+  },
+  "8453:0xb2000000000000000000004884b426556b92883d:1794210158:55098916": {
+    "usd": 122.43902047048287,
+    "source": "https://coins.llama.fi/prices/historical/1794210158/base:0xb2000000000000000000004884b426556b92883d?searchWidth=4h",
+    "quoteTimestamp": 1794210779,
+    "offsetSeconds": 621,
+    "confidence": 0.99
+  },
+  "8453:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf:1794210158:55098916": {
+    "usd": 73984.04827304056,
+    "source": "https://coins.llama.fi/prices/historical/1794210158/base:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf?searchWidth=4h",
+    "quoteTimestamp": 1794210181,
+    "offsetSeconds": 23,
+    "confidence": 0.99
+  },
+  "8453:0xb2000000000000000000004884b426556b92883d:1794210170:55098974": {
+    "usd": 122.43902047048287,
+    "source": "https://coins.llama.fi/prices/historical/1794210170/base:0xb2000000000000000000004884b426556b92883d?searchWidth=4h",
+    "quoteTimestamp": 1794210779,
+    "offsetSeconds": 609,
+    "confidence": 0.99
+  },
+  "8453:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf:1794210170:55098974": {
+    "usd": 73984.04827304056,
+    "source": "https://coins.llama.fi/prices/historical/1794210170/base:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf?searchWidth=4h",
+    "quoteTimestamp": 1794210181,
+    "offsetSeconds": 11,
+    "confidence": 0.99
+  },
+  "8453:0xb2000000000000000000004884b426556b92883d:1794499121:56543728": {
+    "usd": 114.95100332515271,
+    "source": "https://coins.llama.fi/prices/historical/1794499121/base:0xb2000000000000000000004884b426556b92883d?searchWidth=4h",
+    "quoteTimestamp": 1794498784,
+    "offsetSeconds": -337,
+    "confidence": 0.99
+  },
+  "8453:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf:1794499121:56543728": {
+    "usd": 71342.91306645694,
+    "source": "https://coins.llama.fi/prices/historical/1794499121/base:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf?searchWidth=4h",
+    "quoteTimestamp": 1794499142,
+    "offsetSeconds": 21,
+    "confidence": 0.99
+  },
+  "8453:0xb2000000000000000000004884b426556b92883d:1794499190:56544076": {
+    "usd": 114.95100332515271,
+    "source": "https://coins.llama.fi/prices/historical/1794499190/base:0xb2000000000000000000004884b426556b92883d?searchWidth=4h",
+    "quoteTimestamp": 1794498784,
+    "offsetSeconds": -406,
+    "confidence": 0.99
+  },
+  "8453:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf:1794499190:56544076": {
+    "usd": 71438.42128257615,
+    "source": "https://coins.llama.fi/prices/historical/1794499190/base:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf?searchWidth=4h",
+    "quoteTimestamp": 1794499197,
+    "offsetSeconds": 7,
+    "confidence": 0.99
+  },
+  "8453:0xb2000000000000000000004884b426556b92883d:1794499240:56544325": {
+    "usd": 114.95100332515271,
+    "source": "https://coins.llama.fi/prices/historical/1794499240/base:0xb2000000000000000000004884b426556b92883d?searchWidth=4h",
+    "quoteTimestamp": 1794498784,
+    "offsetSeconds": -456,
+    "confidence": 0.99
+  },
+  "8453:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf:1794499240:56544325": {
+    "usd": 71493.70740667367,
+    "source": "https://coins.llama.fi/prices/historical/1794499240/base:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf?searchWidth=4h",
+    "quoteTimestamp": 1794499261,
+    "offsetSeconds": 21,
+    "confidence": 0.99
+  },
+  "8453:0xb2000000000000000000004884b426556b92883d:1794499253:56544389": {
+    "usd": 114.95100332515271,
+    "source": "https://coins.llama.fi/prices/historical/1794499253/base:0xb2000000000000000000004884b426556b92883d?searchWidth=4h",
+    "quoteTimestamp": 1794498784,
+    "offsetSeconds": -469,
+    "confidence": 0.99
+  },
+  "8453:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf:1794499253:56544389": {
+    "usd": 71493.70740667367,
+    "source": "https://coins.llama.fi/prices/historical/1794499253/base:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf?searchWidth=4h",
+    "quoteTimestamp": 1794499261,
+    "offsetSeconds": 8,
+    "confidence": 0.99
+  },
+  "8453:0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee:1792910357:53060505": {
+    "usd": 0.6816242440103022,
+    "source": "Base pool 0xD0Acf293547457Fb4fE9eE32CA93e89497626816 slot0 at block 53060505; USDC: https://coins.llama.fi/prices/historical/1792910357/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+    "quoteTimestamp": 1792910357,
+    "offsetSeconds": 0,
+    "confidence": null,
+    "quoteUsd": 0.9996042386955032
+  },
+  "8453:0x74ccbe53f77b08632ce0cb91d3a545bf6b8e0979:1792910357:53060505": {
+    "usd": 0.016509569123327544,
+    "source": "https://coins.llama.fi/prices/historical/1792910357/base:0x74ccbe53f77b08632ce0cb91d3a545bf6b8e0979?searchWidth=4h",
+    "quoteTimestamp": 1792911179,
+    "offsetSeconds": 822,
+    "confidence": 0.99
+  },
+  "8453:0x74ccbe53f77b08632ce0cb91d3a545bf6b8e0979:1793136259:53173456": {
+    "usd": 0.01631267297491889,
+    "source": "https://coins.llama.fi/prices/historical/1793136259/base:0x74ccbe53f77b08632ce0cb91d3a545bf6b8e0979?searchWidth=4h",
+    "quoteTimestamp": 1793136182,
+    "offsetSeconds": -77,
+    "confidence": 0.99
+  },
+  "8453:0x4200000000000000000000000000000000000006:1794499157:56543911": {
+    "usd": 1998.7570022881262,
+    "source": "https://coins.llama.fi/prices/historical/1794499157/base:0x4200000000000000000000000000000000000006?searchWidth=4h",
+    "quoteTimestamp": 1794499142,
+    "offsetSeconds": -15,
+    "confidence": 0.99
+  },
+  "8453:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf:1794499157:56543911": {
+    "usd": 71342.91306645694,
+    "source": "https://coins.llama.fi/prices/historical/1794499157/base:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf?searchWidth=4h",
+    "quoteTimestamp": 1794499142,
+    "offsetSeconds": -15,
+    "confidence": 0.99
+  },
+  "8453:0xb2000000000000000000004884b426556b92883d:1794595924:57027744": {
+    "usd": 111.24502728792083,
+    "source": "https://coins.llama.fi/prices/historical/1794595924/base:0xb2000000000000000000004884b426556b92883d?searchWidth=4h",
+    "quoteTimestamp": 1794595974,
+    "offsetSeconds": 50,
+    "confidence": 0.99
+  },
+  "8453:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf:1794595924:57027744": {
+    "usd": 68816.0262500545,
+    "source": "https://coins.llama.fi/prices/historical/1794595924/base:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf?searchWidth=4h",
+    "quoteTimestamp": 1794595924,
+    "offsetSeconds": 0,
+    "confidence": 0.99
+  },
+  "8453:0x4200000000000000000000000000000000000006:1794595924:57027744": {
+    "usd": 1940.7217449335842,
+    "source": "https://coins.llama.fi/prices/historical/1794595924/base:0x4200000000000000000000000000000000000006?searchWidth=4h",
+    "quoteTimestamp": 1794595924,
+    "offsetSeconds": 0,
+    "confidence": 0.99
+  },
+  "8453:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913:1794595924:57027744": {
+    "usd": 0.9995633570192305,
+    "source": "https://coins.llama.fi/prices/historical/1794595924/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+    "quoteTimestamp": 1794595924,
+    "offsetSeconds": 0,
+    "confidence": 0.99
+  },
+  "8453:0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee:1792649821:52930237": {
+    "usd": 0.8208134240302359,
+    "source": "Base pool 0xD0Acf293547457Fb4fE9eE32CA93e89497626816 slot0 at block 52930237; USDC: https://coins.llama.fi/prices/historical/1792649821/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+    "quoteTimestamp": 1792649821,
+    "offsetSeconds": 0,
+    "confidence": null,
+    "quoteUsd": 0.9996918199758235
+  },
+  "8453:0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee:1794595924:57027744": {
+    "usd": 0.4787814201311593,
+    "source": "Base pool 0xD0Acf293547457Fb4fE9eE32CA93e89497626816 slot0 at block 57027744; USDC: https://coins.llama.fi/prices/historical/1794595924/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+    "quoteTimestamp": 1794595924,
+    "offsetSeconds": 0,
+    "confidence": null,
+    "quoteUsd": 0.9995633570192305
+  },
+  "8453:0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee:1792650075:52930364": {
+    "usd": 0.8208221123730441,
+    "source": "Base pool 0xD0Acf293547457Fb4fE9eE32CA93e89497626816 slot0 at block 52930364; USDC: https://coins.llama.fi/prices/historical/1792650075/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+    "quoteTimestamp": 1792650075,
+    "offsetSeconds": 0,
+    "confidence": null,
+    "quoteUsd": 0.9997024267839344
+  },
+  "8453:0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee:1792650189:52930421": {
+    "usd": 0.8208061292148543,
+    "source": "Base pool 0xD0Acf293547457Fb4fE9eE32CA93e89497626816 slot0 at block 52930421; USDC: https://coins.llama.fi/prices/historical/1792650189/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+    "quoteTimestamp": 1792650189,
+    "offsetSeconds": 0,
+    "confidence": null,
+    "quoteUsd": 0.9996829739699351
+  },
+  "8453:0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee:1792650249:52930451": {
+    "usd": 0.8208028676671185,
+    "source": "Base pool 0xD0Acf293547457Fb4fE9eE32CA93e89497626816 slot0 at block 52930451; USDC: https://coins.llama.fi/prices/historical/1792650249/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+    "quoteTimestamp": 1792650249,
+    "offsetSeconds": 0,
+    "confidence": null,
+    "quoteUsd": 0.9996790023975247
+  },
+  "8453:0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee:1792650323:52930488": {
+    "usd": 0.8207875018076914,
+    "source": "Base pool 0xD0Acf293547457Fb4fE9eE32CA93e89497626816 slot0 at block 52930488; USDC: https://coins.llama.fi/prices/historical/1792650323/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+    "quoteTimestamp": 1792650323,
+    "offsetSeconds": 0,
+    "confidence": null,
+    "quoteUsd": 0.999660287883202
+  },
+  "8453:0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee:1793289747:53250200": {
+    "usd": 0.6991509863660145,
+    "source": "Base pool 0xD0Acf293547457Fb4fE9eE32CA93e89497626816 slot0 at block 53250200; USDC: https://coins.llama.fi/prices/historical/1793289747/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+    "quoteTimestamp": 1793289747,
+    "offsetSeconds": 0,
+    "confidence": null,
+    "quoteUsd": 0.999568141200669
+  }
+}
