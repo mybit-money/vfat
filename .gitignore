@@ -5,7 +5,18 @@
 !/reports/saero-*/**/cache/acquisition-investigation.json
 !/reports/saero-*/**/cache/transfers.json
 !/reports/saero-*/**/cache/acquisitions.json
-/.skill-work/saero-position-report/**/node_modules/
+/.skill-work/**/node_modules/
+
+# Generated files from local skill development and validation.
+/.cache/skill-validation-deps/
+/.cache/vfat-position-report/
+/.skill-work/**/__pycache__/
+/.skill-release/**/__pycache__/
+/compound-fix-release/**/__pycache__/
+/skill-dev/**/__pycache__/
+/skill-dev2/**/__pycache__/
+/skill-work-vfat-position-report/**/__pycache__/
+/skill-patch-test.txt
 
 # Disposable validation runs and one-off migration/debug helpers.
 /reports/saero-skill-forward-test/
@@ -19,3 +30,6 @@
 /reports/saero-*/**/investigate-acquisition.ts
 /reports/saero-*/**/preflight-*.ts
 /.skill-work/patch-saero-skill.cjs
+
+# Cached source responses from local VFAT NEST report runs.
+/reports/vfat-positions-nest-update-*/cache/
