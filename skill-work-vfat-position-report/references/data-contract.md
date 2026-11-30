@@ -138,3 +138,7 @@ The compatible daily fields added for portfolio analysis are:
 Adapter authors mark incomplete amount evidence with `Valuation(None, reason=<opaque reason>, evidence_complete=False)`. The default `evidence_complete=True` permits historical pricing, including retry after a missing quote. Pricing cannot turn partial evidence into a complete USD total. The runner propagates blocked metrics and reasons only for transaction timestamps in the exact UTC `[from, to)` interval, including saved activity merged through `--history-root`. `evidence_complete` is an internal Python contract and is omitted from schema `1.0` JSON; existing USD/source/reason fields and raw evidence remain visible.
 
 This JSON is the interchange contract for a future `mybit-folio` database adapter. Keep field meaning and schema version stable, retain fixture-based golden examples, and add fields compatibly before introducing a new major schema version.
+
+### Ethereum compound execution evidence
+
+Ethereum V4 decoded transactions add `amount_evidence_source` and `lp_fee_credits`. The latter stores fees accrued during LP additions: they are included once in `gross_claims` and explain why settlement transfers differ from LP principal. Verified traces are cached in snapshots with key `execution_trace_v1_<transactionHash>`; immutable receipts remain unchanged. Each dependent valuation keeps its own completeness. Invalid or unavailable traces preserve receipt-only partial amounts and explicit diagnostics.

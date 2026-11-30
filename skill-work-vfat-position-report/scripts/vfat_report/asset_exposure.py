@@ -100,6 +100,12 @@ def build_asset_exposure_days(
                     all_quotes = False
                     reasons.add("historical_asset_usd_unavailable")
                     continue
+                if quote.is_estimated:
+                    estimate_reason = (
+                        f"historical_asset_usd_estimated:{quote.distance_seconds}s"
+                    )
+                    reasons.add(estimate_reason)
+                    day_reasons.add(estimate_reason)
                 component_amount = Decimal(component.raw_amount) / (
                     Decimal(10) ** component.decimals
                 )

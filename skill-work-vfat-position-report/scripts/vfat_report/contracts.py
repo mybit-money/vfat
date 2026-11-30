@@ -121,6 +121,8 @@ class Valuation:
     usd: Decimal | None
     source: str | None = None
     reason: str | None = None
+    is_estimated: bool = field(default=False, metadata={"serialize": False})
+    estimate_reason: str | None = field(default=None, metadata={"serialize": False})
     # Internal adapter contract: prices cannot complete missing amount evidence.
     # Keep schema 1.0's public USD/source/reason representation unchanged.
     evidence_complete: bool = field(default=True, metadata={"serialize": False})
@@ -164,6 +166,12 @@ class DailyAggregate:
     position_value_usd: Decimal | None = None
     daily_position_value_change_usd: Decimal | None = None
     net_claim_usd: Decimal | None = None
+    gross_claim_usd_is_estimated: bool = field(default=False, metadata={"serialize": False})
+    net_compound_usd_is_estimated: bool = field(default=False, metadata={"serialize": False})
+    automation_fee_usd_is_estimated: bool = field(default=False, metadata={"serialize": False})
+    gas_account_debit_usd_is_estimated: bool = field(default=False, metadata={"serialize": False})
+    net_claim_usd_is_estimated: bool = field(default=False, metadata={"serialize": False})
+    realized_apr_is_estimated: bool = field(default=False, metadata={"serialize": False})
     pnl_is_estimated: bool = False
     cumulative_pnl_is_estimated: bool = False
     daily_pnl_is_estimated: bool = False
@@ -534,6 +542,56 @@ def _history_identity(payload: Mapping[str, Any]) -> tuple[Any, ...]:
     )
 
 
+def _activity_raw_counts(payload: Mapping[str, Any]) -> dict[str, int]:
+    source = payload.get("source")
+    if not isinstance(source, Mapping):
+        return {}
+    audit = source.get("activityAudit")
+    if not isinstance(audit, Mapping):
+        return {}
+    fetches = audit.get("positionFetches")
+    if not isinstance(fetches, list):
+        return {}
+
+    counts: dict[str, int] = {}
+    for fetch in fetches:
+        if not isinstance(fetch, Mapping):
+            continue
+        position_id = fetch.get("positionId")
+        raw_count = fetch.get("rawCount")
+        if (
+            not isinstance(position_id, str)
+            or not isinstance(raw_count, int)
+            or isinstance(raw_count, bool)
+            or raw_count < 0
+        ):
+            continue
+        key = position_id.lower()
+        counts[key] = max(counts.get(key, 0), raw_count)
+    return counts
+
+
+def _validate_activity_history_monotonicity(
+    primary: Mapping[str, Any],
+    history: list[Mapping[str, Any]],
+) -> None:
+    current_counts = _activity_raw_counts(primary)
+    previous_counts: dict[str, int] = {}
+    for candidate in history:
+        for position_id, raw_count in _activity_raw_counts(candidate).items():
+            previous_counts[position_id] = max(
+                previous_counts.get(position_id, 0), raw_count
+            )
+
+    for position_id, current_count in current_counts.items():
+        previous_count = previous_counts.get(position_id)
+        if previous_count is not None and current_count < previous_count:
+            raise ValueError(
+                "activity_history_regressed:"
+                f"position={position_id};previous={previous_count};current={current_count}"
+            )
+
+
 def _merge_history_payloads(
     primary_path: Path,
     primary: dict[str, Any],
@@ -550,6 +608,7 @@ def _merge_history_payloads(
             continue
         _validate_activity_audit(candidate, str(candidate_path))
         candidates.append(candidate)
+    _validate_activity_history_monotonicity(primary, candidates)
     candidates.append(primary)
 
     merged = dict(primary)

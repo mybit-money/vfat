@@ -156,6 +156,14 @@ def _aggregate_day(
         if gross_usd is not None and fee_usd is not None and gas_usd is not None
         else None
     )
+    gross_is_estimated = any(item.gross_claim_usd.is_estimated for item in transactions)
+    net_is_estimated = any(item.net_compound_usd.is_estimated for item in transactions)
+    fee_is_estimated = any(item.is_estimated for item in fee_valuations)
+    gas_is_estimated = any(item.gas_account_debit_usd.is_estimated for item in transactions)
+    net_claim_is_estimated = (
+        net_claim_usd is not None
+        and (gross_is_estimated or fee_is_estimated or gas_is_estimated)
+    )
 
     apr: Decimal | None = None
     if daily_capital.average_usd is None:
@@ -201,6 +209,14 @@ def _aggregate_day(
         position_value_usd=daily_capital.position_value_usd,
         daily_position_value_change_usd=daily_capital.daily_position_value_change_usd,
         net_claim_usd=net_claim_usd,
+        gross_claim_usd_is_estimated=gross_is_estimated,
+        net_compound_usd_is_estimated=net_is_estimated,
+        automation_fee_usd_is_estimated=fee_is_estimated,
+        gas_account_debit_usd_is_estimated=gas_is_estimated,
+        net_claim_usd_is_estimated=net_claim_is_estimated,
+        realized_apr_is_estimated=(
+            apr is not None and (net_is_estimated or gas_is_estimated)
+        ),
         pnl_is_estimated=daily_capital.pnl_is_estimated,
         cumulative_pnl_is_estimated=daily_capital.cumulative_pnl_is_estimated,
         daily_pnl_is_estimated=daily_capital.daily_pnl_is_estimated,

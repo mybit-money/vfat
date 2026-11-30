@@ -101,6 +101,22 @@ class AssetExposureTests(unittest.TestCase):
         self.assertIsNone(days[0].total_usd_qualifier)
         self.assertIn("historical_asset_usd_unavailable", days[0].reasons)
 
+    def test_estimated_quote_is_disclosed_on_asset_and_day(self) -> None:
+        point = _point(7, "p1", _component(WHYPE, "WHYPE", 18, 2 * 10**18))
+        unix = int(point.timestamp.timestamp())
+        quote = PriceQuote(
+            WHYPE, unix, unix - 901, Decimal("10"), None, "fixture",
+            is_estimated=True, distance_seconds=901,
+        )
+
+        day = build_asset_exposure_days(
+            (point,), {(WHYPE, unix): quote}, price_token_resolver=str.lower,
+        )[0]
+
+        self.assertEqual(day.assets[0].usd_value, Decimal("20"))
+        self.assertIn("historical_asset_usd_estimated:901s", day.assets[0].reasons)
+        self.assertIn("historical_asset_usd_estimated:901s", day.reasons)
+
     def test_price_requests_are_deduplicated_after_token_normalization(self) -> None:
         points = (
             _point(7, "p1", _component(WHYPE.upper().replace("0X", "0x"), "WHYPE", 18, 1)),

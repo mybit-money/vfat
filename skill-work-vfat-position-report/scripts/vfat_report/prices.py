@@ -25,6 +25,8 @@ class PriceQuote:
     price_usd: Decimal
     confidence: Decimal | None
     source: str
+    is_estimated: bool = False
+    distance_seconds: int = 0
 
 
 class DefiLlamaPriceClient:
@@ -36,12 +38,14 @@ class DefiLlamaPriceClient:
         cache: ReportCache | None = None,
         max_batch_points: int = 50,
         max_distance_seconds: int = 15 * 60,
+        max_estimated_distance_seconds: int = 60 * 60,
     ) -> None:
         self.base_url = base_url.rstrip("/")
         self.transport = transport or _urllib_transport
         self.cache = cache
         self.max_batch_points = max_batch_points
         self.max_distance_seconds = max_distance_seconds
+        self.max_estimated_distance_seconds = max_estimated_distance_seconds
         self.diagnostics: list[str] = []
 
     def get_quotes(
@@ -103,11 +107,16 @@ class DefiLlamaPriceClient:
         )
         quote_timestamp = int(item["timestamp"])
         distance = abs(quote_timestamp - requested_timestamp)
-        if distance > self.max_distance_seconds:
+        if distance > self.max_estimated_distance_seconds:
             self.diagnostics.append(
                 f"price_quote_too_far:{address}:{requested_timestamp}:{distance}"
             )
             return None
+        is_estimated = distance > self.max_distance_seconds
+        if is_estimated:
+            self.diagnostics.append(
+                f"price_quote_estimated:{address}:{requested_timestamp}:{distance}"
+            )
         confidence = item.get("confidence")
         return PriceQuote(
             token_address=address,
@@ -116,6 +125,8 @@ class DefiLlamaPriceClient:
             price_usd=Decimal(str(item["price"])),
             confidence=Decimal(str(confidence)) if confidence is not None else None,
             source="defillama:batchHistorical",
+            is_estimated=is_estimated,
+            distance_seconds=distance,
         )
 
     def _cache_key(self, key: tuple[str, int]) -> str:
@@ -136,6 +147,10 @@ class DefiLlamaPriceClient:
             price_usd=Decimal(str(value["priceUsd"])),
             confidence=Decimal(str(confidence)) if confidence is not None else None,
             source=str(value["source"]),
+            is_estimated=bool(value.get("isEstimated", False)),
+            distance_seconds=int(
+                value.get("distanceSeconds", abs(int(value["quoteTimestamp"]) - key[1]))
+            ),
         )
 
     def _put_cached(self, quote: PriceQuote) -> None:
@@ -148,6 +163,8 @@ class DefiLlamaPriceClient:
                 "priceUsd": str(quote.price_usd),
                 "confidence": str(quote.confidence) if quote.confidence is not None else None,
                 "source": quote.source,
+                "isEstimated": quote.is_estimated,
+                "distanceSeconds": quote.distance_seconds,
             },
         )
 
@@ -220,7 +237,18 @@ def value_transaction(
     else:
         quote = quotes.get((price_token_resolver(native_price_token).lower(), timestamp))
         gas = (
-            Valuation(gas_native * quote.price_usd, source=quote.source)
+            Valuation(
+                gas_native * quote.price_usd,
+                source=(
+                    f"{quote.source}:nearest:{quote.distance_seconds}s"
+                    if quote.is_estimated else quote.source
+                ),
+                is_estimated=quote.is_estimated,
+                estimate_reason=(
+                    f"nearest_price_{quote.distance_seconds}s"
+                    if quote.is_estimated else None
+                ),
+            )
             if quote
             else Valuation(None, reason="historical_native_usd_unavailable")
         )
@@ -251,13 +279,27 @@ def _value_amounts(
         )
     total = Decimal(0)
     sources: set[str] = set()
+    estimated_distances: list[int] = []
     for amount in items:
         quote = quotes.get((price_token_resolver(amount.token_address).lower(), timestamp))
         if quote is None:
             return Valuation(None, reason=missing_reason)
         total += amount.amount * quote.price_usd
-        sources.add(quote.source)
-    return Valuation(total, source=",".join(sorted(sources)))
+        sources.add(
+            f"{quote.source}:nearest:{quote.distance_seconds}s"
+            if quote.is_estimated else quote.source
+        )
+        if quote.is_estimated:
+            estimated_distances.append(quote.distance_seconds)
+    is_estimated = bool(estimated_distances)
+    return Valuation(
+        total,
+        source=",".join(sorted(sources)),
+        is_estimated=is_estimated,
+        estimate_reason=(
+            f"nearest_price_{max(estimated_distances)}s" if is_estimated else None
+        ),
+    )
 
 
 def _unix_timestamp(value: datetime) -> int:

@@ -23,6 +23,7 @@ DRV = "0x9628bba16db41ea7fe1fd84f9ce53bc27c63f59b"
 def _asset(
     address: str, symbol: str, amount: str, usd: str | None,
     positions: tuple[str, ...], qualifier: str = "exact",
+    reasons: tuple[str, ...] = (),
 ) -> AssetExposureAsset:
     decimals = 18
     raw = int(Decimal(amount) * (Decimal(10) ** decimals))
@@ -30,7 +31,7 @@ def _asset(
     return AssetExposureAsset(
         999, address, symbol, decimals, raw, Decimal(amount), qualifier,
         value / Decimal(amount) if value is not None and Decimal(amount) else None,
-        value, positions,
+        value, positions, reasons,
     )
 
 
@@ -107,6 +108,20 @@ class ExposureHtmlTests(unittest.TestCase):
         self.assertIn("Итого", output)
         self.assertIn("WHYPE&lt;script&gt;", output)
         self.assertNotIn("WHYPE<script>", output)
+
+    def test_marks_estimated_asset_usd_yellow(self) -> None:
+        asset = _asset(
+            WHYPE, "WHYPE", "1", "10", ("p1",),
+            reasons=("historical_asset_usd_estimated:901s",),
+        )
+        report = Report(
+            "1.0", datetime(2026, 10, 8, 8, tzinfo=UTC), {}, (), (),
+            Diagnostics((), (), ()), (_day(7, (asset,), "10"),),
+        )
+
+        output = render_html(report)
+
+        self.assertIn('<td class="estimated">≈ 10.00</td>', output)
 
 
 if __name__ == "__main__":

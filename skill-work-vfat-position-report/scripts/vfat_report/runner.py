@@ -85,6 +85,9 @@ def run(arguments: Namespace) -> int:
                 transactions.append(unavailable_transaction(activity, "receipt_unavailable"))
                 continue
             try:
+                prepare = getattr(adapter, "prepare_receipt", None)
+                if callable(prepare):
+                    receipt = prepare(activity, receipt, cache, client)
                 decoded = adapter.decode_receipt(
                     activity, receipt, report_input.positions
                 )
@@ -222,12 +225,14 @@ def _annotate_unavailable(report: Report, unsupported: bool) -> Report:
             days.append(day)
             continue
         changes = {"reasons": tuple(dict.fromkeys((*day.reasons, *sorted(reasons))))}
-        changes["realized_apr_percent"] = None
         blocked_metrics = blocked_by_day.get(day.day, set())
+        if blocked_metrics & {"net_compound_usd", "gas_account_debit_usd"}:
+            changes["realized_apr_percent"] = None
         changes.update({metric: None for metric in blocked_metrics})
         if blocked_metrics & {"gross_claim_usd", "automation_fee_usd", "gas_account_debit_usd"}:
             changes["net_claim_usd"] = None
         if day.day in non_claim_blocked_days:
+            changes["realized_apr_percent"] = None
             changes.update(
                 gross_claim_usd=None, net_compound_usd=None,
                 automation_fee_usd=None, net_claim_usd=None,

@@ -97,7 +97,7 @@ class RunnerAdapterTests(unittest.TestCase):
             endpoints.append(tuple(urls))
             if rpc_factory is not None:
                 return rpc_factory(urls)
-            return type("Rpc", (), {"get_receipt": lambda self, hash: receipt})()
+            return type("Rpc", (), {"get_receipt": lambda self, hash: receipt, "call": lambda self, method, params: None})()
 
         with tempfile.TemporaryDirectory() as temporary:
             args = parse_args([
@@ -171,7 +171,7 @@ class RunnerAdapterTests(unittest.TestCase):
         output, endpoints = self.run_input(data, receipt=receipt)
 
         self.assertEqual(endpoints, [(
-            "https://ethereum-rpc.publicnode.com", "https://eth.llamarpc.com"
+            "https://eth.drpc.org", "https://ethereum-rpc.publicnode.com"
         )])
         self.assertEqual(output["transactions"][0]["chain_id"], 1)
         self.assertEqual(output["transactions"][0]["gross_claims"][0]["token_address"], DRV)
@@ -313,7 +313,7 @@ class RunnerAdapterTests(unittest.TestCase):
         self.assertEqual(tx["automation_fee_usd"]["reason"], "native_fee_unavailable")
         self.assertIsNone(output["days"][0]["gross_claim_usd"])
         self.assertIsNone(output["days"][0]["automation_fee_usd"])
-        self.assertIsNone(output["days"][0]["realized_apr_percent"])
+        self.assertIsNotNone(output["days"][0]["realized_apr_percent"])
         self.assertIn("native_claim_unavailable", output["days"][0]["reasons"])
         self.assertIn("native_fee_unavailable", output["days"][0]["reasons"])
 
@@ -434,7 +434,7 @@ class RunnerAdapterTests(unittest.TestCase):
         )
         self.assertEqual(raw, 149900950242857240585)
         self.assertIsNone(tx["gross_claim_usd"]["usd"])
-        self.assertIsNone(output["days"][0]["realized_apr_percent"])
+        self.assertIsNotNone(output["days"][0]["realized_apr_percent"])
         self.assertIn("unknown_token_decimals", output["days"][0]["reasons"])
         self.assertIn(
             "unknown_token_decimals:0x" + "ab" * 20, tx["warnings"]

@@ -32,15 +32,20 @@ def render_html(report: Report) -> str:
             "positionValue": _number(row.position_value_usd),
             "positionChange": _number(row.daily_position_value_change_usd),
             "netClaim": _number(row.net_claim_usd),
+            "netClaimEstimated": row.net_claim_usd_is_estimated,
             "cumulativePnlEstimated": row.cumulative_pnl_is_estimated,
             "dailyPnlEstimated": row.daily_pnl_is_estimated,
             "positionValueEstimated": row.position_value_is_estimated,
             "positionChangeEstimated": row.daily_position_value_change_is_estimated,
             "status": row.status,
             "claims": _number(row.gross_claim_usd),
+            "claimsEstimated": row.gross_claim_usd_is_estimated,
             "net": _number(row.net_compound_usd),
+            "netEstimated": row.net_compound_usd_is_estimated,
             "fee": _number(row.automation_fee_usd),
+            "feeEstimated": row.automation_fee_usd_is_estimated,
             "gas": _number(row.gas_account_debit_usd),
+            "gasEstimated": row.gas_account_debit_usd_is_estimated,
             "count": row.claim_transaction_count,
         }
         for row in chronological
@@ -49,6 +54,7 @@ def render_html(report: Report) -> str:
     report_json = json.dumps(
         report_to_dict(report), ensure_ascii=False, separators=(",", ":"), sort_keys=True
     ).replace("<", "\\u003c")
+    compound_table = _v4_compound_table(report)
     table = _table(report.days)
     asset_table = _asset_exposure_table(report.asset_exposure_days)
     capital_chart = _capital_apr_chart(chronological)
@@ -61,15 +67,16 @@ def render_html(report: Report) -> str:
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>VFAT Position Report</title>
 <style>
-:root{{--bg:#0d1321;--panel:#151e30;--grid:#33415c;--text:#edf2f4;--muted:#9fb0c8;--capital:#5dd39e;--apr:#ffca3a;--pnl:#63b3ff;--position:#b794f4;--claim:#4fd1c5;--positive:#48c78e;--negative:#ff6b6b}}
+:root{{--bg:#0d1321;--panel:#151e30;--grid:#33415c;--text:#edf2f4;--muted:#9fb0c8;--capital:#5dd39e;--apr:#ffca3a;--pnl:#63b3ff;--position:#b794f4;--claim:#4fd1c5;--positive:#48c78e;--negative:#ff6b6b;--estimated:#ffd166}}
 *{{box-sizing:border-box}}body{{margin:0;background:var(--bg);color:var(--text);font:14px system-ui,sans-serif}}
 main{{max-width:1180px;margin:auto;padding:24px}}h1{{margin:0 0 6px}}h2{{font-size:16px;margin:0 0 12px}}.sub{{color:var(--muted);margin-bottom:20px}}
+a{{color:#8dccff}}#compound-history table{{min-width:1040px}}
 .panel{{background:var(--panel);border-radius:14px;padding:18px;margin-bottom:18px;overflow:auto}}
 .controls{{display:flex;flex-wrap:wrap;gap:18px;margin-bottom:10px}}label{{cursor:pointer}}svg{{min-width:760px;width:100%;height:auto}}
 .grid{{stroke:var(--grid);stroke-width:1}}.axis{{fill:var(--muted);font-size:11px}}.axis-title{{fill:var(--muted);font-size:12px}}
 .capital{{fill:none;stroke:var(--capital);stroke-width:3}}.apr{{fill:none;stroke:var(--apr);stroke-width:3}}.cumulative-pnl{{fill:none;stroke:var(--pnl);stroke-width:3}}
 .bar.positive{{fill:var(--positive)}}.bar.negative{{fill:var(--negative)}}.average{{fill:none;stroke-width:1.5;stroke-dasharray:7 5;opacity:.9}}
-.bar.position-change{{opacity:.72;stroke:var(--position);stroke-width:1.5}}.bar.net-claim{{fill:var(--claim)}}[data-estimated="true"]{{stroke:#fff;stroke-width:1.5;stroke-dasharray:4 3}}
+.bar.position-change{{opacity:.72;stroke:var(--position);stroke-width:1.5}}.bar.net-claim{{fill:var(--claim)}}[data-estimated="true"]{{fill:var(--estimated);stroke:var(--estimated);stroke-width:1.5;stroke-dasharray:4 3}}td.estimated{{color:var(--estimated);font-weight:600}}
 .average-label{{font-size:11px;font-weight:600}}.current-marker{{stroke:var(--muted);opacity:.55}}.hover-guide{{stroke:#fff;opacity:0;pointer-events:none}}
 .hover-target{{fill:transparent;cursor:crosshair}}
 #tooltip{{position:fixed;display:none;z-index:10;pointer-events:none;background:#05080f;border:1px solid var(--grid);padding:9px;border-radius:8px;white-space:pre-line}}
@@ -105,6 +112,7 @@ tr.asset-total td{{font-weight:700;border-top:1px solid var(--grid)}}
 </div>
 {claims_chart}
 </section>
+{compound_table}
 <section class="panel">{table}</section>
 {asset_table}
 <div id="tooltip"></div>
@@ -127,7 +135,7 @@ document.querySelectorAll('.hover-target').forEach(target=>{{
     const row=rows[+target.dataset.i];
     document.querySelectorAll('.hover-guide').forEach(guide=>{{guide.setAttribute('x1',target.dataset.x);guide.setAttribute('x2',target.dataset.x);guide.style.opacity='.7';}});
     tip.style.display='block';tip.style.left=(event.clientX+12)+'px';tip.style.top=(event.clientY+12)+'px';
-    tip.textContent=`${{row.date}}\nСтоимость позиций: ${{estimatedMoney(row.positionValue,row.positionValueEstimated)}}\nΔ стоимости: ${{estimatedMoney(row.positionChange,row.positionChangeEstimated)}}\nPnL накопленный: ${{estimatedMoney(row.cumulativePnl,row.cumulativePnlEstimated)}}\nPnL за день: ${{estimatedMoney(row.dailyPnl,row.dailyPnlEstimated)}}\nЧистый claim: ${{money(row.netClaim)}}\nКапитал средний: ${{money(row.capital)}}\nAPR: ${{value(row.apr,'%')}}\nGross: ${{money(row.claims)}}\nNet compound: ${{money(row.net)}}\nVFAT fee: ${{money(row.fee)}}\nGas account: ${{money(row.gas)}}\nКлеймов: ${{row.count}}`;
+    tip.textContent=`${{row.date}}\nСтоимость позиций: ${{estimatedMoney(row.positionValue,row.positionValueEstimated)}}\nΔ стоимости: ${{estimatedMoney(row.positionChange,row.positionChangeEstimated)}}\nPnL накопленный: ${{estimatedMoney(row.cumulativePnl,row.cumulativePnlEstimated)}}\nPnL за день: ${{estimatedMoney(row.dailyPnl,row.dailyPnlEstimated)}}\nЧистый claim: ${{estimatedMoney(row.netClaim,row.netClaimEstimated)}}\nКапитал средний: ${{money(row.capital)}}\nAPR: ${{value(row.apr,'%')}}\nGross: ${{estimatedMoney(row.claims,row.claimsEstimated)}}\nNet compound: ${{estimatedMoney(row.net,row.netEstimated)}}\nVFAT fee: ${{estimatedMoney(row.fee,row.feeEstimated)}}\nGas account: ${{estimatedMoney(row.gas,row.gasEstimated)}}\nКлеймов: ${{row.count}}`;
   }});
   target.addEventListener('mouseleave',()=>{{tip.style.display='none';document.querySelectorAll('.hover-guide').forEach(guide=>guide.style.opacity='0');}});
 }});
@@ -193,7 +201,10 @@ def _claims_chart(rows: list[DailyAggregate]) -> str:
     claims = [row.net_claim_usd for row in rows]
     scale = _scale(claims, include_zero=True)
     average = _completed_average(rows, "net_claim_usd")
-    bars = _bar_markup(claims, scale, extra_class="net-claim")
+    bars = _bar_markup(
+        claims, scale, extra_class="net-claim",
+        estimated=[row.net_claim_usd_is_estimated for row in rows],
+    )
     return f"""<svg data-chart="claims" viewBox="0 0 {WIDTH} {HEIGHT}" role="img" aria-label="Чистые claims по дням">
 {_grid_and_axes(rows, scale, scale, "Чистый claim, USD", "Чистый claim, USD", "net-claim", "net-claim")}
 <g id="net-claim-series">{bars}</g>
@@ -385,14 +396,26 @@ def _table(rows: tuple[DailyAggregate, ...]) -> str:
             or row.daily_position_value_change_is_estimated
         ):
             estimates.append("стоимость")
+        if any((
+            row.gross_claim_usd_is_estimated,
+            row.net_compound_usd_is_estimated,
+            row.automation_fee_usd_is_estimated,
+            row.gas_account_debit_usd_is_estimated,
+            row.net_claim_usd_is_estimated,
+            row.realized_apr_is_estimated,
+        )):
+            estimates.append("историческая цена")
         status = row.status + (" · предварительно" if row.status == "partial" else "")
         if estimates:
             status += " · оценка: " + ", ".join(estimates)
         cells = (
             row.day.isoformat(), _format(row.average_capital_usd),
-            _format(row.gross_claim_usd), _format(row.realized_apr_percent, "%"),
-            _format(row.net_compound_usd), _format(row.automation_fee_usd),
-            _format(row.gas_account_debit_usd), str(row.claim_transaction_count),
+            _format(row.gross_claim_usd, estimated=row.gross_claim_usd_is_estimated),
+            _format(row.realized_apr_percent, "%", estimated=row.realized_apr_is_estimated),
+            _format(row.net_compound_usd, estimated=row.net_compound_usd_is_estimated),
+            _format(row.automation_fee_usd, estimated=row.automation_fee_usd_is_estimated),
+            _format(row.gas_account_debit_usd, estimated=row.gas_account_debit_usd_is_estimated),
+            str(row.claim_transaction_count),
             _format(row.position_value_usd, estimated=row.position_value_is_estimated),
             _format(
                 row.daily_position_value_change_usd,
@@ -403,10 +426,25 @@ def _table(rows: tuple[DailyAggregate, ...]) -> str:
                 estimated=row.cumulative_pnl_is_estimated,
             ),
             _format(row.daily_pnl_usd, estimated=row.daily_pnl_is_estimated),
-            _format(row.net_claim_usd),
+            _format(row.net_claim_usd, estimated=row.net_claim_usd_is_estimated),
             rewards, status,
         )
-        body.append(f'<tr class="{row.status}">' + "".join(f"<td>{html.escape(value)}</td>" for value in cells) + "</tr>")
+        estimated_indexes = {
+            index for index, estimated in enumerate((
+                False, False, row.gross_claim_usd_is_estimated,
+                row.realized_apr_is_estimated, row.net_compound_usd_is_estimated,
+                row.automation_fee_usd_is_estimated,
+                row.gas_account_debit_usd_is_estimated, False, False, False,
+                False, False, row.net_claim_usd_is_estimated, False, False,
+            )) if estimated
+        }
+        body.append(
+            f'<tr class="{row.status}">' + "".join(
+                f'<td class="estimated">{html.escape(value)}</td>'
+                if index in estimated_indexes else f"<td>{html.escape(value)}</td>"
+                for index, value in enumerate(cells)
+            ) + "</tr>"
+        )
     return f"<table><thead><tr>{head}</tr></thead><tbody>{''.join(body)}</tbody></table>"
 
 
@@ -425,8 +463,13 @@ def _asset_exposure_table(days) -> str:
         for asset in day.assets:
             prefix = "≥ " if asset.amount_qualifier == "lower_bound" else ""
             quantity = prefix + _decimal_text(asset.amount)
+            is_estimated = any(
+                reason.startswith("historical_asset_usd_estimated:")
+                for reason in asset.reasons
+            )
+            estimate_prefix = "≈ " if is_estimated else ""
             usd = (
-                prefix + f"{asset.usd_value:.2f}"
+                estimate_prefix + prefix + f"{asset.usd_value:.2f}"
                 if asset.usd_value is not None
                 else "нет данных"
             )
@@ -434,7 +477,12 @@ def _asset_exposure_table(days) -> str:
             cells = (day_label, symbol, quantity, usd)
             rows.append(
                 f'<tr class="{day.status}">'
-                + "".join(f"<td>{html.escape(value)}</td>" for value in cells)
+                + "".join(
+                    f'<td class="estimated">{html.escape(value)}</td>'
+                    if is_estimated and index == 3
+                    else f"<td>{html.escape(value)}</td>"
+                    for index, value in enumerate(cells)
+                )
                 + "</tr>"
             )
         total_prefix = "≥ " if day.total_usd_qualifier == "lower_bound" else ""
@@ -482,3 +530,38 @@ def _compact(value: Decimal) -> str:
 
 def _number(value: Decimal | None) -> float | None:
     return float(value) if value is not None else None
+
+def _v4_compound_table(report):
+    from datetime import timedelta, timezone
+    transactions = [t for t in report.transactions if t.chain_id == 1
+                    and hasattr(t, 'amount_evidence_source')
+                    and t.action_type.lower() in ('compound', 'compounded')]
+    if not transactions:
+        return ''
+    def component(amounts, valuation):
+        tokens = '<br>'.join(
+            '<span title="raw: '+str(a.raw_amount)+'">'+
+            html.escape(format(Decimal(a.raw_amount)/Decimal(10**a.decimals), '.9f')+
+                        ' '+(a.symbol or a.token_address))+'</span>' for a in amounts)
+        complete = valuation.evidence_complete
+        label = 'полная сумма' if complete else 'известная часть'
+        usd = '—' if valuation.usd is None else '≈ $'+format(valuation.usd, '.2f')
+        return (tokens or ('0' if complete else '—'))+'<br><b>'+usd+'</b><br><small>'+label+'</small>'
+    rows=[]
+    for t in sorted(transactions,key=lambda t:t.timestamp,reverse=True):
+        tx=html.escape(t.transaction_hash)
+        msk=t.timestamp.astimezone(timezone(timedelta(hours=3))).strftime('%d.%m %H:%M:%S')
+        utc=t.timestamp.astimezone(timezone.utc).strftime('%d.%m %H:%M:%S')
+        source='Трассировка + квитанция' if t.amount_evidence_source else 'Квитанция'
+        rows.append('<tr data-compound-tx="'+tx+'"><td>'+msk+'<br><small>'+utc+' UTC</small></td>'+
+            '<td>'+component(t.lp_additions,t.net_compound_usd)+'</td>'+
+            '<td>'+component(t.gross_claims,t.gross_claim_usd)+'</td>'+
+            '<td>'+component(t.automation_fees,t.automation_fee_usd)+'</td>'+
+            '<td>'+source+'<br><a href="https://etherscan.io/tx/'+tx+'" target="_blank" rel="noopener">Транзакция ↗</a></td></tr>')
+    return ('<section class="panel" id="compound-history"><h2>История компаундов · ETH/DRV</h2>'
+            '<p>Суммы токенов — из исполнения контракта; USD — историческая оценка DefiLlama. '
+            'Добавление в LP уже после VFAT fee. Gross включает комиссии пула, зачтённые при добавлении '
+            'ликвидности (lp_fee_credits в JSON). APR использует Net compound минус Gas account; '
+            'network gas плательщика показывается отдельно в JSON и повторно не вычитается.</p>'
+            '<table><thead><tr><th>Время МСК / UTC</th><th>Добавлено в LP</th><th>Собрано gross</th>'
+            '<th>VFAT fee</th><th>Источник</th></tr></thead><tbody>'+''.join(rows)+'</tbody></table></section>')
