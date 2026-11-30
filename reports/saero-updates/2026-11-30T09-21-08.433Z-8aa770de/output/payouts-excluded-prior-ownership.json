@@ -1,0 +1,410 @@
+[
+  {
+    "chainId": 8453,
+    "tx": "0x047401e2c196bfde3e159d13fed2ffb97beacd568751b6dcf4ed3e46daf26370",
+    "logIndex": 71,
+    "tokenId": "16496",
+    "timestamp": 1794887903,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0x047401e2c196bfde3e159d13fed2ffb97beacd568751b6dcf4ed3e46daf26370",
+    "logIndex": 73,
+    "tokenId": "16496",
+    "timestamp": 1794887903,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0x5a11f573127048ce185e9aeec42b9ab7644c3a4157389f40fffbde4481eb911c",
+    "logIndex": 11,
+    "tokenId": "8540",
+    "timestamp": 1794725820,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0x5a11f573127048ce185e9aeec42b9ab7644c3a4157389f40fffbde4481eb911c",
+    "logIndex": 13,
+    "tokenId": "8540",
+    "timestamp": 1794725820,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0x385ebb124f57203e8c915982443659b12f327d8016633b3d766863115f151743",
+    "logIndex": 67,
+    "tokenId": "8540",
+    "timestamp": 1794901390,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0x385ebb124f57203e8c915982443659b12f327d8016633b3d766863115f151743",
+    "logIndex": 69,
+    "tokenId": "8540",
+    "timestamp": 1794901390,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0x1e1516957139d75c064049e02a6eaa900dd8ae372d688cd20236bdc4d5fe4924",
+    "logIndex": 95,
+    "tokenId": "8540",
+    "timestamp": 1795094709,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0x1e1516957139d75c064049e02a6eaa900dd8ae372d688cd20236bdc4d5fe4924",
+    "logIndex": 97,
+    "tokenId": "8540",
+    "timestamp": 1795094709,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0x4d4e186d3858ccef7359c67c5c82b81d9e24079128c8b477189912bff2c8c7c1",
+    "logIndex": 238,
+    "tokenId": "8540",
+    "timestamp": 1795105817,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0x4d4e186d3858ccef7359c67c5c82b81d9e24079128c8b477189912bff2c8c7c1",
+    "logIndex": 240,
+    "tokenId": "8540",
+    "timestamp": 1795105817,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0x56bdd313ecaa75b8345871942ec7ff4c9086be259ce957ac4c9cf7d539ce5f79",
+    "logIndex": 52,
+    "tokenId": "16496",
+    "timestamp": 1795196530,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0x56bdd313ecaa75b8345871942ec7ff4c9086be259ce957ac4c9cf7d539ce5f79",
+    "logIndex": 54,
+    "tokenId": "16496",
+    "timestamp": 1795196530,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0x047401e2c196bfde3e159d13fed2ffb97beacd568751b6dcf4ed3e46daf26370",
+    "logIndex": 82,
+    "tokenId": "16496",
+    "timestamp": 1794887903,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0x047401e2c196bfde3e159d13fed2ffb97beacd568751b6dcf4ed3e46daf26370",
+    "logIndex": 84,
+    "tokenId": "16496",
+    "timestamp": 1794887903,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0xc06d444c44f523c7093187bb391b46cade9e2c9cc07791d70c1f03e71a0163f4",
+    "logIndex": 683,
+    "tokenId": "8540",
+    "timestamp": 1793259035,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0xc06d444c44f523c7093187bb391b46cade9e2c9cc07791d70c1f03e71a0163f4",
+    "logIndex": 685,
+    "tokenId": "8540",
+    "timestamp": 1793259035,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0x258cafd0cd315ad69ce980a0d8ea3c0da73ef4011c03cdf725b1b2fc8a2d4fdf",
+    "logIndex": 306,
+    "tokenId": "8540",
+    "timestamp": 1793862605,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0x258cafd0cd315ad69ce980a0d8ea3c0da73ef4011c03cdf725b1b2fc8a2d4fdf",
+    "logIndex": 308,
+    "tokenId": "8540",
+    "timestamp": 1793862605,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0x222fa58eb901deb37c5c274e555846a4f5a360cfe18b6d9049fc801272857a1e",
+    "logIndex": 19,
+    "tokenId": "8540",
+    "timestamp": 1794032147,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0x222fa58eb901deb37c5c274e555846a4f5a360cfe18b6d9049fc801272857a1e",
+    "logIndex": 21,
+    "tokenId": "8540",
+    "timestamp": 1794032147,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0xf398bbe517803365ee5d156ec2f8d432cc27a816ceb770daee695a474e032927",
+    "logIndex": 14,
+    "tokenId": "8540",
+    "timestamp": 1794379243,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0xf398bbe517803365ee5d156ec2f8d432cc27a816ceb770daee695a474e032927",
+    "logIndex": 16,
+    "tokenId": "8540",
+    "timestamp": 1794379243,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0xf3def491d1aaff47d2b6a4d94965b4b035db0512185f58eb32f06f3b5d15f9a7",
+    "logIndex": 53,
+    "tokenId": "8540",
+    "timestamp": 1794551695,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0xf3def491d1aaff47d2b6a4d94965b4b035db0512185f58eb32f06f3b5d15f9a7",
+    "logIndex": 55,
+    "tokenId": "8540",
+    "timestamp": 1794551695,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0x1e1516957139d75c064049e02a6eaa900dd8ae372d688cd20236bdc4d5fe4924",
+    "logIndex": 100,
+    "tokenId": "8540",
+    "timestamp": 1795094709,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0x1e1516957139d75c064049e02a6eaa900dd8ae372d688cd20236bdc4d5fe4924",
+    "logIndex": 102,
+    "tokenId": "8540",
+    "timestamp": 1795094709,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0x047401e2c196bfde3e159d13fed2ffb97beacd568751b6dcf4ed3e46daf26370",
+    "logIndex": 77,
+    "tokenId": "16496",
+    "timestamp": 1794887903,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0x047401e2c196bfde3e159d13fed2ffb97beacd568751b6dcf4ed3e46daf26370",
+    "logIndex": 79,
+    "tokenId": "16496",
+    "timestamp": 1794887903,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0x56bdd313ecaa75b8345871942ec7ff4c9086be259ce957ac4c9cf7d539ce5f79",
+    "logIndex": 62,
+    "tokenId": "16496",
+    "timestamp": 1795196530,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0x56bdd313ecaa75b8345871942ec7ff4c9086be259ce957ac4c9cf7d539ce5f79",
+    "logIndex": 64,
+    "tokenId": "16496",
+    "timestamp": 1795196530,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0x047401e2c196bfde3e159d13fed2ffb97beacd568751b6dcf4ed3e46daf26370",
+    "logIndex": 48,
+    "tokenId": "16496",
+    "timestamp": 1794887903,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0x047401e2c196bfde3e159d13fed2ffb97beacd568751b6dcf4ed3e46daf26370",
+    "logIndex": 50,
+    "tokenId": "16496",
+    "timestamp": 1794887903,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0x56bdd313ecaa75b8345871942ec7ff4c9086be259ce957ac4c9cf7d539ce5f79",
+    "logIndex": 57,
+    "tokenId": "16496",
+    "timestamp": 1795196530,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0x56bdd313ecaa75b8345871942ec7ff4c9086be259ce957ac4c9cf7d539ce5f79",
+    "logIndex": 59,
+    "tokenId": "16496",
+    "timestamp": 1795196530,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0x047401e2c196bfde3e159d13fed2ffb97beacd568751b6dcf4ed3e46daf26370",
+    "logIndex": 61,
+    "tokenId": "16496",
+    "timestamp": 1794887903,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0x047401e2c196bfde3e159d13fed2ffb97beacd568751b6dcf4ed3e46daf26370",
+    "logIndex": 63,
+    "tokenId": "16496",
+    "timestamp": 1794887903,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0x56bdd313ecaa75b8345871942ec7ff4c9086be259ce957ac4c9cf7d539ce5f79",
+    "logIndex": 75,
+    "tokenId": "16496",
+    "timestamp": 1795196530,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0x56bdd313ecaa75b8345871942ec7ff4c9086be259ce957ac4c9cf7d539ce5f79",
+    "logIndex": 77,
+    "tokenId": "16496",
+    "timestamp": 1795196530,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0x258cafd0cd315ad69ce980a0d8ea3c0da73ef4011c03cdf725b1b2fc8a2d4fdf",
+    "logIndex": 319,
+    "tokenId": "8540",
+    "timestamp": 1793862605,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0x258cafd0cd315ad69ce980a0d8ea3c0da73ef4011c03cdf725b1b2fc8a2d4fdf",
+    "logIndex": 321,
+    "tokenId": "8540",
+    "timestamp": 1793862605,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0x222fa58eb901deb37c5c274e555846a4f5a360cfe18b6d9049fc801272857a1e",
+    "logIndex": 30,
+    "tokenId": "8540",
+    "timestamp": 1794032147,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0x047401e2c196bfde3e159d13fed2ffb97beacd568751b6dcf4ed3e46daf26370",
+    "logIndex": 66,
+    "tokenId": "16496",
+    "timestamp": 1794887903,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0x047401e2c196bfde3e159d13fed2ffb97beacd568751b6dcf4ed3e46daf26370",
+    "logIndex": 68,
+    "tokenId": "16496",
+    "timestamp": 1794887903,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0x4d4e186d3858ccef7359c67c5c82b81d9e24079128c8b477189912bff2c8c7c1",
+    "logIndex": 251,
+    "tokenId": "8540",
+    "timestamp": 1795105817,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0x4d4e186d3858ccef7359c67c5c82b81d9e24079128c8b477189912bff2c8c7c1",
+    "logIndex": 253,
+    "tokenId": "8540",
+    "timestamp": 1795105817,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0x2ac3d2e98b44fe466a385957aa93355d4d22c5c78a7afe70357a21bcfc9a46a3",
+    "logIndex": 44,
+    "tokenId": "8540",
+    "timestamp": 1795116655,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0x2ac3d2e98b44fe466a385957aa93355d4d22c5c78a7afe70357a21bcfc9a46a3",
+    "logIndex": 46,
+    "tokenId": "8540",
+    "timestamp": 1795116655,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0x6c3d496bc42d9e4af827d3daa1ee86290cc2c8ad08f6dab571bb9e06ffd8d92f",
+    "logIndex": 76,
+    "tokenId": "8540",
+    "timestamp": 1795155163,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0x6c3d496bc42d9e4af827d3daa1ee86290cc2c8ad08f6dab571bb9e06ffd8d92f",
+    "logIndex": 78,
+    "tokenId": "8540",
+    "timestamp": 1795155163,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0x64f712fb0e21a6de5378b207930b6562a249552f24ef9a1a54345fa559a81a4d",
+    "logIndex": 33,
+    "tokenId": "8540",
+    "timestamp": 1795174580,
+    "reason": "Before wallet acquisition"
+  },
+  {
+    "chainId": 8453,
+    "tx": "0x64f712fb0e21a6de5378b207930b6562a249552f24ef9a1a54345fa559a81a4d",
+    "logIndex": 35,
+    "tokenId": "8540",
+    "timestamp": 1795174580,
+    "reason": "Before wallet acquisition"
+  }
+]

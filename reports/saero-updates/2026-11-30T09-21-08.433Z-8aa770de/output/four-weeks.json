@@ -1,0 +1,525 @@
+{
+  "wallet": "0x330d2a845d2df4e329034d72719c7c53f9c1f87a",
+  "snapshot": {
+    "blockNumber": "64200679",
+    "at": "2026-11-30T09:21:51.000Z",
+    "arcBlock": "0x2054d36"
+  },
+  "requestedDays": 28,
+  "fromUtc": "2026-11-02T09:21:51.000Z",
+  "toUtc": "2026-11-30T09:21:51.000Z",
+  "claimedUsd": 746.2930567719247,
+  "capitalUsdSeconds": 155652716223.54633,
+  "aprPct": 15.12026157292278,
+  "payoutCount": 297,
+  "positions": [
+    {
+      "tokenId": "4932",
+      "aero": "8833.666036265111389565",
+      "claimedUsd": 85.75868195885246,
+      "days": 28,
+      "capitalUsdSeconds": 16189238286.752346,
+      "averageCapitalUsd": 6691.980111918132,
+      "roiPct": 1.281514298079277,
+      "aprPct": 16.705454242819144
+    },
+    {
+      "tokenId": "4961",
+      "aero": "16451.062554565124499486",
+      "claimedUsd": 144.29605726034214,
+      "days": 28,
+      "capitalUsdSeconds": 32667415401.969086,
+      "averageCapitalUsd": 13503.395916819232,
+      "roiPct": 1.06859088002162,
+      "aprPct": 13.929845400281831
+    },
+    {
+      "tokenId": "4978",
+      "aero": "20604.87175644261109031",
+      "claimedUsd": 213.39976877890933,
+      "days": 28,
+      "capitalUsdSeconds": 40914974087.061905,
+      "averageCapitalUsd": 16912.605029374135,
+      "roiPct": 1.2617794148699892,
+      "aprPct": 16.448195943840936
+    },
+    {
+      "tokenId": "4993",
+      "aero": "21785.447548798638781149",
+      "claimedUsd": 163.98923337881502,
+      "days": 28,
+      "capitalUsdSeconds": 43259064681.68939,
+      "averageCapitalUsd": 17881.55782146552,
+      "roiPct": 0.9170858323202565,
+      "aprPct": 11.954868885603343
+    },
+    {
+      "tokenId": "5000",
+      "aero": "3251.272947432096695941",
+      "claimedUsd": 28.536831991824627,
+      "days": 28,
+      "capitalUsdSeconds": 6455887281.16671,
+      "averageCapitalUsd": 2668.6042002177205,
+      "roiPct": 1.0693542335538715,
+      "aprPct": 13.939796258827254
+    },
+    {
+      "tokenId": "20188",
+      "aero": "6473.001475918803541152",
+      "claimedUsd": 69.38095750425028,
+      "days": 28,
+      "capitalUsdSeconds": 10948344502.968954,
+      "averageCapitalUsd": 4525.605366637299,
+      "roiPct": 1.5330757298399402,
+      "aprPct": 19.984737192556363
+    },
+    {
+      "tokenId": "25558",
+      "aero": "2897.30635412169474259",
+      "claimedUsd": 14.096169485125676,
+      "days": 16.523229166666667,
+      "capitalUsdSeconds": 1763033225.1453917,
+      "averageCapitalUsd": 1234.9569770569854,
+      "roiPct": 1.1414300050126547,
+      "aprPct": 25.21431783262416
+    },
+    {
+      "tokenId": "8540",
+      "aero": "3140.677676028219242042",
+      "claimedUsd": 10.785515542080192,
+      "days": 9.695659722222222,
+      "capitalUsdSeconds": 1000239008.7743855,
+      "averageCapitalUsd": 1194.0229660493676,
+      "roiPct": 0.9032921349717372,
+      "aprPct": 34.00507430237221
+    },
+    {
+      "tokenId": "16496",
+      "aero": "7898.945675932371057592",
+      "claimedUsd": 16.049840871724903,
+      "days": 9.458506944444444,
+      "capitalUsdSeconds": 2454519748.018154,
+      "averageCapitalUsd": 3003.5177377044647,
+      "roiPct": 0.5343681067784042,
+      "aprPct": 20.62105151687592
+    }
+  ],
+  "pendingUsd": 0.08622467567555173,
+  "totalEarnedUsd": null,
+  "totalEarnedAprPct": null,
+  "allCreatedInWindow": false,
+  "weeks": [
+    {
+      "fromUtc": "2026-11-02T09:21:51.000Z",
+      "toUtc": "2026-11-09T09:21:51.000Z",
+      "claimedUsd": 239.42823066707,
+      "capitalUsdSeconds": 37492922833.414276,
+      "aprPct": 20.13875716189163,
+      "payoutCount": 65,
+      "positions": [
+        {
+          "tokenId": "4932",
+          "aero": "8833.666036265111389565",
+          "claimedUsd": 29.419801676107056,
+          "days": 7,
+          "capitalUsdSeconds": 3931501344.7002587,
+          "averageCapitalUsd": 6500.498255126089,
+          "roiPct": 0.4525776413047649,
+          "aprPct": 23.5986912966056
+        },
+        {
+          "tokenId": "4961",
+          "aero": "16451.062554565124499486",
+          "claimedUsd": 57.75471005860077,
+          "days": 7,
+          "capitalUsdSeconds": 8166853850.492271,
+          "averageCapitalUsd": 13503.395916819232,
+          "roiPct": 0.42770507814752035,
+          "aprPct": 22.301764789120703
+        },
+        {
+          "tokenId": "4978",
+          "aero": "20604.87175644261109031",
+          "claimedUsd": 76.16170283312697,
+          "days": 7,
+          "capitalUsdSeconds": 10228743521.765476,
+          "averageCapitalUsd": 16912.605029374135,
+          "roiPct": 0.4503250841656141,
+          "aprPct": 23.48123653149274
+        },
+        {
+          "tokenId": "4993",
+          "aero": "21785.447548798638781149",
+          "claimedUsd": 41.574205547106295,
+          "days": 7,
+          "capitalUsdSeconds": 10814766170.422348,
+          "averageCapitalUsd": 17881.55782146552,
+          "roiPct": 0.2324976714120481,
+          "aprPct": 12.123092866485363
+        },
+        {
+          "tokenId": "5000",
+          "aero": "3251.272947432096695941",
+          "claimedUsd": 7.12986822408142,
+          "days": 7,
+          "capitalUsdSeconds": 1613971820.2916775,
+          "averageCapitalUsd": 2668.6042002177205,
+          "roiPct": 0.2671759350262479,
+          "aprPct": 13.931316612082925
+        },
+        {
+          "tokenId": "20188",
+          "aero": "6473.001475918803541152",
+          "claimedUsd": 27.387942328047462,
+          "days": 7,
+          "capitalUsdSeconds": 2737086125.7422385,
+          "averageCapitalUsd": 4525.605366637299,
+          "roiPct": 0.6051774317299294,
+          "aprPct": 31.555680368774887
+        },
+        {
+          "tokenId": "25558",
+          "aero": "2897.30635412169474259",
+          "claimedUsd": 0,
+          "days": 0,
+          "capitalUsdSeconds": 0,
+          "averageCapitalUsd": null,
+          "roiPct": null,
+          "aprPct": null
+        },
+        {
+          "tokenId": "8540",
+          "aero": "3140.677676028219242042",
+          "claimedUsd": 0,
+          "days": 0,
+          "capitalUsdSeconds": 0,
+          "averageCapitalUsd": null,
+          "roiPct": null,
+          "aprPct": null
+        },
+        {
+          "tokenId": "16496",
+          "aero": "7898.945675932371057592",
+          "claimedUsd": 0,
+          "days": 0,
+          "capitalUsdSeconds": 0,
+          "averageCapitalUsd": null,
+          "roiPct": null,
+          "aprPct": null
+        }
+      ]
+    },
+    {
+      "fromUtc": "2026-11-09T09:21:51.000Z",
+      "toUtc": "2026-11-16T09:21:51.000Z",
+      "claimedUsd": 172.292531362644,
+      "capitalUsdSeconds": 37762152099.11154,
+      "aprPct": 14.388526519335155,
+      "payoutCount": 43,
+      "positions": [
+        {
+          "tokenId": "4932",
+          "aero": "8833.666036265111389565",
+          "claimedUsd": 18.755956895069136,
+          "days": 7,
+          "capitalUsdSeconds": 3931501344.7002587,
+          "averageCapitalUsd": 6500.498255126089,
+          "roiPct": 0.28853106575759446,
+          "aprPct": 15.044834143074569
+        },
+        {
+          "tokenId": "4961",
+          "aero": "16451.062554565124499486",
+          "claimedUsd": 27.311507117553678,
+          "days": 7,
+          "capitalUsdSeconds": 8166853850.492271,
+          "averageCapitalUsd": 13503.395916819232,
+          "roiPct": 0.2022565826092359,
+          "aprPct": 10.546236093195873
+        },
+        {
+          "tokenId": "4978",
+          "aero": "20604.87175644261109031",
+          "claimedUsd": 48.5692261911507,
+          "days": 7,
+          "capitalUsdSeconds": 10228743521.765476,
+          "averageCapitalUsd": 16912.605029374135,
+          "roiPct": 0.2871776766902245,
+          "aprPct": 14.974264570275992
+        },
+        {
+          "tokenId": "4993",
+          "aero": "21785.447548798638781149",
+          "claimedUsd": 53.29223365019378,
+          "days": 7,
+          "capitalUsdSeconds": 10814766170.422348,
+          "averageCapitalUsd": 17881.55782146552,
+          "roiPct": 0.2980290318230568,
+          "aprPct": 15.540085230773672
+        },
+        {
+          "tokenId": "5000",
+          "aero": "3251.272947432096695941",
+          "claimedUsd": 7.66580310570599,
+          "days": 7,
+          "capitalUsdSeconds": 1613971820.2916775,
+          "averageCapitalUsd": 2668.6042002177205,
+          "roiPct": 0.28725890130430615,
+          "aprPct": 14.978499853724534
+        },
+        {
+          "tokenId": "20188",
+          "aero": "6473.001475918803541152",
+          "claimedUsd": 15.036310574146281,
+          "days": 7,
+          "capitalUsdSeconds": 2737086125.7422385,
+          "averageCapitalUsd": 4525.605366637299,
+          "roiPct": 0.3322497070777261,
+          "aprPct": 17.324449011910005
+        },
+        {
+          "tokenId": "25558",
+          "aero": "2897.30635412169474259",
+          "claimedUsd": 1.6614938288244638,
+          "days": 2.523229166666667,
+          "capitalUsdSeconds": 269229265.6972622,
+          "averageCapitalUsd": 1234.9569770569854,
+          "roiPct": 0.13453860010443072,
+          "aprPct": 19.46180302877122
+        },
+        {
+          "tokenId": "8540",
+          "aero": "3140.677676028219242042",
+          "claimedUsd": 0,
+          "days": 0,
+          "capitalUsdSeconds": 0,
+          "averageCapitalUsd": null,
+          "roiPct": null,
+          "aprPct": null
+        },
+        {
+          "tokenId": "16496",
+          "aero": "7898.945675932371057592",
+          "claimedUsd": 0,
+          "days": 0,
+          "capitalUsdSeconds": 0,
+          "averageCapitalUsd": null,
+          "roiPct": null,
+          "aprPct": null
+        }
+      ]
+    },
+    {
+      "fromUtc": "2026-11-16T09:21:51.000Z",
+      "toUtc": "2026-11-23T09:21:51.000Z",
+      "claimedUsd": 126.0426014735384,
+      "capitalUsdSeconds": 39375571655.58048,
+      "aprPct": 10.094785454387605,
+      "payoutCount": 132,
+      "positions": [
+        {
+          "tokenId": "4932",
+          "aero": "8833.666036265111389565",
+          "claimedUsd": 14.149878399251184,
+          "days": 7,
+          "capitalUsdSeconds": 4154083445.8855324,
+          "averageCapitalUsd": 6868.524216080576,
+          "roiPct": 0.20601046096807107,
+          "aprPct": 10.741974036192277
+        },
+        {
+          "tokenId": "4961",
+          "aero": "16451.062554565124499486",
+          "claimedUsd": 17.863374452534828,
+          "days": 7,
+          "capitalUsdSeconds": 8166853850.492271,
+          "averageCapitalUsd": 13503.395916819232,
+          "roiPct": 0.13228801527092157,
+          "aprPct": 6.897875081983768
+        },
+        {
+          "tokenId": "4978",
+          "aero": "20604.87175644261109031",
+          "claimedUsd": 34.28523103239917,
+          "days": 7,
+          "capitalUsdSeconds": 10228743521.765476,
+          "averageCapitalUsd": 16912.605029374135,
+          "roiPct": 0.2027199888654168,
+          "aprPct": 10.57039941941102
+        },
+        {
+          "tokenId": "4993",
+          "aero": "21785.447548798638781149",
+          "claimedUsd": 30.178125891857718,
+          "days": 7,
+          "capitalUsdSeconds": 10814766170.422348,
+          "averageCapitalUsd": 17881.55782146552,
+          "roiPct": 0.1687667606657349,
+          "aprPct": 8.799981091856177
+        },
+        {
+          "tokenId": "5000",
+          "aero": "3251.272947432096695941",
+          "claimedUsd": 7.33430893911287,
+          "days": 7,
+          "capitalUsdSeconds": 1613971820.2916775,
+          "averageCapitalUsd": 2668.6042002177205,
+          "roiPct": 0.2748368955768898,
+          "aprPct": 14.330780983652108
+        },
+        {
+          "tokenId": "20188",
+          "aero": "6473.001475918803541152",
+          "claimedUsd": 14.388101791838965,
+          "days": 7,
+          "capitalUsdSeconds": 2737086125.7422385,
+          "averageCapitalUsd": 4525.605366637299,
+          "roiPct": 0.3179265673031912,
+          "aprPct": 16.577599580809256
+        },
+        {
+          "tokenId": "25558",
+          "aero": "2897.30635412169474259",
+          "claimedUsd": 4.036424613904567,
+          "days": 7,
+          "capitalUsdSeconds": 746901979.7240647,
+          "averageCapitalUsd": 1234.9569770569854,
+          "roiPct": 0.32684738730929186,
+          "aprPct": 17.042756623984506
+        },
+        {
+          "tokenId": "8540",
+          "aero": "3140.677676028219242042",
+          "claimedUsd": 1.8288980850349115,
+          "days": 2.695659722222222,
+          "capitalUsdSeconds": 278093918.90772796,
+          "averageCapitalUsd": 1194.0229660493676,
+          "roiPct": 0.15317109779606153,
+          "aprPct": 20.739802666737923
+        },
+        {
+          "tokenId": "16496",
+          "aero": "7898.945675932371057592",
+          "claimedUsd": 1.9782582676041884,
+          "days": 2.4585069444444443,
+          "capitalUsdSeconds": 635070822.3491385,
+          "averageCapitalUsd": 2989.764481553273,
+          "roiPct": 0.06616769581048816,
+          "aprPct": 9.823526846407056
+        }
+      ]
+    },
+    {
+      "fromUtc": "2026-11-23T09:21:51.000Z",
+      "toUtc": "2026-11-30T09:21:51.000Z",
+      "claimedUsd": 208.5296932686722,
+      "capitalUsdSeconds": 41022069635.440056,
+      "aprPct": 16.030864520885846,
+      "payoutCount": 57,
+      "positions": [
+        {
+          "tokenId": "4932",
+          "aero": "8833.666036265111389565",
+          "claimedUsd": 23.433044988425067,
+          "days": 7,
+          "capitalUsdSeconds": 4172152151.4662952,
+          "averageCapitalUsd": 6898.399721339774,
+          "roiPct": 0.33968812963876804,
+          "aprPct": 17.712309616878624
+        },
+        {
+          "tokenId": "4961",
+          "aero": "16451.062554565124499486",
+          "claimedUsd": 41.366465631652865,
+          "days": 7,
+          "capitalUsdSeconds": 8166853850.492271,
+          "averageCapitalUsd": 13503.395916819232,
+          "roiPct": 0.30634120399394216,
+          "aprPct": 15.973505636826987
+        },
+        {
+          "tokenId": "4978",
+          "aero": "20604.87175644261109031",
+          "claimedUsd": 54.38360872223251,
+          "days": 7,
+          "capitalUsdSeconds": 10228743521.765476,
+          "averageCapitalUsd": 16912.605029374135,
+          "roiPct": 0.3215566651487339,
+          "aprPct": 16.76688325418398
+        },
+        {
+          "tokenId": "4993",
+          "aero": "21785.447548798638781149",
+          "claimedUsd": 38.944668289657216,
+          "days": 7,
+          "capitalUsdSeconds": 10814766170.422348,
+          "averageCapitalUsd": 17881.55782146552,
+          "roiPct": 0.2177923684194167,
+          "aprPct": 11.356316353298158
+        },
+        {
+          "tokenId": "5000",
+          "aero": "3251.272947432096695941",
+          "claimedUsd": 6.4068517229243405,
+          "days": 7,
+          "capitalUsdSeconds": 1613971820.2916775,
+          "averageCapitalUsd": 2668.6042002177205,
+          "roiPct": 0.24008250164642742,
+          "aprPct": 12.51858758584943
+        },
+        {
+          "tokenId": "20188",
+          "aero": "6473.001475918803541152",
+          "claimedUsd": 12.568602810217556,
+          "days": 7,
+          "capitalUsdSeconds": 2737086125.7422385,
+          "averageCapitalUsd": 4525.605366637299,
+          "roiPct": 0.2777220237290932,
+          "aprPct": 14.48121980873129
+        },
+        {
+          "tokenId": "25558",
+          "aero": "2897.30635412169474259",
+          "claimedUsd": 8.398251042396645,
+          "days": 7,
+          "capitalUsdSeconds": 746901979.7240647,
+          "averageCapitalUsd": 1234.9569770569854,
+          "roiPct": 0.6800440175989321,
+          "aprPct": 35.459438060515744
+        },
+        {
+          "tokenId": "8540",
+          "aero": "3140.677676028219242042",
+          "claimedUsd": 8.956617457045281,
+          "days": 7,
+          "capitalUsdSeconds": 722145089.8666575,
+          "averageCapitalUsd": 1194.0229660493676,
+          "roiPct": 0.7501210371756756,
+          "aprPct": 39.11345408130309
+        },
+        {
+          "tokenId": "16496",
+          "aero": "7898.945675932371057592",
+          "claimedUsd": 14.071582604120714,
+          "days": 7,
+          "capitalUsdSeconds": 1819448925.6690154,
+          "averageCapitalUsd": 3008.348091383954,
+          "roiPct": 0.46775114370648685,
+          "aprPct": 24.389881064695384
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "APR uses actual capital exposure within each interval.",
+    "Weekly claim totals reflect payment dates, not dates when fees accrued.",
+    "Pending is valued at the current snapshot and is not split into weeks.",
+    "Gross rewards exclude gas and AERO capital price changes."
+  ],
+  "latestIncompleteUtcDay": {
+    "latestUtcDay": "2026-11-30",
+    "isLatestDayComplete": false,
+    "latestDayFromUtc": "2026-11-30T00:00:00.000Z",
+    "actualCutoffUtc": "2026-11-30T09:21:51.000Z"
+  }
+}

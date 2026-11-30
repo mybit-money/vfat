@@ -1,0 +1,1055 @@
+[
+  {
+    "chainId": 8453,
+    "tokenId": "4932",
+    "at": "2026-10-25T06:38:45.000Z",
+    "tx": "0x129eaf0cae3a5586696543f682b1b410d4ba31e8d5b4353925a32c11b9ae7aeb",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 15.778829918346723,
+    "tokens": "0.967395 USDC; 0.000411710112329702 PAXG; 7.9934394490015475 AERO; 11.323166537391232 AERO"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4978",
+    "at": "2026-10-25T06:39:17.000Z",
+    "tx": "0x600be0d4cd4aef3858e204f28f00cf0f9779794d5c3bc647c8811818fe48cc56",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 15.44410546683128,
+    "tokens": "1.5124483399031163 AERO; 37.62765506372401 fBOMB; 163.94558597170777 fBOMB; 671.4467574195714 fBOMB"
+  },
+  {
+    "chainId": 5042,
+    "tokenId": "4961",
+    "at": "2026-10-25T06:39:27.000Z",
+    "tx": "0xa10f242b44dfa0a1d5a594f1049451730c900561d1e0f19f7f646be43c8327f0",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 28.68011820868815,
+    "tokens": "0.005441193468661242 WETH; 11.982573 USDC; 0.001688043798711883 WETH"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4993",
+    "at": "2026-10-25T06:39:27.000Z",
+    "tx": "0x10e280de26a907847d6868143e7eff595d826bd1bbd8011643732be4c9e76fec",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 21.396982855445636,
+    "tokens": "6.136413 USDC; 0.000103 cbBTC; 10.243413584532927 AERO"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "5000",
+    "at": "2026-10-25T06:39:41.000Z",
+    "tx": "0xa94e45e09746cba7678a5822717e86c2d249d169a7c1376fbab315cf1ff3c01b",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 6.446864404594324,
+    "tokens": "0.395239 USDC; 0.000168208586256853 PAXG; 3.2653068223128363 AERO; 4.626854849268589 AERO"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4932",
+    "at": "2026-10-27T21:23:29.000Z",
+    "tx": "0xc0ab31c56af3109fe86e9c80ca10812b532e4003bc9d9ff60599196999ab52fa",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 7.480058955820282,
+    "tokens": "1.717823 USDC; 0.00036538958903172 PAXG; 6.132674121009735 AERO"
+  },
+  {
+    "chainId": 5042,
+    "tokenId": "4961",
+    "at": "2026-10-27T21:24:04.000Z",
+    "tx": "0xb76da25b62ca5505183921fbee5b694c1626893ff0bac9ac2c9ca721d896ceef",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 8.817433697054938,
+    "tokens": "0.001893994050752846 WETH; 4.389159 USDC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4978",
+    "at": "2026-10-27T21:24:19.000Z",
+    "tx": "0x05635a2dd3ccd40cdb85fe10410761cdee4b7cd1fdfe9ba883ee8d15f4b2ef3a",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 7.486928262148165,
+    "tokens": "1.4406116385174168 AERO; 297.30235911292806 fBOMB; 0.296343 USDC; 0.000108224944908725 PAXG; 1.2845091521774044 AERO"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4993",
+    "at": "2026-10-27T21:24:39.000Z",
+    "tx": "0x929a285b6ab47f7459d40184de6dab131a47d15055fe25da8976d6f2066f88de",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 17.13646284695875,
+    "tokens": "6.220497 USDC; 0.00013553 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "5000",
+    "at": "2026-10-27T21:24:59.000Z",
+    "tx": "0x99adfbee2c0d47c117bed2895963d253871488eadca2241ff64712b4eaf168ee",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 3.0589256798243767,
+    "tokens": "0.704651 USDC; 0.000149281996600588 PAXG; 2.5057849837868993 AERO"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4932",
+    "at": "2026-10-30T16:35:41.000Z",
+    "tx": "0xe85ecc54458f08e1862a3a984e5ac7f936bc67464326d265a618a1b8f52a1108",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 7.754362182935494,
+    "tokens": "2.549532 USDC; 0.000746093663099204 PAXG; 3.6451190441901855 AERO"
+  },
+  {
+    "chainId": 5042,
+    "tokenId": "4961",
+    "at": "2026-10-30T16:36:17.000Z",
+    "tx": "0x11be058e4855e50377a1390c102a27a3aeabd3de4598cfe72a3d1a2cdeeb4330",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 19.506478782740974,
+    "tokens": "0.004299122705969525 WETH; 9.898291 USDC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4978",
+    "at": "2026-10-30T16:36:49.000Z",
+    "tx": "0xb1499cc172ca95c796238b443c9ed47b65d285e72874bbdf716f4b5d79269a85",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 20.07745664870191,
+    "tokens": "6.601232 USDC; 0.001931780731087989 PAXG; 9.434723878568768 AERO"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4993",
+    "at": "2026-10-30T16:37:05.000Z",
+    "tx": "0x7486bdadccd24dff0726bc64221273920ea67f606a5c2fb2d615c6610a35e3a0",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 29.730708381117243,
+    "tokens": "11.457451 USDC; 0.00023611 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "5000",
+    "at": "2026-10-30T16:39:11.000Z",
+    "tx": "0xa27c1daa163d05db08567e771460a2f845dc5c992ecc85e48e66c5e0771c03f0",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 3.164491110257747,
+    "tokens": "1.038793 USDC; 0.000304818516009113 PAXG; 1.4883148474277437 AERO"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "20188",
+    "at": "2026-10-30T16:39:23.000Z",
+    "tx": "0x1c3b9ffa05721ec34d9888333cb1a7c3803b72a118441b31de301b5b6004f6da",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 4.496640079825756,
+    "tokens": "0.0175737 MSTRc; 0.0000279 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4932",
+    "at": "2026-10-31T21:51:01.000Z",
+    "tx": "0x302663fb4daa0e3ded6da2d759f6882bd9d410250a702e1ddd672a1dee00755c",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 0.23009326136319028,
+    "tokens": "0.137613 USDC; 0.000023728354293232 PAXG"
+  },
+  {
+    "chainId": 5042,
+    "tokenId": "4932",
+    "at": "2026-10-31T21:51:27.000Z",
+    "tx": "0x12e8c1a5bbfd5f9538317f3811b39a6bef3c40484917bb72141cb64e0285aa32",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 0.04408026142681898,
+    "tokens": "0.000007532731615365 WETH; 3.5e-7 cirBTC"
+  },
+  {
+    "chainId": 5042,
+    "tokenId": "4961",
+    "at": "2026-10-31T21:53:39.000Z",
+    "tx": "0x08bae9f460636551decaddb92d3f188aea89319b0de8dc6a5ef7a4b6ed959c0d",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 1.8561915168129772,
+    "tokens": "0.000427484397658503 WETH; 0.89315 USDC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4978",
+    "at": "2026-10-31T21:57:49.000Z",
+    "tx": "0x9975bf34cb82131ab41d157263126f2f5df3a2e6d3d3b189b4c78042340d1827",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 0.6110362373701579,
+    "tokens": "0.371655 USDC; 0.000061436874081187 PAXG"
+  },
+  {
+    "chainId": 5042,
+    "tokenId": "4978",
+    "at": "2026-10-31T21:58:15.000Z",
+    "tx": "0x0639aa19299ae75ab27c0ffcc6d64ad7062cd4703c6be89b5defac7d8eddd084",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 0.0270132902514184,
+    "tokens": "0.000003738882592672 WETH; 2.4e-7 cirBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4993",
+    "at": "2026-10-31T21:58:37.000Z",
+    "tx": "0x0ba0f3b57edbc63b29cfb2170ad6ce7059937c5b505629bce88d27bcb70d9b28",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 6.294944512405498,
+    "tokens": "1.698494 USDC; 0.00005931 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "5000",
+    "at": "2026-10-31T21:58:47.000Z",
+    "tx": "0x0062f0df96e9277ea6c480a68c893a28abed6ce38b0fc8f6c14dcc102017af86",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 0.09641694407560841,
+    "tokens": "0.058644 USDC; 0.000009694214505969 PAXG"
+  },
+  {
+    "chainId": 5042,
+    "tokenId": "5000",
+    "at": "2026-10-31T21:59:18.000Z",
+    "tx": "0x83896ecab9dca264fbc3395e171771c990e0d01cceb8db23e972d51263652b08",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 0.003652839789161683,
+    "tokens": "5.89963770261e-7 WETH; 3e-8 cirBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "20188",
+    "at": "2026-10-31T21:59:55.000Z",
+    "tx": "0x4b5602f57dc8f80bac4199aed332090e17ef09b1e712788eac73a2a4b86a2d10",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 1.123620527730229,
+    "tokens": "0.00441521 MSTRc; 0.00000692 cbBTC"
+  },
+  {
+    "chainId": 5042,
+    "tokenId": "4932",
+    "at": "2026-11-02T21:18:20.000Z",
+    "tx": "0xcc95ac7e7a7385e3f9a4a3c56f01dbf327f01de41841575b9dbaffe6cd2c96a3",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 1.521991228763266,
+    "tokens": "0.000286748643782747 WETH; 0.00001145 cirBTC"
+  },
+  {
+    "chainId": 5042,
+    "tokenId": "4961",
+    "at": "2026-11-02T21:20:16.000Z",
+    "tx": "0x78b49f57e4cf2b482be0d1eb35be91529f2511b414e59cfeec4de604704e972f",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 2.8864742168898063,
+    "tokens": "0.000647444548565513 WETH; 1.434517 USDC"
+  },
+  {
+    "chainId": 4663,
+    "tokenId": "4961",
+    "at": "2026-11-02T21:20:16.000Z",
+    "tx": "0x51c9698b5116e16510f39f45fcf611b247b08e637382b3afbe2bdb0e14938d02",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 0.07498981384943842,
+    "tokens": "0.075001 USDG"
+  },
+  {
+    "chainId": 5042,
+    "tokenId": "4978",
+    "at": "2026-11-02T21:21:05.000Z",
+    "tx": "0x9bf821e4e04b1c0743b803ddb62a0a6601ca09233cb0c5deec24ea3141450439",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 3.933742547500197,
+    "tokens": "0.000738864493409112 WETH; 0.00002966 cirBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4993",
+    "at": "2026-11-02T21:21:31.000Z",
+    "tx": "0x18d64ffca7a423fa469528b16c741fb471a808a0c5d5e1c63cddd35a028359ce",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 9.103293090337367,
+    "tokens": "2.886914 USDC; 0.00008107 cbBTC"
+  },
+  {
+    "chainId": 5042,
+    "tokenId": "5000",
+    "at": "2026-11-02T21:22:15.000Z",
+    "tx": "0xc7fb5f95a7afb3d71841005891124278e4b76a91a956cc714ac1a71b88b9e1a3",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 0.6199364710499933,
+    "tokens": "0.000116586512531339 WETH; 0.00000467 cirBTC"
+  },
+  {
+    "chainId": 42161,
+    "tokenId": "5000",
+    "at": "2026-11-02T21:22:15.000Z",
+    "tx": "0x5cf12b79ca7e910a63b8cc4ad004fe063b3634eb0b9b84a753e9475e57825652",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 0.004627025241302959,
+    "tokens": "0.0000020588044251 WETH"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "20188",
+    "at": "2026-11-02T21:23:05.000Z",
+    "tx": "0x2a7fe206400876882b1e3a561f6cfa99967c01d34244fecc9680d145409ca145",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 5.034318808758982,
+    "tokens": "0.01886265 MSTRc; 0.00003326 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4932",
+    "at": "2026-11-04T07:03:37.000Z",
+    "tx": "0xae1ae932d2a09f900230e91d5b476bdd792472116f5b7f5c5c5b0388dfa712ab",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 4.9750713845501915,
+    "tokens": "0.0178012 MSTRc; 0.00003286 cbBTC"
+  },
+  {
+    "chainId": 4663,
+    "tokenId": "4961",
+    "at": "2026-11-04T07:05:12.000Z",
+    "tx": "0xedc279f7d441222444e3554f4a8405d84a95f0e554e8c3e4a57791c0b7a1ad5c",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 13.272013484193332,
+    "tokens": "0.007848966218840918 SPY; 7.367868 USDG"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4978",
+    "at": "2026-11-04T07:07:23.000Z",
+    "tx": "0x8a30d828d97642798b53e5350c6c30615df46c5cb6d14eb9d14ec1e7d2f1ecb8",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 12.903468252671207,
+    "tokens": "0.04623826 MSTRc; 0.00008519 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4993",
+    "at": "2026-11-04T07:07:41.000Z",
+    "tx": "0x73abc54feb192943c6a3055da27d1f86a8881bed22679f818a7992c8614e759c",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 7.601674581344477,
+    "tokens": "3.993054 USDC; 0.00004645 cbBTC"
+  },
+  {
+    "chainId": 42161,
+    "tokenId": "5000",
+    "at": "2026-11-04T07:08:45.000Z",
+    "tx": "0xe7501023f4f89dd1171a29fe86a9aae3828b76f2806214a7f94e371a05d4e717",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 1.5154807494791025,
+    "tokens": "0.34024 USDG; 0.00000435 WBTC; 0.000364716963064073 WETH"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "20188",
+    "at": "2026-11-04T07:09:25.000Z",
+    "tx": "0xfce1c5e832fcc6ff3b0a3981910a091a03cc0ed407ececd2af4a32a645897098",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 3.9915071443809325,
+    "tokens": "0.0143048 MSTRc; 0.00002631 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4932",
+    "at": "2026-11-05T11:11:49.000Z",
+    "tx": "0x5220db84ba54ac5668df7c81b5a0cc111a0d68d3b23bfdeabd419a9dff4a6c7c",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 7.077815248862329,
+    "tokens": "0.02428666 MSTRc; 0.00004505 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4978",
+    "at": "2026-11-05T11:12:19.000Z",
+    "tx": "0x4cffcf3160f3c7d8f95a785a005ca2f2a23d556e8b5a1d27bef4b2dce12c70e9",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 18.29658541253621,
+    "tokens": "0.06273589 MSTRc; 0.00011654 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4993",
+    "at": "2026-11-05T11:12:33.000Z",
+    "tx": "0x5a05cb816b3cce3c4e9f838e492e85c627b43b24d65f86e77f2d8741e708aa23",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 6.609321773201228,
+    "tokens": "3.697978 USDC; 0.00003632 cbBTC"
+  },
+  {
+    "chainId": 4663,
+    "tokenId": "4961",
+    "at": "2026-11-05T11:12:40.000Z",
+    "tx": "0x2cf7b47477af2c23175f7586bac36a90f4bde5b985ca8b3d6b775f5c574c54b6",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 10.874362488427847,
+    "tokens": "0.005166118751726383 SPY; 6.908731 USDG"
+  },
+  {
+    "chainId": 42161,
+    "tokenId": "5000",
+    "at": "2026-11-05T11:13:10.000Z",
+    "tx": "0x60a22b75a1987e8f5ae43ecb7b7e005b0b3d970e41f677f1b909669c8acc5367",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 1.4365982893423082,
+    "tokens": "0.320658 USDG; 0.00000396 WBTC; 0.000330355539094481 WETH"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "20188",
+    "at": "2026-11-05T11:13:29.000Z",
+    "tx": "0xe91b35b5a2af58988d60c9d9c625ad6d7186ed0986fba10177164a27f2c261eb",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 5.6634538624764925,
+    "tokens": "0.01941917 MSTRc; 0.00003607 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4932",
+    "at": "2026-11-07T17:41:29.000Z",
+    "tx": "0x1d459e2e51f15087ffd13abb0813f0891f5fee637b79631542d013baad5d797e",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 12.67559088455312,
+    "tokens": "0.05051491 MSTRc; 0.0000822 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4978",
+    "at": "2026-11-07T17:42:39.000Z",
+    "tx": "0xb67be7e51299587342cc4f856b496e31df6ec2bd4fcfb9fcb300a1c94023b2ae",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 32.820818566464965,
+    "tokens": "0.13078649 MSTRc; 0.00021282 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4993",
+    "at": "2026-11-07T17:45:25.000Z",
+    "tx": "0x67d7f942bde31b82e66f31193f08980282119f3b863435c0c89e99c9055531df",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 11.14834824341527,
+    "tokens": "5.216766 USDC; 0.00007829 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "5000",
+    "at": "2026-11-07T17:45:47.000Z",
+    "tx": "0x3edc3d8b00653442a2863e88da90b5d3eb03447ac8bb3db9940aca5ec10ce326",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 0.21201675691196903,
+    "tokens": "0.00099044 MSTRc; 0.00000113 cbBTC"
+  },
+  {
+    "chainId": 42161,
+    "tokenId": "5000",
+    "at": "2026-11-07T17:45:55.000Z",
+    "tx": "0x3f464968725eb0428e0922c7aae2d8f4190c5a7e18eb0881bb52b0846252647e",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 2.046604695750423,
+    "tokens": "0.532018 USDG; 0.00000838 WBTC; 0.000393782952277819 WETH"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "20188",
+    "at": "2026-11-07T17:47:10.000Z",
+    "tx": "0x02d8f4d6fd0e7660da94d2d7347709c19641a2f7741bc37fdaa11f1e691664c1",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 10.157752646672598,
+    "tokens": "0.04048471 MSTRc; 0.00006588 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4932",
+    "at": "2026-11-09T07:42:02.000Z",
+    "tx": "0x9527409f06605717649904c5e0d28ef91db8da225a0e947eef6e90e74aa6a057",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 3.1693329293781503,
+    "tokens": "0.01332107 MSTRc; 0.00002078 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4978",
+    "at": "2026-11-09T07:42:14.000Z",
+    "tx": "0xe91c84170b5588993eb1b155294de447bd8457aece09af635079b96220a9b1ff",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 8.207088053954394,
+    "tokens": "0.03448957 MSTRc; 0.00005382 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4993",
+    "at": "2026-11-09T07:42:27.000Z",
+    "tx": "0xd638729792c30f2614ad8e6864a6fe575ed30cb11354868d79773a1734f70f6f",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 7.111567858807959,
+    "tokens": "3.343629 USDC; 0.00005091 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "5000",
+    "at": "2026-11-09T07:42:38.000Z",
+    "tx": "0xf344dc2979beab06e6ad3b9be26043bb2567d6442f3296aa7447e2f73b560e35",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 1.2946042363063222,
+    "tokens": "0.00544336 MSTRc; 0.00000849 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "20188",
+    "at": "2026-11-09T07:42:50.000Z",
+    "tx": "0xe821c98a0f768d84bd1a5cbd065c282ce65bf912bc9154f36a008010ddcf7a63",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 2.5409098657584526,
+    "tokens": "0.01068561 MSTRc; 0.00001666 cbBTC"
+  },
+  {
+    "chainId": 4663,
+    "tokenId": "4961",
+    "at": "2026-11-09T07:43:51.000Z",
+    "tx": "0x82db47c5bf6bda3d9b8a6f3e701edf2e9bc73edf34487f01817d0e20ec28a9a7",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 30.646870055240342,
+    "tokens": "0.02368137316436079 SPY; 13.230856 USDG"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4932",
+    "at": "2026-11-12T15:58:41.000Z",
+    "tx": "0xa6ea0fe67cda133a22f20937be581b095df13aad9da59edbaaf6b475ec4983c1",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 10.75393975122449,
+    "tokens": "0.04635289 MSTRc; 0.00007605 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4961",
+    "at": "2026-11-12T15:59:17.000Z",
+    "tx": "0x705f020a0a5fe36a4b10b19caa586a6c3a28ca258c51fc4e497f3158a40ba5a6",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 7.95890084934564,
+    "tokens": "0.001686110256050684 WETH; 0.00006432 cbBTC"
+  },
+  {
+    "chainId": 4663,
+    "tokenId": "4961",
+    "at": "2026-11-12T15:59:24.000Z",
+    "tx": "0xae9807cd4572716979fb0c0869cd1cc09a20274b5744e229f46ce3c1a058c172",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 0.3806416725547105,
+    "tokens": "0.000207317995800027 SPY; 0.223372 USDG"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4978",
+    "at": "2026-11-12T15:59:50.000Z",
+    "tx": "0x8d08450da4a89196bf24bd9247fc40e29ec976ec05c3d08fd4a99c53025ee140",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 27.865682041068418,
+    "tokens": "0.12002778 MSTRc; 0.00019693 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4993",
+    "at": "2026-11-12T16:00:26.000Z",
+    "tx": "0xabaa09d4d029e03747b4902cafb930b7b3c5512004996e67222167471e25a40b",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 26.78827772626554,
+    "tokens": "10.735203 USDC; 0.00022457 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "5000",
+    "at": "2026-11-12T16:00:40.000Z",
+    "tx": "0x80b5a4732d283885462c49946c47b38ef4d5265a3cc3de23b27b54dc72580977",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 4.399587262589115,
+    "tokens": "0.0189434 MSTRc; 0.00003108 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "20188",
+    "at": "2026-11-12T16:00:53.000Z",
+    "tx": "0x2e475c0b914d067f33c9c264c85e3f030be6173262aba58088a7f7edff5fb99e",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 8.629894253918582,
+    "tokens": "0.03715429 MSTRc; 0.00006097 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4932",
+    "at": "2026-11-13T21:04:09.000Z",
+    "tx": "0x93c895ef3009861d3052a3b6f308b07a94c3cd38cddd13fee2b21569b144947a",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 4.124685085467717,
+    "tokens": "0.01868389 MSTRc; 0.00002954 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4961",
+    "at": "2026-11-13T21:04:24.000Z",
+    "tx": "0x88a298eb1bbab92025137ac45b7dd1f7c2416b834f8b1244da42a185a9cfc470",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 4.672439958942116,
+    "tokens": "0.001131444331415997 WETH; 0.00003598 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4978",
+    "at": "2026-11-13T21:04:38.000Z",
+    "tx": "0xcad838110aec95a6d3239ee9e8d7cbdbde82a898863e8be2f42bde3eb3c1a209",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 10.680223809379203,
+    "tokens": "0.048497 MSTRc; 0.00007648 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4993",
+    "at": "2026-11-13T21:04:51.000Z",
+    "tx": "0xd15620b7ce8efeb0d844fc8e9175b64f04a0a36b32f0b40e3ae3a4b9175fbe16",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 10.149137817619511,
+    "tokens": "3.706502 USDC; 0.00009396 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "5000",
+    "at": "2026-11-13T21:05:06.000Z",
+    "tx": "0xdb80595114993e786b5b3cab2f001186fef2fc16535b5ee638ff2b057fc7f5f6",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 1.685462879567357,
+    "tokens": "0.007653 MSTRc; 0.00001206 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "20188",
+    "at": "2026-11-13T21:05:18.000Z",
+    "tx": "0x03b1c5038e6efc358a7802755d05fb3b90c13bf870b16823b3ca6db139023e96",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 3.3061179847212756,
+    "tokens": "0.01501558 MSTRc; 0.00002365 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4932",
+    "at": "2026-11-15T22:43:22.000Z",
+    "tx": "0xe2919e8f9af34f74e834151ee4031a7c27c161fe6d277bc51a9a2f4fc63c13ff",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 3.877332058376929,
+    "tokens": "0.01989101 MSTRc; 0.00002878 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4961",
+    "at": "2026-11-15T22:43:37.000Z",
+    "tx": "0xfd31070718350914c304d70389de82214a50d6142252403301c575c3fbbbcf6d",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 14.299524636711212,
+    "tokens": "0.004156389078508384 WETH; 0.00010293 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4978",
+    "at": "2026-11-15T22:43:51.000Z",
+    "tx": "0xb19bb480c2dc6c8d7c34e01c1bffabfd9d19b0b1e9ace9ca40a0f2036d29c428",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 10.023320340703071,
+    "tokens": "0.05135913 MSTRc; 0.00007449 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4993",
+    "at": "2026-11-15T22:44:03.000Z",
+    "tx": "0xc5d25c7dbdb5641c5ae4858941615e4af34c62bb4ce84df4270d6f5f7d52380d",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 16.354818106308727,
+    "tokens": "7.882713 USDC; 0.00013011 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "5000",
+    "at": "2026-11-15T22:44:15.000Z",
+    "tx": "0x3020ab235f29d95099a0aa8ffbebbf6d5d12d8c49c1ca90431399eceb124048a",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 1.5807529635495183,
+    "tokens": "0.00809819 MSTRc; 0.00001175 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "20188",
+    "at": "2026-11-15T22:44:26.000Z",
+    "tx": "0xad655b70dac7c12c657448a97b1fa1bd78ffc54621f91a6233a7495ddadb9238",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 3.100298335506422,
+    "tokens": "0.01588064 MSTRc; 0.00002305 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "25558",
+    "at": "2026-11-15T22:44:46.000Z",
+    "tx": "0x2af04cc62d270ed3abebe6ed92eb5cff1d7693216ae38e150112607209fe19f0",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 1.6614938288244638,
+    "tokens": "1017.9880297011674 RSGP; 0.526592 USDC; 0.000135 USDC; 1.21225571e-10 WELL; 589.7460218814718 RSGP"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4932",
+    "at": "2026-11-16T19:36:10.000Z",
+    "tx": "0x07fad886758cb3b2e689dfecf1844000b3afb8d437b3b3c27791c0ca3400d89b",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 4.27458213755806,
+    "tokens": "0.02016734 MSTRc; 0.00003387 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4961",
+    "at": "2026-11-16T19:36:53.000Z",
+    "tx": "0x7e51dbc3e4e938aef5d62568e13084c408c245c73987d59410613ffee362e06c",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 1.7238846896111153,
+    "tokens": "0.000452444048121092 WETH; 0.00001394 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4978",
+    "at": "2026-11-16T19:37:07.000Z",
+    "tx": "0x9255ce90c0b123d8f62dbb0991ffb3fce009e13aa62502202a2a137df0cd5a63",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 11.070201655547784,
+    "tokens": "0.05221722 MSTRc; 0.00008773 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4993",
+    "at": "2026-11-16T19:37:20.000Z",
+    "tx": "0x70d9a5ab7f3933a9e709bbae24aeefc144156adf556fab851e406e32f7858c6e",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 6.3316450705181495,
+    "tokens": "2.690626 USDC; 0.00005622 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "5000",
+    "at": "2026-11-16T19:37:31.000Z",
+    "tx": "0xfa437691d79a2979a8346b51451389ee0edc949ba61f39484e579d7bc8772919",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 1.7477443925899006,
+    "tokens": "0.00825066 MSTRc; 0.00001384 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "20188",
+    "at": "2026-11-16T19:37:46.000Z",
+    "tx": "0x2a2c26c4281f37d670652126ea5319a5d6b364cfbebfa88658bb338e0f10c757",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 3.4294115070979427,
+    "tokens": "0.01618986 MSTRc; 0.00002715 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4932",
+    "at": "2026-11-18T17:17:04.000Z",
+    "tx": "0xea68144d2b3b2ba412356716ad75a6c6831be8f2456b43a7697250fecdb89a9c",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 2.6155491578603773,
+    "tokens": "0.00813001 MSTRc; 0.00001225 cbBTC; 0.099513 USDC; 0.6764682092471765 INFI; 7.175749543465264 INFI; 0.000187 USDC; 0.000508 USDC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4961",
+    "at": "2026-11-18T17:17:18.000Z",
+    "tx": "0x8b96a66d8e30663e4b62415447b070e7c04410fc839255b88b9dd9840aa56f27",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 3.3442946298156047,
+    "tokens": "0.000356548057218724 WETH; 0.00001086 cbBTC; 0.184429 USDC; 1.2536711174979984 INFI; 13.300006552159596 INFI; 0.000347 USDC; 0.000941 USDC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4978",
+    "at": "2026-11-18T17:17:32.000Z",
+    "tx": "0x7ea02c06b738c5162da06097550613a74f1eb935085dd02d5c5a8cc51ac69124",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 6.364657266512566,
+    "tokens": "0.02044005 MSTRc; 0.00003081 cbBTC; 0.23103 USDC; 1.5703614866659825 INFI; 16.660665110077073 INFI; 0.000435 USDC; 0.001179 USDC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4993",
+    "at": "2026-11-18T17:17:44.000Z",
+    "tx": "0x0e2c597647623c86be1d0803e1a44ee33668bdaa8aaea010c17a8876b826e23b",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 5.256231338413271,
+    "tokens": "1.228581 USDC; 0.00002096 cbBTC; 0.245505 USDC; 1.6687919360042305 INFI; 17.70423318045 INFI; 0.000462 USDC; 0.001253 USDC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "5000",
+    "at": "2026-11-18T17:17:58.000Z",
+    "tx": "0x51eebd68b4e84e86ebc7a87df7e442f3bc21cdac3c87978a624afc4f79a1bffa",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 1.9547400020546433,
+    "tokens": "0.01066626 MSTRc; 0.00001555 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "20188",
+    "at": "2026-11-18T17:18:10.000Z",
+    "tx": "0xe3efaaa1d61007c245fd0b5a59dbeb7de9d37770b99cc7d0471b982f9e8fd1e2",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 3.8342463585788593,
+    "tokens": "0.02091622 MSTRc; 0.00003051 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "25558",
+    "at": "2026-11-18T17:18:26.000Z",
+    "tx": "0x43c741e9dd63b6ae0e57f875ca6463ce358a06d889d0e3c1f2740dead5f6a6da",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 1.7525714918435602,
+    "tokens": "771.115318193885 RSGP; 0.450796 USDC; 0.037062 USDC; 0.25198239178579723 INFI; 0.000098 USDC; 8.8179285e-11 WELL; 428.98031007001174 RSGP; 2.6744568746973743 INFI; 0.000069 USDC; 0.000189 USDC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4932",
+    "at": "2026-11-21T10:30:38.000Z",
+    "tx": "0xee2ac0214d826a2e296005985dacc1fb4e293d48245da265f38da1faba4cb4ab",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 5.037312838976326,
+    "tokens": "0.00779241 MSTRc; 0.00001047 cbBTC; 0.110383 USDC; 0.9705037267764257 INFI; 1.627708 USDC; 0.01873719 ANTc; 6.270599375987328 INFI; 0.000153 USDC; 0.000541 USDC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4961",
+    "at": "2026-11-21T10:30:53.000Z",
+    "tx": "0x465ae00c14a782bf097acee3744fe219d6cbafeb105b9f65b7a04757e10c4002",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 8.99838271353555,
+    "tokens": "0.000539640583261691 WETH; 0.00001743 cbBTC; 0.204622 USDC; 1.7986441261670396 INFI; 3.016428 USDC; 0.03472557 ANTc; 11.62464376321332 INFI; 0.000283 USDC; 0.001004 USDC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4978",
+    "at": "2026-11-21T10:31:33.000Z",
+    "tx": "0x49c5079b594d1a08f61b583e9315a43e38b2abaa5e784ec657a56e90efa0ac77",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 11.695175086505818,
+    "tokens": "0.01808594 MSTRc; 0.00002429 cbBTC; 0.256255 USDC; 2.252654422138723 INFI; 3.778133 USDC; 0.04351988 ANTc; 14.566396462233191 INFI; 0.000355 USDC; 0.001258 USDC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4993",
+    "at": "2026-11-21T10:31:47.000Z",
+    "tx": "0xe8bf053a8cefd8d5a44250131448c001220e273239f55531a6936eef19e81c9f",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 10.173062945566612,
+    "tokens": "0.61773 USDC; 0.00001125 cbBTC; 0.301584 USDC; 2.8835196722959786 INFI; 133.76302284271227 INFI; 0.003266 USDC; 0.00223 USDC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "5000",
+    "at": "2026-11-21T10:32:04.000Z",
+    "tx": "0xf16f1d38e580dc20efbcd8a8870138b85bb5fc67bdf80f32be64c08bab992e1e",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 2.62074303394715,
+    "tokens": "0.01688843 MSTRc; 0.00002284 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "20188",
+    "at": "2026-11-21T10:32:15.000Z",
+    "tx": "0x00b3ebdd0977dfc642c87a82285d56a84597816bda955b0dad01ce4af9789e74",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 5.141084346680646,
+    "tokens": "0.03312607 MSTRc; 0.00004481 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "25558",
+    "at": "2026-11-21T10:32:26.000Z",
+    "tx": "0xa47c483fb3e8d84147655acc44a3cd2429d9f2afb5e4bdfc967a8749fb3b9e67",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 1.5827702629701639,
+    "tokens": "0.041138 USDC; 0.36193389300088086 INFI; 0.683071 USDC; 0.00786928 ANTc; 2.3407708767109696 INFI; 0.000057 USDC; 0.000202 USDC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "8540",
+    "at": "2026-11-21T10:32:39.000Z",
+    "tx": "0x59620ce10f012838d412cc35b8bb1000fdae4ae0c9a19355c1855992dab8cd52",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 0.8803473771478698,
+    "tokens": "0.419734 USDC; 0.00359029 NVDAc"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "16496",
+    "at": "2026-11-21T10:32:53.000Z",
+    "tx": "0xd7866288faa88a9bb7bc707d6c8b82ee3d4e852776a9f2e5fb4d21d22a9b0c6e",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 1.327458193418673,
+    "tokens": "0.630945 USDC; 0.000197743735527137 PAXG"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4932",
+    "at": "2026-11-22T22:27:34.000Z",
+    "tx": "0x9c3a53a3a8cf4e973eadc4bd8cc3a5a8aa454665d94c4a020db132bab9125cfa",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 2.2224342648564215,
+    "tokens": "0.00319523 MSTRc; 0.00000476 cbBTC; 0.826906 USDC; 0.00943647 ANTc"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4961",
+    "at": "2026-11-22T22:27:45.000Z",
+    "tx": "0x6560db7b8a791e84b1f0c7df808965886ca4ddac525c2a30dcf7dcee1517688a",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 3.796812419572558,
+    "tokens": "0.000200965015595217 WETH; 0.00000589 cbBTC; 1.532393 USDC; 0.01748524 ANTc"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4978",
+    "at": "2026-11-22T22:28:04.000Z",
+    "tx": "0xad1d782d2a0c35dafd9ef22e467b776c1ea58d6607a223ccd2bb51d3e9614fa4",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 5.155197023833008,
+    "tokens": "0.00742478 MSTRc; 0.00001105 cbBTC; 1.919242 USDC; 0.0218739 ANTc"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4993",
+    "at": "2026-11-22T22:28:16.000Z",
+    "tx": "0x49ac32d84dda84d8bc49f31523681de6a983948c23d1b370a365029d2844ef3d",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 8.417186537359688,
+    "tokens": "0.978772 USDC; 0.00001464 cbBTC; 0.049327 USDC; 0.8783768629617068 INFI; 132.08681129009602 INFI; 0.003225 USDC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "5000",
+    "at": "2026-11-22T22:28:28.000Z",
+    "tx": "0x89b05005f34d9781ef46aaddcaff5118149a558e60fedea6c1ab2da6761539d0",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 1.011081510521177,
+    "tokens": "0.00585783 MSTRc; 0.00000872 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "20188",
+    "at": "2026-11-22T22:28:41.000Z",
+    "tx": "0x1b677223e86396c4266cf881fc55694ef47ddd669ed6a805f702215fd94db68d",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 1.9833595794815158,
+    "tokens": "0.0114897 MSTRc; 0.0000171 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "25558",
+    "at": "2026-11-22T22:28:53.000Z",
+    "tx": "0xdb1629bb71b874ce3e362715088e9220419c07cf471679be0ae71a02d5fc4917",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 0.7010828590908429,
+    "tokens": "0.347357 USDC; 0.00395853 ANTc"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "8540",
+    "at": "2026-11-22T22:29:06.000Z",
+    "tx": "0x43b34dded6ac5400eb30492e67c8f0ab089ecf75090ff42fe1e0f187623c3c5b",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 0.9485507078870418,
+    "tokens": "0.35659 USDC; 0.00283492 NVDAc; 0.215737 USDC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "16496",
+    "at": "2026-11-22T22:29:18.000Z",
+    "tx": "0x872ea200bd5db9dc8d6afad3a8c5682d08acb0f3aaf3a1e9b31110d1c5f7b033",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 0.6508000741855154,
+    "tokens": "0.321329 USDC; 0.000093161771791014 PAXG"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4932",
+    "at": "2026-11-25T19:59:54.000Z",
+    "tx": "0x9d2acea264bf8534455443b87f9797569725b65135feca8b42e9d220b633e7bc",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 11.043626792838404,
+    "tokens": "0.01151839 MSTRc; 0.0000155 cbBTC; 4.565101 USDC; 0.05483244 ANTc"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4961",
+    "at": "2026-11-25T20:00:12.000Z",
+    "tx": "0x5ec6b88a365366e0ecc8ca7128fdbd47e8ff99d7a1b0495ffa2b75d4fc409e2f",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 19.063734428821164,
+    "tokens": "0.000465375074379139 WETH; 0.0000206 cbBTC; 8.459821 USDC; 0.10161692 ANTc"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4978",
+    "at": "2026-11-25T20:00:35.000Z",
+    "tx": "0xb148bafdf131ca44d092dd8d62ce1cb80fff2a0ebbddfffdf1d773556d2eab1d",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 25.636471465219017,
+    "tokens": "0.02673296 MSTRc; 0.00003599 cbBTC; 10.59816 USDC; 0.1273018 ANTc"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "4993",
+    "at": "2026-11-25T20:01:20.000Z",
+    "tx": "0x23f7099cd934d941993002189c9ac605283f497b638ba098c350c92f8acb7205",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 18.257880376057116,
+    "tokens": "3.527397 USDC; 0.00006046 cbBTC; 2.709776 USDC; 0.000908049280887556 PAXG; 0.025984 USDC; 0.6120607881357253 INFI; 107.28806495860874 INFI; 0.00262 USDC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "5000",
+    "at": "2026-11-25T20:01:31.000Z",
+    "tx": "0xbe0c3cfdd6f832a9035f8d6e8ae836b33e0cc1083d603f814dbaea30f26e7666",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 3.37883322167533,
+    "tokens": "0.02109442 MSTRc; 0.0000284 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "20188",
+    "at": "2026-11-25T20:01:43.000Z",
+    "tx": "0x351eb7ea385620527118bf6736929cbd767426a989595365e878be2d53a4e6cb",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 6.6268643018523665,
+    "tokens": "0.04137708 MSTRc; 0.00005571 cbBTC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "25558",
+    "at": "2026-11-25T20:01:54.000Z",
+    "tx": "0x57b0fb4af0ceb25fb71be0fc997fd0374eb02c04674edb784a30f3abc509dede",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 3.8725013103646924,
+    "tokens": "1.921702 USDC; 0.02309511 ANTc"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "8540",
+    "at": "2026-11-25T20:02:05.000Z",
+    "tx": "0x9bfdfd01a99f1c8443daec96c26adeaea48e8d56e41973fd50c4c279027cb623",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 5.073173165302108,
+    "tokens": "2.593597 USDC; 0.01272387 NVDAc; 0.592583 USDC"
+  },
+  {
+    "chainId": 8453,
+    "tokenId": "16496",
+    "at": "2026-11-25T20:02:15.000Z",
+    "tx": "0x63f29834775915ac72f39c527ed7fd0e671f12914abec32edf9768ea1c387a79",
+    "recipient": "0x330D2a845d2dF4E329034d72719C7c53F9C1f87A",
+    "usd": 7.582112742248583,
+    "tokens": "3.613301 USDC; 0.001120476516061493 PAXG"
+  }
+]

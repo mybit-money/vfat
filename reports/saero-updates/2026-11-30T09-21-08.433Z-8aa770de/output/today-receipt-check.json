@@ -1,0 +1,502 @@
+{
+  "fromUtc": "2026-11-29T21:00:00.000Z",
+  "cutoffUtc": "2026-11-30T09:21:51.000Z",
+  "totalUsd": 107.99449546429342,
+  "payoutRows": 26,
+  "rows": [
+    {
+      "chainId": 8453,
+      "tx": "0x82f719b24c003a66c8c3b4dea2a7f9fea281fc082744a4bcf94a82319e9e5cb6",
+      "logIndex": 40,
+      "tokenId": "20188",
+      "timestamp": 1796030247,
+      "token": "0xb2000000000000000000004884b426556b92883d",
+      "symbol": "MSTRc",
+      "rawAmount": "3678805",
+      "amount": 0.03678805,
+      "price": {
+        "usd": 80.38956306038095,
+        "source": "https://coins.llama.fi/prices/historical/1796030247/base:0xb2000000000000000000004884b426556b92883d?searchWidth=4h",
+        "quoteTimestamp": 1796030575,
+        "offsetSeconds": 328,
+        "confidence": 0.99
+      },
+      "usd": 2.9573752653434475
+    },
+    {
+      "chainId": 8453,
+      "tx": "0x82f719b24c003a66c8c3b4dea2a7f9fea281fc082744a4bcf94a82319e9e5cb6",
+      "logIndex": 42,
+      "tokenId": "20188",
+      "timestamp": 1796030247,
+      "token": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+      "symbol": "cbBTC",
+      "rawAmount": "5036",
+      "amount": 0.00005036,
+      "price": {
+        "usd": 59260.58862235387,
+        "source": "https://coins.llama.fi/prices/historical/1796030247/base:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf?searchWidth=4h",
+        "quoteTimestamp": 1796030223,
+        "offsetSeconds": -24,
+        "confidence": 0.99
+      },
+      "usd": 2.9843632430217406
+    },
+    {
+      "chainId": 8453,
+      "tx": "0x8a0144735e867762dc94757d87fa675334c780e2417b94c1b2d82e8eff09d1bc",
+      "logIndex": 81,
+      "tokenId": "25558",
+      "timestamp": 1796030260,
+      "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+      "symbol": "USDC",
+      "rawAmount": "2199452",
+      "amount": 2.199452,
+      "price": {
+        "usd": 0.9998588813000001,
+        "source": "https://coins.llama.fi/prices/historical/1796030260/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+        "quoteTimestamp": 1796030245,
+        "offsetSeconds": -15,
+        "confidence": 0.999
+      },
+      "usd": 2.1991416161930477
+    },
+    {
+      "chainId": 8453,
+      "tx": "0x8a0144735e867762dc94757d87fa675334c780e2417b94c1b2d82e8eff09d1bc",
+      "logIndex": 83,
+      "tokenId": "25558",
+      "timestamp": 1796030260,
+      "token": "0xb20000000000000000000016e38fd364d271ba28",
+      "symbol": "ANTc",
+      "rawAmount": "2436462",
+      "amount": 0.02436462,
+      "price": {
+        "usd": 95.49125395097093,
+        "source": "https://coins.llama.fi/prices/historical/1796030260/base:0xb20000000000000000000016e38fd364d271ba28?searchWidth=4h",
+        "quoteTimestamp": 1796030575,
+        "offsetSeconds": 315,
+        "confidence": 0.99
+      },
+      "usd": 2.3266081158389054
+    },
+    {
+      "chainId": 8453,
+      "tx": "0xa87be64d83b3651f19db0b1f74e1cca39d206b0592751b9d3d02684ad1ca5372",
+      "logIndex": 150,
+      "tokenId": "16496",
+      "timestamp": 1796030286,
+      "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+      "symbol": "USDC",
+      "rawAmount": "3322621",
+      "amount": 3.322621,
+      "price": {
+        "usd": 0.9996060360733273,
+        "source": "https://coins.llama.fi/prices/historical/1796030286/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+        "quoteTimestamp": 1796030278,
+        "offsetSeconds": -8,
+        "confidence": 0.99
+      },
+      "usd": 3.3213120071839946
+    },
+    {
+      "chainId": 8453,
+      "tx": "0xa87be64d83b3651f19db0b1f74e1cca39d206b0592751b9d3d02684ad1ca5372",
+      "logIndex": 152,
+      "tokenId": "16496",
+      "timestamp": 1796030286,
+      "token": "0xe904aea5e1b110c9174728fa2effc8aed19e98ef",
+      "symbol": "PAXG",
+      "rawAmount": "869574997054801",
+      "amount": 0.000869574997054801,
+      "price": {
+        "usd": 3643.3405576500004,
+        "source": "https://coins.llama.fi/prices/historical/1796030286/base:0xe904aea5e1b110c9174728fa2effc8aed19e98ef?searchWidth=4h",
+        "quoteTimestamp": 1796030313,
+        "offsetSeconds": 27,
+        "confidence": 0.999
+      },
+      "usd": 3.168157854688136
+    },
+    {
+      "chainId": 8453,
+      "tx": "0xc71aaebe06cd80e3b75ed5e213222ef8347ae526de5d5a39f6f48c64aa5a10b4",
+      "logIndex": 159,
+      "tokenId": "4993",
+      "timestamp": 1796030223,
+      "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+      "symbol": "USDC",
+      "rawAmount": "5906674",
+      "amount": 5.906674,
+      "price": {
+        "usd": 0.9996391454136303,
+        "source": "https://coins.llama.fi/prices/historical/1796030223/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+        "quoteTimestamp": 1796030223,
+        "offsetSeconds": 0,
+        "confidence": 0.99
+      },
+      "usd": 5.9045425495969095
+    },
+    {
+      "chainId": 8453,
+      "tx": "0xc71aaebe06cd80e3b75ed5e213222ef8347ae526de5d5a39f6f48c64aa5a10b4",
+      "logIndex": 161,
+      "tokenId": "4993",
+      "timestamp": 1796030223,
+      "token": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+      "symbol": "cbBTC",
+      "rawAmount": "10258",
+      "amount": 0.00010258,
+      "price": {
+        "usd": 59260.58862235387,
+        "source": "https://coins.llama.fi/prices/historical/1796030223/base:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf?searchWidth=4h",
+        "quoteTimestamp": 1796030223,
+        "offsetSeconds": 0,
+        "confidence": 0.99
+      },
+      "usd": 6.0789511808810595
+    },
+    {
+      "chainId": 8453,
+      "tx": "0xc71aaebe06cd80e3b75ed5e213222ef8347ae526de5d5a39f6f48c64aa5a10b4",
+      "logIndex": 172,
+      "tokenId": "4993",
+      "timestamp": 1796030223,
+      "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+      "symbol": "USDC",
+      "rawAmount": "4460444",
+      "amount": 4.460444,
+      "price": {
+        "usd": 0.9996391454136303,
+        "source": "https://coins.llama.fi/prices/historical/1796030223/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+        "quoteTimestamp": 1796030223,
+        "offsetSeconds": 0,
+        "confidence": 0.99
+      },
+      "usd": 4.458834428325354
+    },
+    {
+      "chainId": 8453,
+      "tx": "0xc71aaebe06cd80e3b75ed5e213222ef8347ae526de5d5a39f6f48c64aa5a10b4",
+      "logIndex": 174,
+      "tokenId": "4993",
+      "timestamp": 1796030223,
+      "token": "0xe904aea5e1b110c9174728fa2effc8aed19e98ef",
+      "symbol": "PAXG",
+      "rawAmount": "1165519163149369",
+      "amount": 0.001165519163149369,
+      "price": {
+        "usd": 3641.6902347,
+        "source": "https://coins.llama.fi/prices/historical/1796030223/base:0xe904aea5e1b110c9174728fa2effc8aed19e98ef?searchWidth=4h",
+        "quoteTimestamp": 1796030244,
+        "offsetSeconds": 21,
+        "confidence": 0.999
+      },
+      "usd": 4.2444597547967735
+    },
+    {
+      "chainId": 8453,
+      "tx": "0xc7e1d6bf0a22af145b7c1d8552c2f1fa5453c0fb8522dea0b2d7ffb58ff28a13",
+      "logIndex": 78,
+      "tokenId": "5000",
+      "timestamp": 1796030235,
+      "token": "0xb2000000000000000000004884b426556b92883d",
+      "symbol": "MSTRc",
+      "rawAmount": "1875846",
+      "amount": 0.01875846,
+      "price": {
+        "usd": 80.38956306038095,
+        "source": "https://coins.llama.fi/prices/historical/1796030235/base:0xb2000000000000000000004884b426556b92883d?searchWidth=4h",
+        "quoteTimestamp": 1796030575,
+        "offsetSeconds": 340,
+        "confidence": 0.99
+      },
+      "usd": 1.5079844030856338
+    },
+    {
+      "chainId": 8453,
+      "tx": "0xc7e1d6bf0a22af145b7c1d8552c2f1fa5453c0fb8522dea0b2d7ffb58ff28a13",
+      "logIndex": 80,
+      "tokenId": "5000",
+      "timestamp": 1796030235,
+      "token": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+      "symbol": "cbBTC",
+      "rawAmount": "2565",
+      "amount": 0.00002565,
+      "price": {
+        "usd": 59260.58862235387,
+        "source": "https://coins.llama.fi/prices/historical/1796030235/base:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf?searchWidth=4h",
+        "quoteTimestamp": 1796030223,
+        "offsetSeconds": -12,
+        "confidence": 0.99
+      },
+      "usd": 1.5200340981633766
+    },
+    {
+      "chainId": 8453,
+      "tx": "0xca5d137a7e7376ddc0cf8ff61e0ea65ee88f0f8595e8b0ee780ae31c9f943541",
+      "logIndex": 19,
+      "tokenId": "4961",
+      "timestamp": 1796030196,
+      "token": "0x4200000000000000000000000000000000000006",
+      "symbol": "WETH",
+      "rawAmount": "639008001447264",
+      "amount": 0.000639008001447264,
+      "price": {
+        "usd": 1652.2095231417727,
+        "source": "https://coins.llama.fi/prices/historical/1796030196/base:0x4200000000000000000000000000000000000006?searchWidth=4h",
+        "quoteTimestamp": 1796030223,
+        "offsetSeconds": 27,
+        "confidence": 0.99
+      },
+      "usd": 1.0557751053549613
+    },
+    {
+      "chainId": 8453,
+      "tx": "0xca5d137a7e7376ddc0cf8ff61e0ea65ee88f0f8595e8b0ee780ae31c9f943541",
+      "logIndex": 21,
+      "tokenId": "4961",
+      "timestamp": 1796030196,
+      "token": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+      "symbol": "cbBTC",
+      "rawAmount": "2283",
+      "amount": 0.00002283,
+      "price": {
+        "usd": 59260.58862235387,
+        "source": "https://coins.llama.fi/prices/historical/1796030196/base:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf?searchWidth=4h",
+        "quoteTimestamp": 1796030223,
+        "offsetSeconds": 27,
+        "confidence": 0.99
+      },
+      "usd": 1.3529192382483388
+    },
+    {
+      "chainId": 8453,
+      "tx": "0xca5d137a7e7376ddc0cf8ff61e0ea65ee88f0f8595e8b0ee780ae31c9f943541",
+      "logIndex": 29,
+      "tokenId": "4961",
+      "timestamp": 1796030196,
+      "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+      "symbol": "USDC",
+      "rawAmount": "9663911",
+      "amount": 9.663911,
+      "price": {
+        "usd": 0.9998738961500001,
+        "source": "https://coins.llama.fi/prices/historical/1796030196/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+        "quoteTimestamp": 1796030182,
+        "offsetSeconds": -14,
+        "confidence": 0.999
+      },
+      "usd": 9.662692343616845
+    },
+    {
+      "chainId": 8453,
+      "tx": "0xca5d137a7e7376ddc0cf8ff61e0ea65ee88f0f8595e8b0ee780ae31c9f943541",
+      "logIndex": 31,
+      "tokenId": "4961",
+      "timestamp": 1796030196,
+      "token": "0xb20000000000000000000016e38fd364d271ba28",
+      "symbol": "ANTc",
+      "rawAmount": "10714431",
+      "amount": 0.10714431,
+      "price": {
+        "usd": 95.49125395097093,
+        "source": "https://coins.llama.fi/prices/historical/1796030196/base:0xb20000000000000000000016e38fd364d271ba28?searchWidth=4h",
+        "quoteTimestamp": 1796030575,
+        "offsetSeconds": 379,
+        "confidence": 0.99
+      },
+      "usd": 10.231344515611555
+    },
+    {
+      "chainId": 8453,
+      "tx": "0xcc67e295d78d294dd8e28fdd85868413e8bc94151aae9fb586d16e1efd8fa423",
+      "logIndex": 175,
+      "tokenId": "8540",
+      "timestamp": 1796030274,
+      "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+      "symbol": "USDC",
+      "rawAmount": "1865442",
+      "amount": 1.865442,
+      "price": {
+        "usd": 0.9996060360733273,
+        "source": "https://coins.llama.fi/prices/historical/1796030274/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+        "quoteTimestamp": 1796030278,
+        "offsetSeconds": 4,
+        "confidence": 0.99
+      },
+      "usd": 1.8647070831447
+    },
+    {
+      "chainId": 8453,
+      "tx": "0xcc67e295d78d294dd8e28fdd85868413e8bc94151aae9fb586d16e1efd8fa423",
+      "logIndex": 177,
+      "tokenId": "8540",
+      "timestamp": 1796030274,
+      "token": "0xb20000000000000000000078ee7ce2fe4908108c",
+      "symbol": "NVDAc",
+      "rawAmount": "1347017",
+      "amount": 0.01347017,
+      "price": {
+        "usd": 149.86724062120032,
+        "source": "https://coins.llama.fi/prices/historical/1796030274/base:0xb20000000000000000000078ee7ce2fe4908108c?searchWidth=4h",
+        "quoteTimestamp": 1796029917,
+        "offsetSeconds": -357,
+        "confidence": 0.99
+      },
+      "usd": 2.018737208598474
+    },
+    {
+      "chainId": 8453,
+      "tx": "0xe4043d2f2a2b5c94ff5e35240a8a776eee1c6f117176af10907badcea2fc181b",
+      "logIndex": 137,
+      "tokenId": "4932",
+      "timestamp": 1796030181,
+      "token": "0xb2000000000000000000004884b426556b92883d",
+      "symbol": "MSTRc",
+      "rawAmount": "1024839",
+      "amount": 0.01024839,
+      "price": {
+        "usd": 80.38956306038095,
+        "source": "https://coins.llama.fi/prices/historical/1796030181/base:0xb2000000000000000000004884b426556b92883d?searchWidth=4h",
+        "quoteTimestamp": 1796030575,
+        "offsetSeconds": 394,
+        "confidence": 0.99
+      },
+      "usd": 0.8238635941723775
+    },
+    {
+      "chainId": 8453,
+      "tx": "0xe4043d2f2a2b5c94ff5e35240a8a776eee1c6f117176af10907badcea2fc181b",
+      "logIndex": 139,
+      "tokenId": "4932",
+      "timestamp": 1796030181,
+      "token": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+      "symbol": "cbBTC",
+      "rawAmount": "1400",
+      "amount": 0.000014,
+      "price": {
+        "usd": 59286.128986992924,
+        "source": "https://coins.llama.fi/prices/historical/1796030181/base:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf?searchWidth=4h",
+        "quoteTimestamp": 1796030161,
+        "offsetSeconds": -20,
+        "confidence": 0.99
+      },
+      "usd": 0.830005805817901
+    },
+    {
+      "chainId": 8453,
+      "tx": "0xe4043d2f2a2b5c94ff5e35240a8a776eee1c6f117176af10907badcea2fc181b",
+      "logIndex": 150,
+      "tokenId": "4932",
+      "timestamp": 1796030181,
+      "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+      "symbol": "USDC",
+      "rawAmount": "5214862",
+      "amount": 5.214862,
+      "price": {
+        "usd": 0.9998738961500001,
+        "source": "https://coins.llama.fi/prices/historical/1796030181/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+        "quoteTimestamp": 1796030182,
+        "offsetSeconds": 1,
+        "confidence": 0.999
+      },
+      "usd": 5.214204385824582
+    },
+    {
+      "chainId": 8453,
+      "tx": "0xe4043d2f2a2b5c94ff5e35240a8a776eee1c6f117176af10907badcea2fc181b",
+      "logIndex": 152,
+      "tokenId": "4932",
+      "timestamp": 1796030181,
+      "token": "0xb20000000000000000000016e38fd364d271ba28",
+      "symbol": "ANTc",
+      "rawAmount": "5782042",
+      "amount": 0.05782042,
+      "price": {
+        "usd": 95.49125395097093,
+        "source": "https://coins.llama.fi/prices/historical/1796030181/base:0xb20000000000000000000016e38fd364d271ba28?searchWidth=4h",
+        "quoteTimestamp": 1796030575,
+        "offsetSeconds": 394,
+        "confidence": 0.99
+      },
+      "usd": 5.521344409771798
+    },
+    {
+      "chainId": 8453,
+      "tx": "0xe504d9a1f18a070a605ac79cd0db7b2406a51e6ab13ca73acd1f6d16c682b158",
+      "logIndex": 100,
+      "tokenId": "4978",
+      "timestamp": 1796030208,
+      "token": "0xb2000000000000000000004884b426556b92883d",
+      "symbol": "MSTRc",
+      "rawAmount": "2378039",
+      "amount": 0.02378039,
+      "price": {
+        "usd": 80.38956306038095,
+        "source": "https://coins.llama.fi/prices/historical/1796030208/base:0xb2000000000000000000004884b426556b92883d?searchWidth=4h",
+        "quoteTimestamp": 1796030575,
+        "offsetSeconds": 367,
+        "confidence": 0.99
+      },
+      "usd": 1.9116951615054525
+    },
+    {
+      "chainId": 8453,
+      "tx": "0xe504d9a1f18a070a605ac79cd0db7b2406a51e6ab13ca73acd1f6d16c682b158",
+      "logIndex": 102,
+      "tokenId": "4978",
+      "timestamp": 1796030208,
+      "token": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+      "symbol": "cbBTC",
+      "rawAmount": "3250",
+      "amount": 0.0000325,
+      "price": {
+        "usd": 59260.58862235387,
+        "source": "https://coins.llama.fi/prices/historical/1796030208/base:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf?searchWidth=4h",
+        "quoteTimestamp": 1796030223,
+        "offsetSeconds": 15,
+        "confidence": 0.99
+      },
+      "usd": 1.9259691302265005
+    },
+    {
+      "chainId": 8453,
+      "tx": "0xe504d9a1f18a070a605ac79cd0db7b2406a51e6ab13ca73acd1f6d16c682b158",
+      "logIndex": 106,
+      "tokenId": "4978",
+      "timestamp": 1796030208,
+      "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+      "symbol": "USDC",
+      "rawAmount": "12101723",
+      "amount": 12.101723,
+      "price": {
+        "usd": 0.9996391454136303,
+        "source": "https://coins.llama.fi/prices/historical/1796030208/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+        "quoteTimestamp": 1796030223,
+        "offsetSeconds": 15,
+        "confidence": 0.99
+      },
+      "usd": 12.097356037752474
+    },
+    {
+      "chainId": 8453,
+      "tx": "0xe504d9a1f18a070a605ac79cd0db7b2406a51e6ab13ca73acd1f6d16c682b158",
+      "logIndex": 108,
+      "tokenId": "4978",
+      "timestamp": 1796030208,
+      "token": "0xb20000000000000000000016e38fd364d271ba28",
+      "symbol": "ANTc",
+      "rawAmount": "13417058",
+      "amount": 0.13417058,
+      "price": {
+        "usd": 95.49125395097093,
+        "source": "https://coins.llama.fi/prices/historical/1796030208/base:0xb20000000000000000000016e38fd364d271ba28?searchWidth=4h",
+        "quoteTimestamp": 1796030575,
+        "offsetSeconds": 367,
+        "confidence": 0.99
+      },
+      "usd": 12.812116927529063
+    }
+  ]
+}

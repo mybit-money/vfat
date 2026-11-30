@@ -1,0 +1,112 @@
+{
+  "asOf": "2026-11-22T22:34:47.000Z",
+  "previousPayoutsPreserved": 277,
+  "newPayoutRows": 29,
+  "nftCount": 9,
+  "totalAero": 91336.25202550467,
+  "capitalBasisUsd": 67827.49609034398,
+  "currentStakeUsd": 38460.79859587165,
+  "capitalTimeAverageUsd": 61630.79629648947,
+  "actualPortfolioDays": 31.67900462962963,
+  "totalClaimedUsd": 764.5072603757692,
+  "pendingUsd": 0.0693128345614884,
+  "totalEarnedUsd": 764.5765732103307,
+  "claimedAprPct": 14.292400327715223,
+  "totalEarnedAprPct": 14.293696125454165,
+  "averages": {
+    "earned": {
+      "day": 24.135119841966752,
+      "week": 168.94583889376727,
+      "month30": 724.0535952590026
+    },
+    "claimed": {
+      "day": 24.132931868090303,
+      "week": 168.9305230766321,
+      "month30": 723.9879560427091
+    }
+  },
+  "nativeEthPayouts": 4,
+  "nativeEthUsd": 2.519850821753091,
+  "today": {
+    "dateMoscow": "2026-11-23",
+    "totalUsd": 24.88650497678777,
+    "transactions": 9,
+    "nftIds": [
+      "4932",
+      "4961",
+      "4978",
+      "4993",
+      "5000",
+      "20188",
+      "25558",
+      "8540",
+      "16496"
+    ],
+    "payoutLogs": 29,
+    "tokens": [
+      {
+        "chainId": 8453,
+        "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "symbol": "USDC",
+        "amount": "6.550878",
+        "usd": 6.5476696221195105
+      },
+      {
+        "chainId": 8453,
+        "token": "0x9f4c76f421f47b3c234f841f477897f1d895177d",
+        "symbol": "INFI",
+        "amount": "132.965188153057715768",
+        "usd": 6.498552687270317
+      },
+      {
+        "chainId": 8453,
+        "token": "0xb20000000000000000000016e38fd364d271ba28",
+        "symbol": "ANTc",
+        "amount": "0.05275414",
+        "usd": 4.717864569683807
+      },
+      {
+        "chainId": 8453,
+        "token": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+        "symbol": "cbBTC",
+        "amount": "0.00006216",
+        "usd": 3.771590577609566
+      },
+      {
+        "chainId": 8453,
+        "token": "0xb2000000000000000000004884b426556b92883d",
+        "symbol": "MSTRc",
+        "amount": "0.02796754",
+        "usd": 2.3014909923845437
+      },
+      {
+        "chainId": 8453,
+        "token": "0xb20000000000000000000078ee7ce2fe4908108c",
+        "symbol": "NVDAc",
+        "amount": "0.00283492",
+        "usd": 0.37627691918860906
+      },
+      {
+        "chainId": 8453,
+        "token": "native-ETH",
+        "symbol": "ETH",
+        "amount": "0.000200965015595217",
+        "usd": 0.3435586592319827
+      },
+      {
+        "chainId": 8453,
+        "token": "0xe904aea5e1b110c9174728fa2effc8aed19e98ef",
+        "symbol": "PAXG",
+        "amount": "0.000093161771791014",
+        "usd": 0.3295009492994299
+      }
+    ]
+  },
+  "sincePrevious": {
+    "fromUtc": "2026-11-21T10:36:22.000Z",
+    "toUtc": "2026-11-22T22:34:47.000Z",
+    "claimedUsd": 24.88650497678777,
+    "payoutLogCount": 29,
+    "uniquePayoutTransactions": 9
+  }
+}

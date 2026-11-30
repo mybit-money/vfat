@@ -1,0 +1,17 @@
+{
+  "updatedAt": "2026-11-22T22:39:40.742Z",
+  "priceSnapshot": {
+    "blockNumber": "60982557",
+    "at": "2026-11-22T22:34:47.000Z",
+    "arcBlock": "0x1f1fafc"
+  },
+  "priceUsd": 0.42109017769999896,
+  "priceSource": "Base pool 0xD0Acf293547457Fb4fE9eE32CA93e89497626816 slot0 at block 60982557; USDC: https://coins.llama.fi/prices/historical/1795386887/base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913?searchWidth=4h",
+  "historicalAprPct": 14.292400327715223,
+  "currentValueReferenceAprPct": 27.27749828712769,
+  "historicalCapitalUsdSeconds": 168687557096.04724,
+  "currentValueReferenceCapitalUsdSeconds": 88386041525.61742,
+  "currentStakeUsd": 38460.79859587165,
+  "historicalCapitalBasisUsd": 67827.49609034398,
+  "noteRu": "Основной APR — по исторической USD-базе: для созданных пользователем NFT это стоимость AERO при создании/внесении; для приобретённых NFT — фактическая оплата с комиссией по курсу в момент покупки. Ориентировочный APR по текущей стоимости переоценивает количество AERO в каждом интервале владения по одной цене AERO на срезе. Реальные сроки и изменения суммы сохранены, включая нераспределённый капитал CHAIN0. Награды остаются в USD по ценам на момент клеймов. Это ориентир, чувствительный к курсу AERO, а не прогноз будущей доходности."
+}

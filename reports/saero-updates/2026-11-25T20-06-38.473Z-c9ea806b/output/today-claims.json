@@ -1,0 +1,211 @@
+{
+  "wallet": "0x330d2a845d2df4e329034d72719c7c53f9c1f87a",
+  "dateMoscow": "2026-11-25",
+  "fromUtc": "2026-11-24T21:00:00.000Z",
+  "cutoffUtc": "2026-11-25T20:07:36.000Z",
+  "isIncompleteDay": true,
+  "totalUsd": 100.53519780437875,
+  "uniquePayoutTransactions": 9,
+  "payoutLogCount": 31,
+  "nftIds": [
+    "4932",
+    "4961",
+    "4978",
+    "4993",
+    "5000",
+    "20188",
+    "25558",
+    "8540",
+    "16496"
+  ],
+  "tokens": [
+    {
+      "chainId": 8453,
+      "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+      "symbol": "USDC",
+      "decimals": 6,
+      "rawAmount": "38610042",
+      "usd": 38.5955424463153,
+      "payoutLogs": 11,
+      "nftIds": [
+        "4932",
+        "4961",
+        "4978",
+        "4993",
+        "25558",
+        "8540",
+        "16496"
+      ],
+      "transactions": [
+        "0x9d2acea264bf8534455443b87f9797569725b65135feca8b42e9d220b633e7bc",
+        "0x5ec6b88a365366e0ecc8ca7128fdbd47e8ff99d7a1b0495ffa2b75d4fc409e2f",
+        "0xb148bafdf131ca44d092dd8d62ce1cb80fff2a0ebbddfffdf1d773556d2eab1d",
+        "0x23f7099cd934d941993002189c9ac605283f497b638ba098c350c92f8acb7205",
+        "0x57b0fb4af0ceb25fb71be0fc997fd0374eb02c04674edb784a30f3abc509dede",
+        "0x9bfdfd01a99f1c8443daec96c26adeaea48e8d56e41973fd50c4c279027cb623",
+        "0x63f29834775915ac72f39c527ed7fd0e671f12914abec32edf9768ea1c387a79"
+      ],
+      "maxPriceOffsetSeconds": 22,
+      "amount": "38.610042",
+      "averagePriceUsd": 0.9996244615925385
+    },
+    {
+      "chainId": 8453,
+      "token": "0xb20000000000000000000016e38fd364d271ba28",
+      "symbol": "ANTc",
+      "decimals": 8,
+      "rawAmount": "30684627",
+      "usd": 25.93052410011722,
+      "payoutLogs": 4,
+      "nftIds": [
+        "4932",
+        "4961",
+        "4978",
+        "25558"
+      ],
+      "transactions": [
+        "0x9d2acea264bf8534455443b87f9797569725b65135feca8b42e9d220b633e7bc",
+        "0x5ec6b88a365366e0ecc8ca7128fdbd47e8ff99d7a1b0495ffa2b75d4fc409e2f",
+        "0xb148bafdf131ca44d092dd8d62ce1cb80fff2a0ebbddfffdf1d773556d2eab1d",
+        "0x57b0fb4af0ceb25fb71be0fc997fd0374eb02c04674edb784a30f3abc509dede"
+      ],
+      "maxPriceOffsetSeconds": 540,
+      "amount": "0.30684627",
+      "averagePriceUsd": 84.50656447646315
+    },
+    {
+      "chainId": 8453,
+      "token": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+      "symbol": "cbBTC",
+      "decimals": 8,
+      "rawAmount": "21666",
+      "usd": 12.969535143618709,
+      "payoutLogs": 6,
+      "nftIds": [
+        "4932",
+        "4961",
+        "4978",
+        "4993",
+        "5000",
+        "20188"
+      ],
+      "transactions": [
+        "0x9d2acea264bf8534455443b87f9797569725b65135feca8b42e9d220b633e7bc",
+        "0x5ec6b88a365366e0ecc8ca7128fdbd47e8ff99d7a1b0495ffa2b75d4fc409e2f",
+        "0xb148bafdf131ca44d092dd8d62ce1cb80fff2a0ebbddfffdf1d773556d2eab1d",
+        "0x23f7099cd934d941993002189c9ac605283f497b638ba098c350c92f8acb7205",
+        "0xbe0c3cfdd6f832a9035f8d6e8ae836b33e0cc1083d603f814dbaea30f26e7666",
+        "0x351eb7ea385620527118bf6736929cbd767426a989595365e878be2d53a4e6cb"
+      ],
+      "maxPriceOffsetSeconds": 33,
+      "amount": "0.00021666",
+      "averagePriceUsd": 59861.23485469726
+    },
+    {
+      "chainId": 8453,
+      "token": "0xb2000000000000000000004884b426556b92883d",
+      "symbol": "MSTRc",
+      "decimals": 8,
+      "rawAmount": "10072285",
+      "usd": 8.018879913145609,
+      "payoutLogs": 4,
+      "nftIds": [
+        "4932",
+        "4978",
+        "5000",
+        "20188"
+      ],
+      "transactions": [
+        "0x9d2acea264bf8534455443b87f9797569725b65135feca8b42e9d220b633e7bc",
+        "0xb148bafdf131ca44d092dd8d62ce1cb80fff2a0ebbddfffdf1d773556d2eab1d",
+        "0xbe0c3cfdd6f832a9035f8d6e8ae836b33e0cc1083d603f814dbaea30f26e7666",
+        "0x351eb7ea385620527118bf6736929cbd767426a989595365e878be2d53a4e6cb"
+      ],
+      "maxPriceOffsetSeconds": 529,
+      "amount": "0.10072285",
+      "averagePriceUsd": 79.6133142891172
+    },
+    {
+      "chainId": 8453,
+      "token": "0xe904aea5e1b110c9174728fa2effc8aed19e98ef",
+      "symbol": "PAXG",
+      "decimals": 18,
+      "rawAmount": "2028525796949049",
+      "usd": 7.186624724763298,
+      "payoutLogs": 2,
+      "nftIds": [
+        "4993",
+        "16496"
+      ],
+      "transactions": [
+        "0x23f7099cd934d941993002189c9ac605283f497b638ba098c350c92f8acb7205",
+        "0x63f29834775915ac72f39c527ed7fd0e671f12914abec32edf9768ea1c387a79"
+      ],
+      "maxPriceOffsetSeconds": 22,
+      "amount": "0.002028525796949049",
+      "averagePriceUsd": 3542.782022083304
+    },
+    {
+      "chainId": 8453,
+      "token": "0x9f4c76f421f47b3c234f841f477897f1d895177d",
+      "symbol": "INFI",
+      "decimals": 18,
+      "rawAmount": "107900125746744471091",
+      "usd": 5.160967221186057,
+      "payoutLogs": 2,
+      "nftIds": [
+        "4993"
+      ],
+      "transactions": [
+        "0x23f7099cd934d941993002189c9ac605283f497b638ba098c350c92f8acb7205"
+      ],
+      "maxPriceOffsetSeconds": 303,
+      "amount": "107.900125746744471091",
+      "averagePriceUsd": 0.047830965770137415
+    },
+    {
+      "chainId": 8453,
+      "token": "0xb20000000000000000000078ee7ce2fe4908108c",
+      "symbol": "NVDAc",
+      "decimals": 8,
+      "rawAmount": "1272387",
+      "usd": 1.8884672788543573,
+      "payoutLogs": 1,
+      "nftIds": [
+        "8540"
+      ],
+      "transactions": [
+        "0x9bfdfd01a99f1c8443daec96c26adeaea48e8d56e41973fd50c4c279027cb623"
+      ],
+      "maxPriceOffsetSeconds": 320,
+      "amount": "0.01272387",
+      "averagePriceUsd": 148.41925285737415
+    },
+    {
+      "chainId": 8453,
+      "token": "native-ETH",
+      "symbol": "ETH",
+      "decimals": 18,
+      "rawAmount": "465375074379139",
+      "usd": 0.7846569763782156,
+      "payoutLogs": 1,
+      "nftIds": [
+        "4961"
+      ],
+      "transactions": [
+        "0x5ec6b88a365366e0ecc8ca7128fdbd47e8ff99d7a1b0495ffa2b75d4fc409e2f"
+      ],
+      "maxPriceOffsetSeconds": 12,
+      "amount": "0.000465375074379139",
+      "averagePriceUsd": 1686.0743507267412
+    }
+  ],
+  "sincePrevious": {
+    "fromUtc": "2026-11-22T22:34:47.000Z",
+    "toUtc": "2026-11-25T20:07:36.000Z",
+    "claimedUsd": 100.53519780437875,
+    "payoutLogCount": 31,
+    "uniquePayoutTransactions": 9
+  },
+  "method": "Actual successful owner-attributed payouts, deduplicated by chain/tx/logIndex; token quantities exact in base units; USD at each claim time; wrapped native payouts displayed as native ETH. Pending excluded."
+}

@@ -1,0 +1,54 @@
+{
+  "status": "passed",
+  "verifiedAt": "2026-11-30T09:29:31.057Z",
+  "snapshot": {
+    "blockNumber": "64200679",
+    "at": "2026-11-30T09:21:51.000Z",
+    "arcBlock": "0x2054d36"
+  },
+  "checks": [
+    "all normalized payout IDs unique",
+    "daily sum equals full claimed reward total",
+    "7/30-day contribution sums reconcile to exact rolling windows",
+    "transaction counts use unique chain/transactionHash",
+    "daily token totals reconcile to daily and full income",
+    "zero-payment days present and incomplete days labeled"
+  ],
+  "dayCount": 40,
+  "payoutCount": 363,
+  "totalClaimedUsd": 973.0369536444415,
+  "windows": {
+    "last7Days": {
+      "claimedUsd": 208.52969326867213,
+      "pricedSubtotalUsd": 208.52969326867213,
+      "missingPriceCount": 0,
+      "payoutCount": 57,
+      "transactionCount": 18,
+      "nftCount": 9,
+      "days": 7,
+      "fromUtc": "2026-11-23T09:21:51.000Z",
+      "toUtc": "2026-11-30T09:21:51.000Z",
+      "endInclusive": true,
+      "hasCompleteCoverage": true,
+      "averageUsdPerDay": 29.789956181238875,
+      "aeroEquivalentAtSnapshot": 542.8666131599954,
+      "averageAeroEquivalentPerDay": 77.55237330857076
+    },
+    "last30Days": {
+      "claimedUsd": 756.5801061631503,
+      "pricedSubtotalUsd": 756.5801061631503,
+      "missingPriceCount": 0,
+      "payoutCount": 315,
+      "transactionCount": 110,
+      "nftCount": 9,
+      "days": 30,
+      "fromUtc": "2026-10-31T09:21:51.000Z",
+      "toUtc": "2026-11-30T09:21:51.000Z",
+      "endInclusive": true,
+      "hasCompleteCoverage": true,
+      "averageUsdPerDay": 25.21933687210501,
+      "aeroEquivalentAtSnapshot": 1969.6095715627412,
+      "averageAeroEquivalentPerDay": 65.6536523854247
+    }
+  }
+}

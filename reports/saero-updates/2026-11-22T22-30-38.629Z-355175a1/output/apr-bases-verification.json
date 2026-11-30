@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "verifiedAt": "2026-11-22T22:39:40.742Z",
+  "snapshot": {
+    "blockNumber": "60982557",
+    "at": "2026-11-22T22:34:47.000Z",
+    "arcBlock": "0x1f1fafc"
+  },
+  "checks": [
+    "historical APR unchanged and reconciled to historical capital-time exposure",
+    "current AERO price equals pinned report price evidence",
+    "current-value exposure independently reconciled to AERO-seconds times snapshot price",
+    "all NFT reference APRs preserve economic ownership periods and amount changes"
+  ],
+  "historicalAprPct": 14.292400327715223,
+  "currentValueReferenceAprPct": 27.27749828712769
+}
